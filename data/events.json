@@ -1,274 +1,4 @@
 {
-"2026-11-14-h95-raum-fur-klangfuchse": {
-"title": "Klangfüchse",
-"venue": "H95 Raum für Kultur",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "10:00",
-"end": "10:40",
-"url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/klangfuechse-basel-7497576331644770109.html",
-"category": "Konzert"
-},
-"2026-11-14-lora-coffee-rave-lora-basel": {
-"title": "COFFEE RAVE LORA BASEL",
-"venue": "Lora",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "11:00",
-"end": "16:00",
-"price": "ab CHF 10",
-"url": "https://eventfrog.ch/de/p/partys/house-techno/coffee-rave-lora-basel-basel-7519041101019269693.html",
-"category": "Party"
-},
-"2026-11-14-h95-raum-fur-klangfuchse-1130": {
-"title": "Klangfüchse",
-"venue": "H95 Raum für Kultur",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "11:30",
-"end": "12:10",
-"url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/klangfuechse-basel-7497576331724462513.html",
-"category": "Konzert"
-},
-"2026-11-14-h95-raum-fur-klangfuchse-1400": {
-"title": "Klangfüchse",
-"venue": "H95 Raum für Kultur",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "14:00",
-"end": "14:40",
-"url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/klangfuechse-basel-7497576331808348694.html",
-"category": "Konzert"
-},
-"2026-11-14-kulturraum-d-zarek-silberschmidt-trio-featuring-tim-k": {
-"title": "Zarek Silberschmidt Trio featuring TIM KLIPHUIS",
-"venue": "Kulturraum Doble A",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "17:00",
-"end": "18:30",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/zarek-silberschmidt-trio-featuring-tim-kliphuis-basel-7514245769169251082.html",
-"category": "Konzert"
-},
-"2026-11-14-quartierzent-disco-fur-tanzbegeisterte-mit-ohne-behin": {
-"title": "Disco für Tanzbegeisterte mit & ohne Behinderung",
-"venue": "Quartierzentrum Bachletten",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "18:30",
-"end": "23:30",
-"url": "https://eventfrog.ch/de/p/partys/disco/disco-fuer-tanzbegeisterte-mit-ohne-behinderung-basel-7415122751239753424.html",
-"category": "Party"
-},
-"2026-11-14-martinskirch-kantorei-st-arbogast-konzert-lux-aeterna": {
-"title": "Kantorei St. Arbogast - Konzert Lux Aeterna",
-"venue": "Martinskirche",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "19:00",
-"end": "20:15",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/kantorei-st-arbogast-konzert-lux-aeterna-basel-7501640375502676782.html",
-"category": "Konzert"
-},
-"2026-11-14-kulturraum-d-zarek-silberschmidt-trio-featuring-tim-k-2000": {
-"title": "Zarek Silberschmidt Trio featuring TIM KLIPHUIS",
-"venue": "Kulturraum Doble A",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "20:00",
-"end": "21:30",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/zarek-silberschmidt-trio-featuring-tim-kliphuis-basel-7514246069213003546.html",
-"category": "Konzert"
-},
-"2026-11-14-markthalle-salsa-in-the-city": {
-"title": "Salsa in the City",
-"venue": "Markthalle",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "20:00",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/salsa-in-the-city-basel-7516437525675680361.html",
-"category": "Party"
-},
-"2026-11-14-stadtcasino--bulent-ceylan-diktaturk": {
-"category": "Comedy",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "20:00",
-"title": "Bülent Ceylan – Diktatürk",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/14112026_bulent_ceylan/",
-"venue": "Stadtcasino Basel",
-"doors": "19:00"
-},
-"2026-11-14-theater-faut-miss-allie-paradiesvogel": {
-"title": "Miss Allie - Paradiesvogel",
-"venue": "Theater Fauteuil - Tabourettli",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "20:00",
-"url": "https://eventfrog.ch/de/p/konzerte/pop-rock/miss-allie-paradiesvogel-basel-7463058452895522246.html",
-"category": "Konzert"
-},
-"2026-11-14-theater-faut-six-chicks-gluck-gloria": {
-"title": "Six Chicks - Gluck & Gloria",
-"venue": "Theater Fauteuil - Tabourettli",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "20:00",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/six-chicks-gluck-gloria-basel-7396400678027952630.html",
-"category": "Konzert"
-},
-"2026-11-14-atlantis-dance-for-ishtar": {
-"title": "Dance for Ishtar",
-"venue": "Atlantis",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "20:30",
-"end": "22:30",
-"price": "ab CHF 7.50",
-"url": "https://eventfrog.ch/de/p/konzerte/pop-rock/dance-for-ishtar-basel-7457434617139692622.html",
-"category": "Konzert"
-},
-"2026-11-14-sommercasino-knoppel": {
-"category": "Konzert",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "20:30",
-"title": "Knöppel",
-"url": "https://sommercasino.ch/events/knoeppel/",
-"venue": "Sommercasino",
-"doors": "20:30"
-},
-"2026-11-14-fiera-tanznacht40-basel": {
-"title": "Tanznacht40 - Basel",
-"venue": "Fiera",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "21:00",
-"url": "https://eventfrog.ch/de/p/partys/pop-rock/tanznacht40-basel-basel-7487889771949232090.html",
-"category": "Party"
-},
-"2026-11-14-bar-rouge-ecn-radio-presents-rnb-mixx-vs-tropicana": {
-"title": "ECN Radio presents RNB MIXX - vs Tropicana",
-"venue": "Bar Rouge",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"price": "ab CHF 0.05",
-"url": "https://eventfrog.ch/de/p/partys/charts-open-format/ecn-radio-presents-rnb-mixx-vs-tropicana-basel-7506373700846914677.html",
-"category": "Party"
-},
-"2026-11-14-candela-base-aleksandra-mladenovic": {
-"title": "Aleksandra Mladenovic",
-"venue": "Candela Basel",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"price": "ab CHF 35",
-"url": "https://eventfrog.ch/de/p/konzerte/folk/aleksandra-mladenovic-basel-7526335284151107488.html",
-"category": "Konzert"
-},
-"2026-11-14-club-cello-e-house-castle-official-afterparty": {
-"title": "house castle official afterparty",
-"venue": "Club Cello (ehem. Singer Klub)",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"url": "https://eventfrog.ch/de/p/partys/sonstige-partys/house-castle-official-afterparty-basel-7519046455660706401.html",
-"category": "Party"
-},
-"2026-11-14-grenzwert-zest": {
-"title": "Zest",
-"venue": "Grenzwert",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "22:00",
-"style": "Disco",
-"url": "https://grenzwert.ch/programm/",
-"category": "Party / Disco"
-},
-"2026-11-14-kaschemme-aller-guten-dinge-sind-18": {
-"title": "Aller guten Dinge sind 18",
-"venue": "Kaschemme",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"url": "https://www.kaschemme.ch/programm/2026/11/14/aller-guten-dinge-sind-18",
-"category": "Anderes"
-},
-"2026-11-14-alice-club-dale-baile": {
-"title": "Dale Baile.",
-"venue": "Alice Club",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "23:00",
-"end": "06:00",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/dale-baile-basel-7525408652657703041.html",
-"category": "Party"
-},
-"2026-11-14-das-viertel-sicnov-w-pavel-petrov": {
-"title": "Sicλnovλ w/ Pavel Petrov",
-"venue": "Das Viertel",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "23:00",
-"end": "06:00",
-"style": "Techhouse / Melodic Techno",
-"url": "https://ticketing.dasviertel.ch/event/sicnov-w-pavel-petrov-oxyp5m",
-"category": "Club / Techhouse"
-},
-"2026-11-14-elysia-elysia-x-laster-samstag-14-november": {
-"title": "Elysia x Laster Samstag 14. November",
-"venue": "Elysia",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "23:00",
-"url": "https://eventfrog.ch/de/p/partys/house-techno/elysia-x-laster-samstag-14-november-muenchenstein-7512840572324829391.html",
-"category": "Party",
-"end": "07:00",
-"price": "ab CHF 25"
-},
-"2026-11-14-kinker-kinkxtacy": {
-"title": "Kinkxtacy",
-"venue": "Kinker",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "23:00",
-"url": "https://www.kinker.ch/events/7523331256190284617",
-"category": "Club / Techno"
-},
-"2026-11-14-nordstern-space92": {
-"title": "Space92",
-"venue": "Nordstern",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "23:00",
-"url": "https://tickets.nordstern.com/en/c/space92-2485",
-"category": "Club / Elektronisch"
-},
-"2026-11-14-renee-francesco-panettone": {
-"title": "Francesco Panettone",
-"venue": "Renée",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "23:00",
-"style": "Disco, Afrofunk, Jazzy House",
-"url": "https://www.renee.ch",
-"category": "Konzert / Jazz"
-},
-"2026-11-14-basso-disco-kitchen-shaka-luis-cruz-algo-rytm-": {
-"title": "Disco Kitchen: Shaka, Luis Cruz, Algo Rytm, Roman Blum",
-"venue": "Basso",
-"date": "2026-11-14",
-"source": "crawler",
-"time": "",
-"style": "Disco, House",
-"url": "https://www.bassoverse.space/beats",
-"category": "Club / Disco"
-},
 "2026-11-15-l-avventura-jardin-magique-daydance": {
 "title": "Jardin Magique  - DayDance",
 "venue": "L'avventura",
@@ -3034,7 +2764,8 @@
 "time": "19:00",
 "end": "20:30",
 "url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/nord-ensemble-phoenix-basel-basel-7520916623919704827.html",
-"category": "Konzert"
+"category": "Konzert",
+"style": "Konzert"
 },
 "2026-12-13-valhalla-bas-cenotaph-grotesque-ceremonium-lyssa": {
 "title": "Cenotaph · Grotesque Ceremonium · Lyssa",
@@ -4769,6 +4500,17 @@
 "style": "Midtempo, Deep House, Indie Dance, House",
 "url": "https://www.bassoverse.space/beats",
 "category": "Club / Midtempo"
+},
+"2027-02-07-corrientes-sunday-hop": {
+"title": "Sunday Hop",
+"venue": "Corrientes",
+"date": "2027-02-07",
+"source": "crawler",
+"time": "14:30",
+"end": "18:00",
+"price": "ab CHF 10",
+"url": "https://eventfrog.ch/de/p/partys/swing/sunday-hop-basel-7499416996922001156.html",
+"category": "Party"
 },
 "2027-02-07-stadtcasino--patent-ochsner-achtung-probe-die-neue-to": {
 "title": "Patent Ochsner Achtung: Probe! - Die neue Tour",
