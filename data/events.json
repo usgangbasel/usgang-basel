@@ -1,105 +1,4 @@
 {
-"2026-11-15-l-avventura-jardin-magique-daydance": {
-"title": "Jardin Magique  - DayDance",
-"venue": "L'avventura",
-"date": "2026-11-15",
-"source": "crawler",
-"time": "14:00",
-"end": "21:59",
-"price": "ab CHF 15",
-"url": "https://eventfrog.ch/de/p/partys/house-techno/jardin-magique-daydance-basel-7514413983463399678.html",
-"category": "Party"
-},
-"2026-11-15-corrientes-sunday-hop": {
-"title": "Sunday Hop",
-"venue": "Corrientes",
-"date": "2026-11-15",
-"source": "crawler",
-"time": "14:30",
-"end": "18:00",
-"price": "ab CHF 10",
-"url": "https://eventfrog.ch/de/p/partys/swing/sunday-hop-basel-7479635355567654533.html",
-"category": "Party"
-},
-"2026-11-15-allgemeine-l-herzensklang-musik-aus-lettland-armenien": {
-"title": "HERZENSKLANG: Musik aus Lettland, Armenien und der Schweiz",
-"venue": "Allgemeine Lesegesellschaft Basel",
-"date": "2026-11-15",
-"source": "crawler",
-"time": "17:00",
-"end": "18:15",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/herzensklang-musik-aus-lettland-armenien-und-der-schweiz-basel-7513579970142154577.html",
-"category": "Konzert"
-},
-"2026-11-15-basel-predig-echo-gemeinschaftskonzert-orchester-belf": {
-"title": "ECHO - Gemeinschaftskonzert Orchester Belflauto & Soprabasso",
-"venue": "Basel, Predigerkirche",
-"date": "2026-11-15",
-"source": "crawler",
-"time": "17:00",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/echo-gemeinschaftskonzert-orchester-belflauto-soprabasso-basel-7492293207616659694.html",
-"category": "Konzert"
-},
-"2026-11-15-martinskirch-kantorei-st-arbogast-konzert-lux-aeterna": {
-"title": "Kantorei St. Arbogast - Konzert Lux Aeterna",
-"venue": "Martinskirche",
-"date": "2026-11-15",
-"source": "crawler",
-"time": "17:00",
-"end": "18:15",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/kantorei-st-arbogast-konzert-lux-aeterna-basel-7501642035784345089.html",
-"category": "Konzert"
-},
-"2026-11-15-peterskirche-zwischen-abend-und-licht-musik-und-texte": {
-"title": "«Zwischen Abend und Licht»: Musik und Texte im November",
-"venue": "Peterskirche",
-"date": "2026-11-15",
-"source": "crawler",
-"time": "17:00",
-"end": "18:00",
-"url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/zwischen-abend-und-licht-musik-und-texte-im-november-basel-7520886899646440222.html",
-"category": "Konzert"
-},
-"2026-11-15-stadtcasino--steppin-stompers-60-jahre": {
-"category": "Konzert / Dixieland",
-"date": "2026-11-15",
-"source": "crawler",
-"time": "17:00",
-"title": "Steppin Stompers – 60 Jahre",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/15112026_steppin_stompers/",
-"venue": "Stadtcasino Basel",
-"doors": "16:00"
-},
-"2026-11-15-theater-faut-sabrina-hintermann-simon-peter-entblatte": {
-"title": "Sabrina Hintermann & Simon Peter - Entblättert",
-"venue": "Theater Fauteuil - Tabourettli",
-"date": "2026-11-15",
-"source": "crawler",
-"time": "17:00",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/sabrina-hintermann-simon-peter-entblaettert-basel-7462448882317837044.html",
-"category": "Konzert"
-},
-"2026-11-15-museum-klein-konzert-ensemble-arco-doro": {
-"title": "Konzert Ensemble arco doro",
-"venue": "Museum kleines Klingental, Refektorium",
-"date": "2026-11-15",
-"source": "crawler",
-"time": "19:00",
-"end": "20:15",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/konzert-ensemble-arco-doro-basel-7484269786723010985.html",
-"category": "Konzert"
-},
-"2026-11-15-stadtcasino--michael-mittermeier-oldboy-sind-wir-bald": {
-"title": "Michael Mittermeier OLDBOY… sind wir bald da?",
-"venue": "Stadtcasino Basel",
-"date": "2026-11-15",
-"source": "crawler",
-"time": "19:00",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/15112027_mittermeier/",
-"category": "Konzert",
-"doors": "20:00"
-},
 "2026-11-16-markthalle-jazz-for-peace": {
 "title": "Jazz for peace",
 "venue": "Markthalle",
@@ -1840,6 +1739,15 @@
 "url": "https://eventfrog.ch/de/p/partys/charts-open-format/jukebox-basel-7521609333395696240.html",
 "category": "Party"
 },
+"2026-12-04-kinker-kinker-groove-to-techno": {
+"title": "KINKER Groove to Techno",
+"venue": "Kinker",
+"date": "2026-12-04",
+"source": "crawler",
+"time": "22:00",
+"url": "https://www.kinker.ch/events/7532496546392190621",
+"category": "Club / Techno"
+},
 "2026-12-04-parterre-one-pure-house-classics-1995-2010": {
 "title": "Pure House Classics 1995-2010",
 "venue": "Parterre One",
@@ -2100,6 +2008,17 @@
 "time": "22:00",
 "url": "https://www.kinker.ch/events/7529644956232726892",
 "category": "Club / Techno"
+},
+"2026-12-05-ochsengasse--azulu-invites": {
+"title": "AZULU INVITES",
+"venue": "Ochsengasse 18",
+"date": "2026-12-05",
+"source": "crawler",
+"time": "22:00",
+"end": "03:00",
+"price": "ab CHF 20",
+"url": "https://eventfrog.ch/de/p/partys/cocktailparty/azulu-invites-basel-7532799799084486865.html",
+"category": "Party"
 },
 "2026-12-05-das-viertel-boiling-trance-w-dj-guestlist": {
 "title": "BOILING TRANCE w/ DJ GUESTLIST",
@@ -2868,7 +2787,8 @@
 "time": "20:00",
 "end": "21:10",
 "url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/ausschweifen-ensemble-proton-bern-basel-7520917405847016069.html",
-"category": "Konzert"
+"category": "Konzert",
+"style": "Konzert"
 },
 "2026-12-17-kaschemme-uptown-dj-lab": {
 "title": "UPTOWN DJ-LAB",
@@ -3081,6 +3001,16 @@
 "url": "https://eventfrog.ch/de/p/partys/house-techno/pre-christmas-daydance-basel-7515481942545940575.html",
 "category": "Party"
 },
+"2026-12-19-basler-munst-g-f-handel-messiah": {
+"title": "G.F. Händel - Messiah",
+"venue": "Basler Münster",
+"date": "2026-12-19",
+"source": "crawler",
+"time": "19:30",
+"end": "21:00",
+"url": "https://eventfrog.ch/de/p/konzerte/kirchenmusik/g-f-haendel-messiah-basel-7532790923601643309.html",
+"category": "Konzert"
+},
 "2026-12-19-stadtcasino--terra-nova-collective-kammerorchesterkon": {
 "title": "Terra Nova Collective Kammerorchesterkonzert",
 "venue": "Stadtcasino Basel",
@@ -3183,6 +3113,15 @@
 "url": "https://www.dasviertel.ch/programmklub",
 "category": "Club / Cruisen"
 },
+"2026-12-19-kinker-kinker-b2b": {
+"title": "KINKER B2B",
+"venue": "Kinker",
+"date": "2026-12-19",
+"source": "crawler",
+"time": "23:00",
+"url": "https://www.kinker.ch/events/7532501577677930810",
+"category": "Club / Techno"
+},
 "2026-12-19-parterre-one-sound-bwoy-december-edition": {
 "title": "SOUND BWOY – December Edition",
 "venue": "Parterre One",
@@ -3244,6 +3183,16 @@
 "time": "16:00",
 "end": "19:00",
 "url": "https://eventfrog.ch/de/p/konzerte/pop-rock/basel-jam-sessions-singing-playing-together-basel-7530210606860783699.html",
+"category": "Konzert"
+},
+"2026-12-20-basler-munst-g-f-handel-messiah": {
+"title": "G.F. Händel - Messiah",
+"venue": "Basler Münster",
+"date": "2026-12-20",
+"source": "crawler",
+"time": "18:00",
+"end": "19:30",
+"url": "https://eventfrog.ch/de/p/konzerte/kirchenmusik/g-f-haendel-messiah-basel-7532791152983957266.html",
 "category": "Konzert"
 },
 "2026-12-21-theater-faut-bases-willy-haroun-s-jazz-night": {
