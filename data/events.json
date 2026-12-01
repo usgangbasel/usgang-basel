@@ -1,34 +1,4 @@
 {
-"2026-11-16-markthalle-jazz-for-peace": {
-"title": "Jazz for peace",
-"venue": "Markthalle",
-"date": "2026-11-16",
-"source": "crawler",
-"time": "18:30",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/jazz-for-peace-basel-7516067700797362990.html",
-"category": "Konzert"
-},
-"2026-11-16-grenzwert-murder-monday": {
-"title": "Murder Monday",
-"venue": "Grenzwert",
-"date": "2026-11-16",
-"source": "crawler",
-"time": "20:00",
-"style": "Stand-up Comedy (English) · Eintritt frei",
-"url": "https://grenzwert.ch/programm/",
-"category": "Bühne / Stand-up Comedy (English) · Eintritt frei"
-},
-"2026-11-16-bar-rouge-blaulichtparty-basel": {
-"title": "Blaulichtparty Basel",
-"venue": "Bar Rouge",
-"date": "2026-11-16",
-"source": "crawler",
-"time": "21:00",
-"end": "03:00",
-"price": "ab CHF 10",
-"url": "https://eventfrog.ch/de/p/partys/disco/blaulichtparty-basel-basel-7505519650165284241.html",
-"category": "Party"
-},
 "2026-11-17-martinskirch-the-gregorian-voices-die-nacht-der-1000-": {
 "title": "THE GREGORIAN VOICES - Die Nacht der 1000 Kerzen",
 "venue": "Martinskirche",
@@ -1739,6 +1709,26 @@
 "url": "https://eventfrog.ch/de/p/partys/charts-open-format/jukebox-basel-7521609333395696240.html",
 "category": "Party"
 },
+"2026-12-04-club-cello-e-music-paradise-italo-party": {
+"title": "MUSIC PARADISE ITALO PARTY",
+"venue": "Club Cello (ehem. Singer Klub)",
+"date": "2026-12-04",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"url": "https://eventfrog.ch/de/p/partys/sonstige-partys/music-paradise-italo-party-basel-7533161411414897597.html",
+"category": "Party"
+},
+"2026-12-04-grenzwert-ray": {
+"title": "Ray",
+"venue": "Grenzwert",
+"date": "2026-12-04",
+"source": "crawler",
+"time": "22:00",
+"style": "Rock’n’Roll, Soul",
+"url": "https://grenzwert.ch/programm/",
+"category": "Party / Rock’n’Roll"
+},
 "2026-12-04-kinker-kinker-groove-to-techno": {
 "title": "KINKER Groove to Techno",
 "venue": "Kinker",
@@ -2000,6 +1990,16 @@
 "url": "https://eventfrog.ch/de/p/partys/disco/dose-vol-01-basel-7526693815861693897.html",
 "category": "Party"
 },
+"2026-12-05-grenzwert-los-vinyl-brotherzh": {
+"title": "Los Vinyl Brother’ZH",
+"venue": "Grenzwert",
+"date": "2026-12-05",
+"source": "crawler",
+"time": "22:00",
+"style": "Hip Hop, Soul, Funk",
+"url": "https://grenzwert.ch/programm/",
+"category": "Party / Hip Hop"
+},
 "2026-12-05-kinker-kinker-x-d-r-t-basel": {
 "title": "KINKER x D.R.T.Basel",
 "venue": "Kinker",
@@ -2083,6 +2083,15 @@
 "url": "https://eventfrog.ch/de/p/kinderveranstaltungen/kinderparty/kids-disco-christmas-edition-alice-club-basel-7490689302512285329.html",
 "category": "Party"
 },
+"2026-12-06-sommercasino-schmuck-gestalten-mit-noah-giger": {
+"title": "Schmuck gestalten mit Noah Giger",
+"venue": "Sommercasino",
+"date": "2026-12-06",
+"source": "crawler",
+"time": "14:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-5/",
+"category": "Workshop"
+},
 "2026-12-06-theater-faut-silvan-zingg-trio-gaste-1600": {
 "title": "Silvan-Zingg-Trio & Gäste",
 "venue": "Theater Fauteuil - Kaisersaal",
@@ -2142,6 +2151,25 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/071226_helge_schneider/",
 "category": "Konzert",
 "doors": "18:30"
+},
+"2026-12-07-grenzwert-murder-monday": {
+"title": "Murder Monday",
+"venue": "Grenzwert",
+"date": "2026-12-07",
+"source": "crawler",
+"time": "20:00",
+"style": "Stand-up Comedy (English) · Eintritt frei",
+"url": "https://grenzwert.ch/programm/",
+"category": "Bühne / Stand-up Comedy (English) · Eintritt frei"
+},
+"2026-12-08-sommercasino-schmuck-gestalten-mit-noah-giger": {
+"title": "Schmuck gestalten mit Noah Giger",
+"venue": "Sommercasino",
+"date": "2026-12-08",
+"source": "crawler",
+"time": "18:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-7/",
+"category": "Workshop"
 },
 "2026-12-08-stadtcasino--la-cetra-barockorchester-vokalensemble-b": {
 "title": "La Cetra Barockorchester & Vokalensemble Basel AMG Symphonic Gems",
@@ -2327,6 +2355,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/indie-alternative/ums-njip-a-christmas-carol-basel-7530608575451797485.html",
 "category": "Konzert"
 },
+"2026-12-11-club-cello-e-level-up-x-social-clubbing": {
+"title": "LEVEL UP X SOCIAL CLUBBING.",
+"venue": "Club Cello (ehem. Singer Klub)",
+"date": "2026-12-11",
+"source": "crawler",
+"time": "21:00",
+"end": "04:00",
+"url": "https://eventfrog.ch/de/p/partys/sonstige-partys/level-up-x-social-clubbing-basel-7533162307955759231.html",
+"category": "Party"
+},
 "2026-12-11-sud-back-to-90s-party-sud-basel": {
 "title": "Back To 90s Party SUD-Basel",
 "venue": "Sud",
@@ -2347,6 +2385,16 @@
 "price": "ab CHF 0.05",
 "url": "https://eventfrog.ch/de/p/partys/charts-open-format/red-friday-basel-7493335141714002209.html",
 "category": "Party"
+},
+"2026-12-11-grenzwert-lachabelle-zurich": {
+"title": "Lachabelle (Zürich)",
+"venue": "Grenzwert",
+"date": "2026-12-11",
+"source": "crawler",
+"time": "22:00",
+"style": "Chicago House, Hip Hop, Cumbia",
+"url": "https://grenzwert.ch/programm/",
+"category": "Club / Chicago House"
 },
 "2026-12-11-das-viertel-coruba-soundsystem": {
 "title": "Coruba Soundsystem",
@@ -2508,7 +2556,8 @@
 "time": "22:00",
 "end": "04:00",
 "url": "https://eventfrog.ch/de/p/partys/charts-open-format/city-vibes-party-23-jahre-bar-rouge-basel-7529989442062311664.html",
-"category": "Party"
+"category": "Party",
+"price": "ab CHF 0.05"
 },
 "2026-12-12-basso-lento-zhart-exe-arpagaus-flote": {
 "category": "Club / House",
@@ -2542,6 +2591,16 @@
 "category": "Party",
 "end": "10:00",
 "price": "ab CHF 30"
+},
+"2026-12-12-grenzwert-zest": {
+"title": "Zest",
+"venue": "Grenzwert",
+"date": "2026-12-12",
+"source": "crawler",
+"time": "22:00",
+"style": "Disco",
+"url": "https://grenzwert.ch/programm/",
+"category": "Party / Disco"
 },
 "2026-12-12-atlantis-xx01xx-party": {
 "title": "xX01Xx Party",
@@ -2623,6 +2682,15 @@
 "price": "ab CHF 15",
 "url": "https://eventfrog.ch/de/p/partys/house-techno/jardin-magique-daydance-basel-7529489074454833685.html",
 "category": "Party"
+},
+"2026-12-13-sommercasino-schmuck-gestalten-mit-noah-giger": {
+"title": "Schmuck gestalten mit Noah Giger",
+"venue": "Sommercasino",
+"date": "2026-12-13",
+"source": "crawler",
+"time": "14:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-6/",
+"category": "Workshop"
 },
 "2026-12-13-khaus-a-swingin-christmas-concert": {
 "title": "A Swingin' Christmas Concert",
@@ -2715,6 +2783,24 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/14122026_kob/",
 "category": "Konzert / Klassik",
 "doors": "18:30"
+},
+"2026-12-15-sommercasino-schmuck-gestalten-mit-noah-giger": {
+"title": "Schmuck gestalten mit Noah Giger",
+"venue": "Sommercasino",
+"date": "2026-12-15",
+"source": "crawler",
+"time": "18:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-8/",
+"category": "Workshop"
+},
+"2026-12-15-gare-du-nord-listening-session-dj-steinschlag": {
+"title": "Listening Session: DJ Steinschlag",
+"venue": "Gare du Nord",
+"date": "2026-12-15",
+"source": "crawler",
+"time": "20:00",
+"url": "https://www.garedunord.ch/de/programm/3268/listeningsession-djsteinschlag",
+"category": "Konzert / Neue Musik"
 },
 "2026-12-15-saali-golden-hula-club": {
 "title": "HULA CLUB",
@@ -2895,6 +2981,17 @@
 "url": "https://eventfrog.ch/de/p/partys/disco/back-to-90s-party-oke-basel-basel-7492521284351301171.html",
 "category": "Party"
 },
+"2026-12-18-reunion-base-cabra-levante-jamila-the-other-heroes-x-": {
+"title": "CABRA Levante – JAMILA & THE OTHER HEROES x KESBARA in Basel",
+"venue": "reUnion Basel",
+"date": "2026-12-18",
+"source": "crawler",
+"time": "20:00",
+"end": "22:30",
+"price": "ab CHF 15",
+"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/cabra-levante-jamila-the-other-heroes-x-kesbara-in-basel-basel-7525526856289766956.html",
+"category": "Konzert"
+},
 "2026-12-18-stadtcasino--mikail-aslan-eine-zeitlose-musikalische-": {
 "title": "Mikaîl Aslan Eine zeitlose musikalische Reise mit den Klängen des Euphrat",
 "venue": "Stadtcasino Basel",
@@ -2926,6 +3023,16 @@
 "url": "https://eventfrog.ch/de/p/partys/charts-open-format/red-friday-x-moloko-party-basel-7519066719064715595.html",
 "category": "Party",
 "price": "ab CHF 15"
+},
+"2026-12-18-grenzwert-twister-tom-best-rpm": {
+"title": "Twister: Tom Best & RPM",
+"venue": "Grenzwert",
+"date": "2026-12-18",
+"source": "crawler",
+"time": "22:00",
+"style": "Rock’n’Roll, R&B",
+"url": "https://grenzwert.ch/programm/",
+"category": "Konzert / Rock’n’Roll"
 },
 "2026-12-18-bambusnest-c-christmas-semesterendparty-basel": {
 "title": "Christmas SemesterENDparty Basel",
@@ -3079,7 +3186,8 @@
 "time": "22:00",
 "end": "04:00",
 "url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/bomba-reggaeton-basel-7488974547485469125.html",
-"category": "Party"
+"category": "Party",
+"price": "ab CHF 0.05"
 },
 "2026-12-19-elysia-elysia-samstag-19-dezember": {
 "title": "Elysia Samstag 19. Dezember",
@@ -3091,6 +3199,16 @@
 "category": "Party",
 "end": "08:00",
 "price": "ab CHF 30"
+},
+"2026-12-19-grenzwert-dersu": {
+"title": "Dersu",
+"venue": "Grenzwert",
+"date": "2026-12-19",
+"source": "crawler",
+"time": "22:00",
+"style": "World Music",
+"url": "https://grenzwert.ch/programm/",
+"category": "Anderes"
 },
 "2026-12-19-club-cello-e-club-cello-x-wgs": {
 "title": "club cello x wgs",
@@ -3195,6 +3313,15 @@
 "url": "https://eventfrog.ch/de/p/konzerte/kirchenmusik/g-f-haendel-messiah-basel-7532791152983957266.html",
 "category": "Konzert"
 },
+"2026-12-20-grenzwert-wir-feiern-weihnachten": {
+"title": "Wir feiern Weihnachten",
+"venue": "Grenzwert",
+"date": "2026-12-20",
+"source": "crawler",
+"time": "",
+"url": "https://grenzwert.ch/programm/",
+"category": "Anderes"
+},
 "2026-12-21-theater-faut-bases-willy-haroun-s-jazz-night": {
 "title": "Bases - Willy Haroun's Jazz Night",
 "venue": "Theater Fauteuil - Tabourettli",
@@ -3267,6 +3394,15 @@
 "url": "https://eventfrog.ch/de/p/partys/charts-open-format/xmas-party-with-a-view-basel-7524487474069928426.html",
 "category": "Party"
 },
+"2026-12-25-grenzwert-tba": {
+"title": "TBA",
+"venue": "Grenzwert",
+"date": "2026-12-25",
+"source": "crawler",
+"time": "22:00",
+"url": "https://grenzwert.ch/programm/",
+"category": "Anderes"
+},
 "2026-12-25-das-viertel-heatwaves": {
 "title": "Heatwaves",
 "venue": "Das Viertel",
@@ -3336,6 +3472,16 @@
 "price": "ab CHF 0.05",
 "url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/mamacita-hot-latin-cool-urban-basel-7486864087537733237.html",
 "category": "Party"
+},
+"2026-12-26-grenzwert-burning-sole-records": {
+"title": "Burning Sole Records",
+"venue": "Grenzwert",
+"date": "2026-12-26",
+"source": "crawler",
+"time": "22:00",
+"style": "Funk",
+"url": "https://grenzwert.ch/programm/",
+"category": "Party / Funk"
 },
 "2026-12-26-club-cello-e-gayties": {
 "title": "Gayties",
@@ -3639,6 +3785,16 @@
 "url": "https://tickets.nordstern.com/en/c/nye-2555",
 "category": "Club / Elektronisch"
 },
+"2026-12-31-grenzwert-https-grenzwert-ch-wp-content-uploads-20": {
+"title": "[ ![](https://grenzwert.ch/wp-content/uploads/2025/09/Grenzwert_Logo_Schriftzug_weiss-1-3.png) ](https://grenzwert.ch/)",
+"venue": "Grenzwert",
+"date": "2026-12-31",
+"source": "crawler",
+"time": "",
+"style": "[ ![](https://grenzwert.ch/wp-content/uploads/2025/09/Logo_Amber_Bar_WEB_klein_n",
+"url": "https://grenzwert.ch/programm/",
+"category": "Anderes"
+},
 "2027-01-01-stadtcasino--neues-orchester-basel-offentliche-genera": {
 "title": "Neues Orchester Basel Öffentliche Generalprobe: Festliches Neujahrskonzert",
 "venue": "Stadtcasino Basel",
@@ -3680,6 +3836,28 @@
 "url": "https://eventfrog.ch/fr/p/soirees-fetes/soiree-a-theme/comportement-tropical-little-new-year-basel-7528936730155592587.html",
 "category": "Party"
 },
+"2027-01-02-das-viertel-let-the-year-begin-w-yoze": {
+"title": "LET the Year Begin w/ Yozé",
+"venue": "Das Viertel",
+"date": "2027-01-02",
+"source": "crawler",
+"time": "23:00",
+"end": "06:00",
+"price": "frei",
+"style": "Techno / Acid",
+"url": "https://www.dasviertel.ch/programmklub",
+"category": "Club / Techno"
+},
+"2027-01-03-peterskirche-orgelmatinee-vom-himmel-hoch": {
+"title": "Orgelmatinée \"Vom Himmel hoch\"",
+"venue": "Peterskirche",
+"date": "2027-01-03",
+"source": "crawler",
+"time": "11:15",
+"end": "11:45",
+"url": "https://eventfrog.ch/de/p/konzerte/kirchenmusik/orgelmatinee-vom-himmel-hoch-basel-7533538500999664464.html",
+"category": "Konzert"
+},
 "2027-01-03-rom-kath-kir-o-lady-devine": {
 "title": "O Lady Devine",
 "venue": "Röm.-kath. Kirche St. Anton",
@@ -3720,6 +3898,16 @@
 "price": "ab CHF 20",
 "url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/basler-madrigalisten-fireabend-3-winterzauber-basel-7476637766954056516.html",
 "category": "Konzert"
+},
+"2027-01-08-stadtcasino--philharmonia-frankfurt-wolfgang-amadeus-": {
+"title": "Philharmonia Frankfurt Wolfgang Amadeus MOZART",
+"venue": "Stadtcasino Basel",
+"date": "2027-01-08",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/philharmonia-frankfurt/",
+"category": "Konzert / Klassik",
+"doors": "18:30"
 },
 "2027-01-08-parterre-one-formel-80-die-80er-party-in-basel-mit-de": {
 "title": "Formel 80 - DIE 80er Party in Basel mit den Clips (Jan 2027)",
@@ -3854,6 +4042,17 @@
 "url": "https://eventfrog.ch/de/p/partys/disco/ue50-party-basel-basel-7447688980303201455.html",
 "category": "Party"
 },
+"2027-01-15-das-viertel-hits-the-one-and-only": {
+"title": "Hits - the ONE and Only",
+"venue": "Das Viertel",
+"date": "2027-01-15",
+"source": "crawler",
+"time": "23:00",
+"end": "06:00",
+"style": "HITS / CLASSIC / 90’s",
+"url": "https://www.dasviertel.ch/programmklub",
+"category": "Anderes"
+},
 "2027-01-16-wonderland-v-shopping-rave-at-wonderland-vintage-x-gi": {
 "title": "Shopping Rave at Wonderland Vintage x Girlsevent.ch",
 "venue": "Wonderland Vintage",
@@ -3896,6 +4095,17 @@
 "price": "ab CHF 15",
 "url": "https://eventfrog.ch/de/p/konzerte/hard-rock-heavy-metal/fight-from-within-nicolas-cage-fighter-support-tba-basel-7508128821482108677.html",
 "category": "Konzert"
+},
+"2027-01-16-das-viertel-30-30-xxl": {
+"title": "30:30 XXL",
+"venue": "Das Viertel",
+"date": "2027-01-16",
+"source": "crawler",
+"time": "23:00",
+"end": "06:00",
+"style": "House / HIP HOP",
+"url": "https://ticketing.dasviertel.ch/event/30-30-xxl-hwdaaa",
+"category": "Club / House"
 },
 "2027-01-17-stadtcasino--juan-jose-pena-aguirre-nicolas-comi-amg-": {
 "title": "Juan-José Peña Aguirre & Nicolas Comi AMG Rising Stars",
@@ -3950,6 +4160,16 @@
 "doors": "18:30",
 "end": "21:30"
 },
+"2027-01-22-musik-hug-ba-live-konzert-mit-marcella-carboni-jazz-a": {
+"title": "Live Konzert mit Marcella Carboni - Jazz auf der Harfe",
+"venue": "Musik Hug Basel",
+"date": "2027-01-22",
+"source": "crawler",
+"time": "18:45",
+"end": "21:00",
+"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/live-konzert-mit-marcella-carboni-jazz-auf-der-harfe-basel-7533515237741348903.html",
+"category": "Konzert"
+},
 "2027-01-22-stadtcasino--collegium-musicum-basel-ard-preisgewinne": {
 "title": "Collegium Musicum Basel ARD-Preisgewinner jubilieren triumphierend",
 "venue": "Stadtcasino Basel",
@@ -3992,6 +4212,17 @@
 "url": "https://eventfrog.ch/de/p/partys/swing/friday-hop-basel-7499415823989110755.html",
 "category": "Party"
 },
+"2027-01-22-das-viertel-rhyborn-w-snoritz": {
+"title": "Rhyborn w/ Snoritz",
+"venue": "Das Viertel",
+"date": "2027-01-22",
+"source": "crawler",
+"time": "23:00",
+"end": "06:00",
+"style": "Hardgroove / Bounce",
+"url": "https://ticketing.dasviertel.ch/event/vorlage-event-pnvy1u",
+"category": "Anderes"
+},
 "2027-01-23-casa-bethesd-babykonzerte-tanzende-tone-saison-2027": {
 "title": "Babykonzerte Tanzende Töne - Saison 2027",
 "venue": "Casa Bethesda",
@@ -4021,6 +4252,17 @@
 "time": "21:00",
 "url": "https://eventfrog.ch/de/p/partys/disco/tanznacht40-atlantis-basel-7435246136997210702.html",
 "category": "Party"
+},
+"2027-01-23-das-viertel-pazzoide-friends": {
+"title": "Pazzoide & Friends",
+"venue": "Das Viertel",
+"date": "2027-01-23",
+"source": "crawler",
+"time": "23:00",
+"end": "06:00",
+"style": "Tech House",
+"url": "https://ticketing.dasviertel.ch/event/pazzoide-friends-7gq8no",
+"category": "Club / Tech House"
 },
 "2027-01-23-sommercasino-how-to-stage": {
 "title": "«How To Stage»",
@@ -4100,6 +4342,15 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/mizmorim-voice-soul/",
 "category": "Konzert",
 "doors": "18:30"
+},
+"2027-01-28-sommercasino-for-artist-profile": {
+"title": "«… for Artist» Profile",
+"venue": "Sommercasino",
+"date": "2027-01-28",
+"source": "crawler",
+"time": "",
+"url": "https://sommercasino.ch/events/for-artist-profile-workshop/",
+"category": "Workshop"
 },
 "2027-01-29-h95-raum-fur-klangfuchse": {
 "title": "Klangfüchse",
@@ -4450,6 +4701,16 @@
 "url": "https://www.bassoverse.space/beats",
 "category": "Club / Midtempo"
 },
+"2027-02-07-peterskirche-orgelmatinee-lichtwarts": {
+"title": "Orgelmatinée: \"Lichtwärts\"",
+"venue": "Peterskirche",
+"date": "2027-02-07",
+"source": "crawler",
+"time": "11:15",
+"end": "11:45",
+"url": "https://eventfrog.ch/de/p/konzerte/kirchenmusik/orgelmatinee-lichtwaerts-basel-7533541266342028586.html",
+"category": "Konzert"
+},
 "2027-02-07-corrientes-sunday-hop": {
 "title": "Sunday Hop",
 "venue": "Corrientes",
@@ -4500,5 +4761,15 @@
 "doors": "19:15",
 "url": "https://sommercasino.ch/events/fragil-2/",
 "category": "Theater"
+},
+"2027-02-19-sommercasino-the-b-side-im-tramli": {
+"title": "The B-Side im Trämli",
+"venue": "Sommercasino",
+"date": "2027-02-19",
+"source": "crawler",
+"time": "21:00",
+"doors": "21:00",
+"url": "https://sommercasino.ch/events/the-b-side-im-traemli-2/",
+"category": "Party"
 }
 }
