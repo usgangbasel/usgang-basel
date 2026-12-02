@@ -1,34 +1,4 @@
 {
-"2026-11-17-martinskirch-the-gregorian-voices-die-nacht-der-1000-": {
-"title": "THE GREGORIAN VOICES - Die Nacht der 1000 Kerzen",
-"venue": "Martinskirche",
-"date": "2026-11-17",
-"source": "crawler",
-"time": "19:00",
-"end": "20:30",
-"url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/the-gregorian-voices-die-nacht-der-1000-kerzen-basel-7500919463321068010.html",
-"category": "Konzert"
-},
-"2026-11-17-gare-du-nord-am-sommer-erstickt-konzertszene-fur-viol": {
-"title": "«Am Sommer erstickt» – Konzertszene für Viola Solo: Geneviève Strosser & KP Werani",
-"venue": "Gare du Nord",
-"date": "2026-11-17",
-"source": "crawler",
-"time": "20:00",
-"style": "Konzert",
-"url": "https://www.garedunord.ch/de/programm/3176/am-sommer-erstickt",
-"category": "Konzert / Neue Musik"
-},
-"2026-11-17-saali-golden-hula-club": {
-"title": "HULA CLUB",
-"venue": "Sääli (Goldenes Fass)",
-"date": "2026-11-17",
-"source": "crawler",
-"time": "20:00",
-"doors": "19:30",
-"url": "https://www.goldenes-fass.ch/saali/",
-"category": "Konzert"
-},
 "2026-11-18-theater-base-kinderdisco": {
 "title": "Kinderdisco",
 "venue": "Theater Basel - Alte Billettkasse",
@@ -1606,6 +1576,16 @@
 "url": "https://www.dasviertel.ch/programmklub",
 "category": "Party / Open Format"
 },
+"2026-12-03-renee-ra-pius": {
+"title": "Ra Pius",
+"venue": "Renée",
+"date": "2026-12-03",
+"source": "crawler",
+"time": "23:00",
+"style": "Soul, Jazz, Beats",
+"url": "https://www.renee.ch",
+"category": "Konzert / Jazz"
+},
 "2026-12-04-barflirt-sin-single-party-alter-32-54": {
 "title": "SINGLE-PARTY Alter 32 – 54",
 "venue": "BarFlirt Single-Party",
@@ -1747,6 +1727,15 @@
 "url": "https://eventfrog.ch/en/p/parties/house-techno/pure-house-classics-1995-2010-basel-7524139678460547184.html",
 "category": "Party"
 },
+"2026-12-04-saali-golden-samstag-05-dez-22h-hammburg-calling": {
+"title": "**Samstag 05_Dez_22h:__Hammburg Calling",
+"venue": "Sääli (Goldenes Fass)",
+"date": "2026-12-04",
+"source": "crawler",
+"time": "22:00",
+"url": "https://www.goldenes-fass.ch/saali/",
+"category": "Anderes"
+},
 "2026-12-04-das-viertel-ciel-friends": {
 "title": "Ciel & Friends",
 "venue": "Das Viertel",
@@ -1766,6 +1755,16 @@
 "time": "23:00",
 "url": "https://tickets.nordstern.com/en/c/schrotthagen-2537",
 "category": "Club / Elektronisch"
+},
+"2026-12-04-renee-simon-sauerkraut": {
+"title": "Simon Sauerkraut",
+"venue": "Renée",
+"date": "2026-12-04",
+"source": "crawler",
+"time": "23:00",
+"style": "Synth Galaxy Delight",
+"url": "https://www.renee.ch",
+"category": "Anderes"
 },
 "2026-12-04-basso-lovebirds-kaleiko-2-lucky-diorp": {
 "title": "Lovebirds: Kaleiko, 2 Lucky, Diorp",
@@ -2031,6 +2030,16 @@
 "url": "https://ticketing.dasviertel.ch/event/boilingtrance-w-dj-guestlist-48d6jt",
 "category": "Club / Bounce"
 },
+"2026-12-05-renee-yuksel-ability": {
+"title": "Yüksel & Ability",
+"venue": "Renée",
+"date": "2026-12-05",
+"source": "crawler",
+"time": "23:00",
+"style": "World Groove, World Funk",
+"url": "https://www.renee.ch",
+"category": "Party / World Groove"
+},
 "2026-12-05-basso-basso-daydance": {
 "title": "BASSO DAYDANCE",
 "venue": "Basso",
@@ -2295,6 +2304,16 @@
 "category": "Konzert / Klassik",
 "doors": "18:30"
 },
+"2026-12-10-renee-neal-sugarman-organ-combo": {
+"title": "Neal Sugarman Organ Combo",
+"venue": "Renée",
+"date": "2026-12-10",
+"source": "crawler",
+"time": "21:00",
+"style": "Ron Magril - Guitar",
+"url": "https://www.renee.ch",
+"category": "Anderes"
+},
 "2026-12-10-bar-rouge-party-time-thursday": {
 "title": "Party Time - Thursday",
 "venue": "Bar Rouge",
@@ -2316,6 +2335,16 @@
 "style": "Open Format / POP / Charts",
 "url": "https://www.dasviertel.ch/programmklub",
 "category": "Party / Open Format"
+},
+"2026-12-10-renee-funky-corba": {
+"title": "Funky Čorba",
+"venue": "Renée",
+"date": "2026-12-10",
+"source": "crawler",
+"time": "23:00",
+"style": "Arabic, Afro, Ethiojazz, Funk",
+"url": "https://www.renee.ch",
+"category": "Konzert / Jazz"
 },
 "2026-12-11-freibad-ums-njip-x-mas-songs": {
 "title": "UMS'nJIP - X-mas Songs",
@@ -2424,6 +2453,16 @@
 "time": "23:00",
 "url": "https://tickets.nordstern.com/en/c/azyr-2067",
 "category": "Club / Elektronisch"
+},
+"2026-12-11-renee-lsdj": {
+"title": "LSDJ",
+"venue": "Renée",
+"date": "2026-12-11",
+"source": "crawler",
+"time": "23:00",
+"style": "Moonshake Disco",
+"url": "https://www.renee.ch",
+"category": "Party / Moonshake Disco"
 },
 "2026-12-12-sommercasino-sabine-rufener-und-das-huhn-grete": {
 "title": "Sabine Rufener und das Huhn Grete",
@@ -2653,6 +2692,16 @@
 "time": "23:00",
 "url": "https://www.kinker.ch/events/7440495526624134502",
 "category": "Club / Techno"
+},
+"2026-12-12-renee-reggae-soul-allnighter-tikita-mr-love-ki": {
+"title": "Reggae & Soul Allnighter: Tikita & Mr. Love Kiss Blue",
+"venue": "Renée",
+"date": "2026-12-12",
+"source": "crawler",
+"time": "23:00",
+"style": "Reggae, Soul, Cumbia",
+"url": "https://www.renee.ch",
+"category": "Party / Reggae"
 },
 "2026-12-12-stadtcasino--sing-mit-uns-firstclassics-orchestra-und": {
 "title": "Sing mit uns! Firstclassics Orchestra und Kinderchor unter der Leitung von Lorenz Indermühle",
@@ -2950,6 +2999,16 @@
 "url": "https://www.dasviertel.ch/programmklub",
 "category": "Party / Open Format"
 },
+"2026-12-17-renee-francesco-panettone-pat": {
+"title": "Francesco Panettone & Pat",
+"venue": "Renée",
+"date": "2026-12-17",
+"source": "crawler",
+"time": "23:00",
+"style": "Disco, Afrofunk, Jazzy House",
+"url": "https://www.renee.ch",
+"category": "Konzert / Jazz"
+},
 "2026-12-18-elys-boulder-friday-loft-dave-from-hollywood-dwarf-ze": {
 "title": "Friday Loft: Dave From Hollywood (Dwarf Zebu & SJ Vaseline)",
 "venue": "ELYS Boulderloft",
@@ -2958,6 +3017,16 @@
 "time": "19:00",
 "end": "23:00",
 "url": "https://eventfrog.ch/de/p/konzerte/indie-alternative/friday-loft-dave-from-hollywood-dwarf-zebu-sj-vaseline-basel-7523759632659018315.html",
+"category": "Konzert"
+},
+"2026-12-18-peterskirche-lichter-der-weihnacht-arianna-savall-pet": {
+"title": "Lichter der Weihnacht – Arianna Savall & Petter U. Johansen",
+"venue": "Peterskirche",
+"date": "2026-12-18",
+"source": "crawler",
+"time": "19:30",
+"end": "21:00",
+"url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/lichter-der-weihnacht-arianna-savall-petter-u-johansen-basel-7533112902619769250.html",
 "category": "Konzert"
 },
 "2026-12-18-feuerschiff--cabra-levante-jamila-the-other-heroes-x-": {
@@ -3065,6 +3134,16 @@
 "style": "Trance / Hardtrance / Hardgroove",
 "url": "https://ticketing.dasviertel.ch/event/ely-oaks-ool5vj",
 "category": "Club / Trance"
+},
+"2026-12-18-renee-down-in-diddy-wah-diddy-sonoflono-rumspr": {
+"title": "Down in Diddy Wah Diddy: Sonoflono & Rumspringa",
+"venue": "Renée",
+"date": "2026-12-18",
+"source": "crawler",
+"time": "23:00",
+"style": "60s wild style - The Blues you'd choose to never lose!",
+"url": "https://www.renee.ch",
+"category": "Konzert / 60s wild style - The Blues you'd choose to never lose!"
 },
 "2026-12-18-lora-masquerade-party-by-amibal": {
 "title": "Masquerade Party by AmiBâl",
@@ -3231,6 +3310,16 @@
 "url": "https://www.dasviertel.ch/programmklub",
 "category": "Club / Cruisen"
 },
+"2026-12-19-kaschemme-10-years-indie-rock": {
+"title": "10 YEARS INDIE ROCK",
+"venue": "Kaschemme",
+"date": "2026-12-19",
+"source": "crawler",
+"time": "23:00",
+"end": "05:00",
+"url": "https://www.kaschemme.ch/programm/2026/12/19/10-years-indie-rock",
+"category": "Anderes"
+},
 "2026-12-19-kinker-kinker-b2b": {
 "title": "KINKER B2B",
 "venue": "Kinker",
@@ -3249,6 +3338,16 @@
 "price": "ab CHF 10",
 "url": "https://eventfrog.ch/en/p/parties/dancehall/sound-bwoy-december-edition-basel-7525816282521823253.html",
 "category": "Party"
+},
+"2026-12-19-renee-dysfunct-keep-disco-evil": {
+"title": "Dysfunct & Keep Disco Evil",
+"venue": "Renée",
+"date": "2026-12-19",
+"source": "crawler",
+"time": "23:00",
+"style": "Italo Disco, 80's Electro, New Wave, House",
+"url": "https://www.renee.ch",
+"category": "Club / Italo Disco"
 },
 "2026-12-19-verein-auffa-jibbitekk-birthday-rave-vol-2": {
 "title": "Jibbitekk Birthday Rave vol.2",
@@ -3350,6 +3449,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/gospel/the-jackson-singers-world-of-gospel-basel-7473356193420863598.html",
 "category": "Konzert"
 },
+"2026-12-22-saali-golden-hula-club": {
+"title": "HULA CLUB",
+"venue": "Sääli (Goldenes Fass)",
+"date": "2026-12-22",
+"source": "crawler",
+"time": "20:00",
+"doors": "19:30",
+"url": "https://www.goldenes-fass.ch/saali/",
+"category": "Konzert"
+},
 "2026-12-23-das-viertel-instant-ravemas-xxl": {
 "title": "Instant Ravemas XXL",
 "venue": "Das Viertel",
@@ -3443,6 +3552,16 @@
 "url": "https://eventfrog.ch/de/p/partys/disco/back-to-90s-party-oke-basel-basel-7492521284351301171.html",
 "category": "Party"
 },
+"2026-12-26-kaschemme-supersonic-post-xmas-edition": {
+"title": "SUPERSONIC // POST-XMAS EDITION",
+"venue": "Kaschemme",
+"date": "2026-12-26",
+"source": "crawler",
+"time": "21:00",
+"end": "05:00",
+"url": "https://www.kaschemme.ch/programm/2026/12/26/supersonic-post-xmas-edition",
+"category": "Anderes"
+},
 "2026-12-26-kinker-kinker-x-fetish-by-caroline": {
 "title": "KINKER X FETISH by Caroline",
 "venue": "Kinker",
@@ -3513,6 +3632,16 @@
 "time": "23:00",
 "url": "https://tickets.nordstern.com/en/c/andrea-oliva-all-night-long-2545",
 "category": "Club / Elektronisch"
+},
+"2026-12-26-renee-jerogi": {
+"title": "Jerogi",
+"venue": "Renée",
+"date": "2026-12-26",
+"source": "crawler",
+"time": "23:00",
+"style": "Electronica, Indie Rock, Britpop, Disco",
+"url": "https://www.renee.ch",
+"category": "Club / Electronica"
 },
 "2026-12-27-geburtshaus--babykonzerte-basel": {
 "title": "Babykonzerte Basel",
@@ -3594,6 +3723,16 @@
 "time": "20:00",
 "url": "https://eventfrog.ch/de/p/konzerte/world-ethno/kolsimcha-jubilaeumskonzert-40-jahre-kolsimcha-basel-7477637290228981792.html",
 "category": "Konzert"
+},
+"2026-12-28-renee-a-alavi-shows-gospel-according-to-the-de": {
+"title": "A. Alavi Shows' Gospel According to the Devil",
+"venue": "Renée",
+"date": "2026-12-28",
+"source": "crawler",
+"time": "21:00",
+"style": "Cedric Vogel - Keys",
+"url": "https://www.renee.ch",
+"category": "Anderes"
 },
 "2026-12-29-musical-thea-the-harlem-gospel-singers": {
 "title": "The Harlem Gospel Singers",
@@ -3825,6 +3964,17 @@
 "category": "Konzert / Klassik",
 "doors": "18:30"
 },
+"2027-01-02-bar-rouge-best-of-2000s": {
+"title": "BEST OF 2000s",
+"venue": "Bar Rouge",
+"date": "2027-01-02",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/00s/best-of-2000s-basel-7533911976231090748.html",
+"category": "Party"
+},
 "2027-01-02-club-cello-e-comportement-tropical-little-new-year": {
 "title": "Comportement Tropical (Little New Year)",
 "venue": "Club Cello (ehem. Singer Klub)",
@@ -3888,6 +4038,15 @@
 "url": "https://sommercasino.ch/events/bubble-buster-jam-8/",
 "category": "Jam Session"
 },
+"2027-01-07-gare-du-nord-walk-in-im-gare-du-nord-raume-des-gare-d": {
+"title": "Walk-in im Gare du Nord: Räume des Gare du Nord mieten für private und geschäftliche Events",
+"venue": "Gare du Nord",
+"date": "2027-01-07",
+"source": "crawler",
+"time": "18:00",
+"url": "https://www.garedunord.ch/de/programm/3267/walkinimgaredunord",
+"category": "Konzert / Neue Musik"
+},
 "2027-01-07-kulturkirche-basler-madrigalisten-fireabend-3-winterz": {
 "title": "BASLER MADRIGALISTEN: FireAbend #3 - Winterzauber",
 "venue": "Kulturkirche Paulus",
@@ -3930,6 +4089,17 @@
 "price": "ab CHF 10",
 "url": "https://eventfrog.ch/de/p/konzerte/folk/dew-basel-7525949070717747464.html",
 "category": "Konzert"
+},
+"2027-01-08-club-cello-e-welcome-to-27": {
+"title": "WELCOME TO 27!",
+"venue": "Club Cello (ehem. Singer Klub)",
+"date": "2027-01-08",
+"source": "crawler",
+"time": "23:00",
+"end": "05:00",
+"price": "ab CHF 8.80",
+"url": "https://eventfrog.ch/de/p/partys/hip-hop-rap/welcome-to-27-basel-7533693232716248093.html",
+"category": "Party"
 },
 "2027-01-09-parterre-one-day-rave-delight": {
 "title": "Day Rave Delight",
@@ -4095,6 +4265,17 @@
 "price": "ab CHF 15",
 "url": "https://eventfrog.ch/de/p/konzerte/hard-rock-heavy-metal/fight-from-within-nicolas-cage-fighter-support-tba-basel-7508128821482108677.html",
 "category": "Konzert"
+},
+"2027-01-16-bar-rouge-bichota-reggaeton-royalty-edition": {
+"title": "Bichota - Reggaeton Royalty Edition",
+"venue": "Bar Rouge",
+"date": "2027-01-16",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/bichota-reggaeton-royalty-edition-basel-7533921027950139405.html",
+"category": "Party"
 },
 "2027-01-16-das-viertel-30-30-xxl": {
 "title": "30:30 XXL",
@@ -4679,6 +4860,17 @@
 "price": "ab CHF 15",
 "url": "https://eventfrog.ch/de/p/konzerte/pop-rock/elements-of-floyd-basel-7526618897618831052.html",
 "category": "Konzert"
+},
+"2027-02-06-bar-rouge-best-of-2000s": {
+"title": "BEST OF 2000s",
+"venue": "Bar Rouge",
+"date": "2027-02-06",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/00s/best-of-2000s-basel-7533918946044433668.html",
+"category": "Party"
 },
 "2027-02-06-lora-basel-afrobesque": {
 "title": "AFROBESQUE",
