@@ -1,132 +1,4 @@
 {
-"2026-11-18-theater-base-kinderdisco": {
-"title": "Kinderdisco",
-"venue": "Theater Basel - Alte Billettkasse",
-"date": "2026-11-18",
-"source": "crawler",
-"time": "15:00",
-"end": "18:00",
-"url": "https://eventfrog.ch/de/p/kinderveranstaltungen/kinderparty/kinderdisco-basel-7518246845245589246.html",
-"category": "Party"
-},
-"2026-11-18-stadtcasino--sinfonieorchester-basel-schicksal": {
-"category": "Konzert / Klassik",
-"date": "2026-11-18",
-"source": "crawler",
-"time": "19:30",
-"title": "Sinfonieorchester Basel: Schicksal",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/181126_sob/",
-"venue": "Stadtcasino Basel",
-"doors": "18:30"
-},
-"2026-11-18-valhalla-bas-atrophy-usa-confess-nor-comaniac-sui": {
-"title": "ATROPHY (USA) + CONFESS (NOR) + COMANIAC (SUI)",
-"venue": "Valhalla Basel",
-"date": "2026-11-18",
-"source": "crawler",
-"time": "20:00",
-"end": "23:30",
-"price": "ab CHF 25",
-"url": "https://eventfrog.ch/de/p/konzerte/hard-rock-heavy-metal/atrophy-usa-confess-nor-comaniac-sui-basel-7498409537948391483.html",
-"category": "Konzert"
-},
-"2026-11-19-kaschemme-uptown-dj-lab": {
-"title": "UPTOWN DJ-LAB",
-"venue": "Kaschemme",
-"date": "2026-11-19",
-"source": "crawler",
-"time": "18:00",
-"end": "22:00",
-"price": "frei",
-"url": "https://www.kaschemme.ch/programm/2026/djlab1119",
-"category": "Anderes"
-},
-"2026-11-19-kulturkirche-basler-madrigalisten-fireabend-2-herbstg": {
-"title": "BASLER MADRIGALISTEN: FireAbend #2 - Herbstgenuss",
-"venue": "Kulturkirche Paulus",
-"date": "2026-11-19",
-"source": "crawler",
-"time": "18:15",
-"end": "19:30",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/basler-madrigalisten-fireabend-2-herbstgenuss-basel-7476635286669135436.html",
-"category": "Konzert"
-},
-"2026-11-19-kulturraum-d-d-aiello-gutfleisch-keeper-of-the-flame": {
-"title": "D'Aiello & Gutfleisch - Keeper Of The Flame",
-"venue": "Kulturraum Doble A",
-"date": "2026-11-19",
-"source": "crawler",
-"time": "19:30",
-"end": "21:00",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/d-aiello-gutfleisch-keeper-of-the-flame-basel-7514251443928337383.html",
-"category": "Konzert"
-},
-"2026-11-19-stadtcasino--sinfonieorchester-basel-schicksal": {
-"title": "Sinfonieorchester Basel Schicksal",
-"venue": "Stadtcasino Basel",
-"date": "2026-11-19",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/191126_sob/",
-"category": "Konzert / Klassik",
-"doors": "18:30",
-"end": "21:20"
-},
-"2026-11-19-stadtcasino--kayhan-kalhor": {
-"category": "Konzert / Worldmusic",
-"date": "2026-11-19",
-"source": "crawler",
-"time": "20:00",
-"title": "Kayhan Kalhor",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/kayhan-kalhor/",
-"venue": "Stadtcasino Basel",
-"doors": "19:00"
-},
-"2026-11-19-atlantis-marc-amacher": {
-"title": "Marc Amacher",
-"venue": "Atlantis",
-"date": "2026-11-19",
-"source": "crawler",
-"time": "20:30",
-"end": "22:30",
-"price": "ab CHF 14",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/marc-amacher-basel-7479893320665200542.html",
-"category": "Konzert"
-},
-"2026-11-19-gare-du-nord-nachtstrom-115-maria-chavez": {
-"title": "Nachtstrom 115: Maria Chávez",
-"venue": "Gare du Nord",
-"date": "2026-11-19",
-"source": "crawler",
-"time": "21:00",
-"style": "Nachtstrom",
-"url": "https://www.garedunord.ch/de/programm/3238/nachtstrom-115",
-"category": "Konzert / Neue Musik",
-"end": "22:30"
-},
-"2026-11-19-das-viertel-studentenfutter-xxl": {
-"title": "Studentenfutter XXL",
-"venue": "Das Viertel",
-"date": "2026-11-19",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"price": "frei",
-"style": "Open Format / POP / Charts",
-"url": "https://www.dasviertel.ch/programmklub",
-"category": "Party / Open Format"
-},
-"2026-11-19-renee-red-integrate-orson-abram": {
-"title": "Red Integrate & Orson Abram",
-"venue": "Renée",
-"date": "2026-11-19",
-"source": "crawler",
-"time": "23:00",
-"style": "Post-Punk to Electronic",
-"url": "https://www.renee.ch",
-"category": "Club / Post-Punk to Electronic"
-},
 "2026-11-20-elys-boulder-friday-loft-dj-set-bar-im-elys-boulderlo": {
 "title": "Friday Loft: DJ-Set & Bar im ELYS Boulderloft",
 "venue": "ELYS Boulderloft",
@@ -2019,6 +1891,16 @@
 "url": "https://eventfrog.ch/de/p/partys/cocktailparty/azulu-invites-basel-7532799799084486865.html",
 "category": "Party"
 },
+"2026-12-05-alice-basel-brasil-cultura-xxl-edition": {
+"title": "Brasil Cultura XXL Edition",
+"venue": "Alice Basel",
+"date": "2026-12-05",
+"source": "crawler",
+"time": "23:00",
+"end": "06:00",
+"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/brasil-cultura-xxl-edition-basel-7534182031607004690.html",
+"category": "Party"
+},
 "2026-12-05-das-viertel-boiling-trance-w-dj-guestlist": {
 "title": "BOILING TRANCE w/ DJ GUESTLIST",
 "venue": "Das Viertel",
@@ -2711,6 +2593,16 @@
 "time": "",
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/sing_mit_uns/",
 "category": "Konzert / Klassik"
+},
+"2026-12-13-kaschemme-weil-sonntag-w-saraabb-live-beyond": {
+"title": "WEIL SONNTAG w/ SARAABB *live & BeYond",
+"venue": "Kaschemme",
+"date": "2026-12-13",
+"source": "crawler",
+"time": "11:00",
+"end": "22:00",
+"url": "https://www.kaschemme.ch/programm/2612/weilsonntag",
+"category": "Anderes"
 },
 "2026-12-13-sommercasino-tichu-turnier": {
 "title": "Tichu Turnier",
@@ -3459,6 +3351,17 @@
 "url": "https://www.goldenes-fass.ch/saali/",
 "category": "Konzert"
 },
+"2026-12-23-kaschemme-uptown-dj-lab": {
+"title": "UPTOWN DJ-LAB",
+"venue": "Kaschemme",
+"date": "2026-12-23",
+"source": "crawler",
+"time": "18:00",
+"end": "22:00",
+"price": "frei",
+"url": "https://www.kaschemme.ch/programm/261217/djlab-9gsbb",
+"category": "Anderes"
+},
 "2026-12-23-das-viertel-instant-ravemas-xxl": {
 "title": "Instant Ravemas XXL",
 "venue": "Das Viertel",
@@ -3752,6 +3655,17 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/29122026_wiener_johann_strauss/",
 "category": "Konzert",
 "doors": "19:00"
+},
+"2026-12-30-kaschemme-uptown-dj-lab": {
+"title": "UPTOWN DJ-LAB",
+"venue": "Kaschemme",
+"date": "2026-12-30",
+"source": "crawler",
+"time": "18:00",
+"end": "22:00",
+"price": "frei",
+"url": "https://www.kaschemme.ch/programm/261217/djlab-9gsbb-b4ybs",
+"category": "Anderes"
 },
 "2026-12-31-stadtcasino--sinfonieorchester-basel-silvesterkonzert": {
 "title": "Sinfonieorchester Basel Silvesterkonzert",
@@ -4666,6 +4580,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/lumiere-concerts-the-music-of-ludovico-einaudi-basel-7527681101575266592.html",
 "category": "Konzert"
 },
+"2027-01-30-literaturhau-lyrikfestival-basel-big-zis-dj-scarlett": {
+"title": "Lyrikfestival Basel: Big Zis & DJ Scarlett",
+"venue": "Literaturhaus",
+"date": "2027-01-30",
+"source": "crawler",
+"time": "21:00",
+"end": "22:30",
+"url": "https://eventfrog.ch/de/p/konzerte/hip-hop-rap/lyrikfestival-basel-big-zis-dj-scarlett-basel-7534293553939230792.html",
+"category": "Konzert"
+},
 "2027-01-31-geburtshaus--babykonzerte-basel": {
 "title": "Babykonzerte Basel",
 "venue": "Geburtshaus Matthea",
@@ -4963,5 +4887,15 @@
 "doors": "21:00",
 "url": "https://sommercasino.ch/events/the-b-side-im-traemli-2/",
 "category": "Party"
+},
+"2027-02-21-stadtcasino--kammerorchester-i-tempi-preistragerkonze": {
+"title": "Kammerorchester I TEMPI Preisträgerkonzert",
+"venue": "Stadtcasino Basel",
+"date": "2027-02-21",
+"source": "crawler",
+"time": "17:00",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/210227_i_tempi/",
+"category": "Konzert / Klassik",
+"doors": "16:30"
 }
 }
