@@ -1,167 +1,4 @@
 {
-"2026-11-20-elys-boulder-friday-loft-dj-set-bar-im-elys-boulderlo": {
-"title": "Friday Loft: DJ-Set & Bar im ELYS Boulderloft",
-"venue": "ELYS Boulderloft",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "19:00",
-"end": "23:00",
-"url": "https://eventfrog.ch/de/p/partys/afterwork/friday-loft-dj-set-bar-im-elys-boulderloft-basel-7523751097850168432.html",
-"category": "Party"
-},
-"2026-11-20-barakuba-sing-mit-mir-entdecke-das-ultimative-mit": {
-"title": "SING MIT MIR - Entdecke das ultimative Mitsing-Erlebnis",
-"venue": "Barakuba",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "20:00",
-"end": "21:30",
-"url": "https://eventfrog.ch/de/p/konzerte/pop-rock/sing-mit-mir-entdecke-das-ultimative-mitsing-erlebnis-basel-7507520432242696989.html",
-"category": "Konzert"
-},
-"2026-11-20-parkcafe-kle-concert-of-improvisation-piano-guitar": {
-"title": "Concert of improvisation: Piano & Guitar",
-"venue": "Parkcafé Kleiner Wassermann",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "20:00",
-"url": "https://eventfrog.ch/en/p/concerts/other-music-genres/concert-of-improvisation-piano-guitar-basel-7528752797220638594.html",
-"category": "Konzert"
-},
-"2026-11-20-sommercasino-tales-of-wrath-fest": {
-"title": "Tales of Wrath Fest",
-"venue": "Sommercasino",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "20:00",
-"doors": "20:00",
-"url": "https://sommercasino.ch/events/tales-of-wrath-fest/",
-"category": "Konzert"
-},
-"2026-11-20-atlantis-pat-cossar-band": {
-"title": "Pat Cossar & Band",
-"venue": "Atlantis",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "20:30",
-"end": "22:30",
-"price": "ab CHF 10",
-"url": "https://eventfrog.ch/de/p/konzerte/funk-soul/pat-cossar-band-basel-7473306599114678609.html",
-"category": "Konzert"
-},
-"2026-11-20-parterre-one-formel-dance-hits-nonstop": {
-"title": "Formel*Dance - Hits Nonstop!",
-"venue": "Parterre One",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "21:00",
-"end": "03:00",
-"price": "ab CHF 15",
-"url": "https://eventfrog.ch/de/p/partys/disco/formel-dance-hits-nonstop-basel-7482552589017441093.html",
-"category": "Party"
-},
-"2026-11-20-bar-rouge-red-friday": {
-"title": "RED FRIDAY",
-"venue": "Bar Rouge",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"price": "ab CHF 0.05",
-"url": "https://eventfrog.ch/de/p/partys/charts-open-format/red-friday-basel-7519057748425734325.html",
-"category": "Party"
-},
-"2026-11-20-club-cello-barrio-latino-latin-deluxe-party-mit-dj-": {
-"title": "BARRIO LATINO - Latin Deluxe Party mit DJ Pepe",
-"venue": "Club Cello",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/barrio-latino-latin-deluxe-party-mit-dj-pepe-basel-7520419364840939390.html",
-"category": "Party",
-"price": "ab CHF 8"
-},
-"2026-11-20-grenzwert-twister-tom-best-rpm": {
-"title": "Twister: Tom Best & RPM",
-"venue": "Grenzwert",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "22:00",
-"style": "Rock’n’Roll, R&B",
-"url": "https://grenzwert.ch/programm/",
-"category": "Konzert / Rock’n’Roll"
-},
-"2026-11-20-kinker-all-night-long-kohler": {
-"title": "ALL NIGHT LONG KÖHLER",
-"venue": "Kinker",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "22:00",
-"url": "https://www.kinker.ch/events/7523338569546498428",
-"category": "Club / Techno"
-},
-"2026-11-20-kinker-freitag-nacht": {
-"title": "Freitag Nacht",
-"venue": "Kinker",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "22:00",
-"url": "https://www.kinker.ch/events/7523338569546498428",
-"category": "Club / Techno"
-},
-"2026-11-20-candela-base-close-circle-by-amibal": {
-"title": "Close Circle by AmiBâl",
-"venue": "Candela Basel",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"price": "ab CHF 9",
-"url": "https://eventfrog.ch/de/p/partys/studierendenparty/close-circle-by-amibal-basel-7527771530312287250.html",
-"category": "Party"
-},
-"2026-11-20-das-viertel-hits-the-one-and-only": {
-"title": "Hits - the ONE and Only!",
-"venue": "Das Viertel",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "23:00",
-"end": "06:00",
-"style": "HITS / POP / 90s / 20s / 10s",
-"url": "https://ticketing.dasviertel.ch/event/hits-the-one-and-only-vixx6h",
-"category": "Party / HITS"
-},
-"2026-11-20-kaschemme-nica-akzent": {
-"title": "NICA//AKZENT",
-"venue": "Kaschemme",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "23:00",
-"end": "07:00",
-"url": "https://www.kaschemme.ch/programm/2026/11/20/nicaakzent",
-"category": "Anderes"
-},
-"2026-11-20-renee-down-in-diddy-wah-diddy-sonoflono-wicked": {
-"title": "Down in Diddy Wah Diddy: Sonoflono & Wicked Wiggler (Luzern)",
-"venue": "Renée",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "23:00",
-"style": "60s wild style - The Blues you'd choose to never lose!",
-"url": "https://www.renee.ch",
-"category": "Konzert / 60s wild style - The Blues you'd choose to never lose!"
-},
-"2026-11-20-basso-basso-oscillate-matze-sampler-live-og-lo": {
-"title": "Basso Oscillate: Matze Sampler (live), OG Lotti, Lydia Akut",
-"venue": "Basso",
-"date": "2026-11-20",
-"source": "crawler",
-"time": "",
-"style": "House, Techno, Live Electronica, Groove",
-"url": "https://www.bassoverse.space/beats",
-"category": "Club / House"
-},
 "2026-11-21-cafe-zwische-konzert-fur-babys": {
 "title": "Konzert für Babys",
 "venue": "Café Zwischenhalt Casa Bethesda",
@@ -2346,6 +2183,16 @@
 "url": "https://www.renee.ch",
 "category": "Party / Moonshake Disco"
 },
+"2026-12-12-theater-base-morning-concert-of-guitar-improvisation-": {
+"title": "Morning Concert of Guitar Improvisation — Serge Nabroskyn",
+"venue": "Theater Basel | Kleine Bühne",
+"date": "2026-12-12",
+"source": "crawler",
+"time": "11:30",
+"end": "12:30",
+"url": "https://eventfrog.ch/en/p/concerts/world-ethno/morning-concert-of-guitar-improvisation-serge-nabroskyn-basel-7534254697382689092.html",
+"category": "Konzert"
+},
 "2026-12-12-sommercasino-sabine-rufener-und-das-huhn-grete": {
 "title": "Sabine Rufener und das Huhn Grete",
 "venue": "Sommercasino",
@@ -3014,7 +2861,8 @@
 "time": "23:00",
 "end": "04:00",
 "url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/barrio-latino-xmas-edition-mit-dj-pepe-basel-7531011941898186334.html",
-"category": "Party"
+"category": "Party",
+"price": "ab CHF 8"
 },
 "2026-12-18-das-viertel-ely-oaks": {
 "title": "ELY Oaks",
@@ -3312,6 +3160,16 @@
 "time": "",
 "url": "https://grenzwert.ch/programm/",
 "category": "Anderes"
+},
+"2026-12-21-stadtcasino--tatsachlich-liebe-in-concert-film-mit-li": {
+"title": "Tatsächlich… Liebe in Concert Film mit Live-Orchester",
+"venue": "Stadtcasino Basel",
+"date": "2026-12-21",
+"source": "crawler",
+"time": "19:00",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/loveactually-copy/",
+"category": "Konzert / Klassik",
+"doors": "18:00"
 },
 "2026-12-21-theater-faut-bases-willy-haroun-s-jazz-night": {
 "title": "Bases - Willy Haroun's Jazz Night",
@@ -3868,6 +3726,17 @@
 "category": "Konzert / Klassik",
 "doors": "16:00"
 },
+"2027-01-01-bar-rouge-jukebox-night-choose-your-song": {
+"title": "JUKEBOX NIGHT - Choose Your Song!",
+"venue": "Bar Rouge",
+"date": "2027-01-01",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/charts-open-format/jukebox-night-choose-your-song-basel-7534591987669852824.html",
+"category": "Party"
+},
 "2027-01-02-stadtcasino--vivaldi-die-vier-jahreszeiten-philharmon": {
 "title": "Vivaldi - Die vier Jahreszeiten Philharmonie der Solisten",
 "venue": "Stadtcasino Basel",
@@ -4003,6 +3872,17 @@
 "price": "ab CHF 10",
 "url": "https://eventfrog.ch/de/p/konzerte/folk/dew-basel-7525949070717747464.html",
 "category": "Konzert"
+},
+"2027-01-08-bar-rouge-house-basel": {
+"title": "HOUSE BASEL",
+"venue": "Bar Rouge",
+"date": "2027-01-08",
+"source": "crawler",
+"time": "23:00",
+"end": "04:00",
+"price": "ab CHF 8",
+"url": "https://eventfrog.ch/en/p/parties/house-techno/house-basel-basel-7532904020052050887.html",
+"category": "Party"
 },
 "2027-01-08-club-cello-e-welcome-to-27": {
 "title": "WELCOME TO 27!",
@@ -4307,6 +4187,17 @@
 "url": "https://eventfrog.ch/de/p/partys/swing/friday-hop-basel-7499415823989110755.html",
 "category": "Party"
 },
+"2027-01-22-bar-rouge-red-friday": {
+"title": "RED FRIDAY",
+"venue": "Bar Rouge",
+"date": "2027-01-22",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/charts-open-format/red-friday-basel-7534614436377569440.html",
+"category": "Party"
+},
 "2027-01-22-das-viertel-rhyborn-w-snoritz": {
 "title": "Rhyborn w/ Snoritz",
 "venue": "Das Viertel",
@@ -4437,6 +4328,17 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/mizmorim-voice-soul/",
 "category": "Konzert",
 "doors": "18:30"
+},
+"2027-01-28-atlantis-songwriter-slam-26-27-4-akt": {
+"title": "SONGWRITER SLAM 26/27 (4. Akt)",
+"venue": "Atlantis",
+"date": "2027-01-28",
+"source": "crawler",
+"time": "20:30",
+"end": "22:30",
+"price": "ab CHF 8",
+"url": "https://eventfrog.ch/de/p/konzerte/singer-songwriter/songwriter-slam-26-27-4-akt-basel-7470106007311496543.html",
+"category": "Konzert"
 },
 "2027-01-28-sommercasino-for-artist-profile": {
 "title": "«… for Artist» Profile",
@@ -4878,6 +4780,26 @@
 "url": "https://sommercasino.ch/events/fragil-2/",
 "category": "Theater"
 },
+"2027-02-13-scala-basel-fliegerli-fasnachts-stuubete-in-basel": {
+"title": "Fliegerli - Fasnachts-Stuubete in Basel",
+"venue": "Scala Basel",
+"date": "2027-02-13",
+"source": "crawler",
+"time": "19:30",
+"end": "23:00",
+"price": "ab CHF 70",
+"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/fliegerli-fasnachts-stuubete-in-basel-basel-7483226363173820408.html",
+"category": "Konzert"
+},
+"2027-02-13-fiera-tanznacht40-basel": {
+"title": "Tanznacht40 - Basel",
+"venue": "Fiera",
+"date": "2027-02-13",
+"source": "crawler",
+"time": "21:00",
+"url": "https://eventfrog.ch/de/p/partys/pop-rock/tanznacht40-basel-basel-7487889772066672705.html",
+"category": "Party"
+},
 "2027-02-19-sommercasino-the-b-side-im-tramli": {
 "title": "The B-Side im Trämli",
 "venue": "Sommercasino",
@@ -4897,5 +4819,26 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/210227_i_tempi/",
 "category": "Konzert / Klassik",
 "doors": "16:30"
+},
+"2027-02-23-stadtcasino--poschner-probiert-sinfonieorchester-base": {
+"title": "Poschner probiert Sinfonieorchester Basel",
+"venue": "Stadtcasino Basel",
+"date": "2027-02-23",
+"source": "crawler",
+"time": "12:15",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/230227_pp/",
+"category": "Konzert / Klassik",
+"doors": "11:45",
+"end": "12:45"
+},
+"2027-02-23-stadtcasino--berliner-solisten-sextett-kammermusik-ba": {
+"title": "Berliner Solisten Sextett Kammermusik Basel",
+"venue": "Stadtcasino Basel",
+"date": "2027-02-23",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/230227_gfk/",
+"category": "Konzert / Klassik",
+"doors": "18:30"
 }
 }
