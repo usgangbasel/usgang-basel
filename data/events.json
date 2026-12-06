@@ -1,230 +1,4 @@
 {
-"2026-11-21-cafe-zwische-konzert-fur-babys": {
-"title": "Konzert für Babys",
-"venue": "Café Zwischenhalt Casa Bethesda",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "11:30",
-"end": "12:15",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/konzert-fuer-babys-basel-7528557542621874499.html",
-"category": "Konzert"
-},
-"2026-11-21-bar-rouge-la-rouge-electronic-day-rave-in-der-bar-": {
-"title": "LA ROUGE – Electronic Day Rave in der Bar Rouge Basel",
-"venue": "Bar Rouge",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "16:00",
-"end": "22:00",
-"price": "ab CHF 13.95",
-"url": "https://eventfrog.ch/de/p/partys/electronic-edm/la-rouge-electronic-day-rave-in-der-bar-rouge-basel-basel-7516083762305740983.html",
-"category": "Party"
-},
-"2026-11-21-sommercasino-rites-of-destruction-pt-vii": {
-"category": "Konzert / Metal",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "16:30",
-"title": "Rites of Destruction pt. VII",
-"url": "https://sommercasino.ch/events/rites-of-destruction-pt-vii/",
-"venue": "Sommercasino",
-"doors": "16:30"
-},
-"2026-11-21-kart-basel-a-rollschuh-disco": {
-"title": "Rollschuh Disco",
-"venue": "KART BASEL AG",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "17:00",
-"end": "23:59",
-"price": "ab CHF 5",
-"url": "https://eventfrog.ch/de/p/partys/sonstige-partys/rollschuh-disco-basel-7500909244306222099.html",
-"category": "Party"
-},
-"2026-11-21-theodorskirc-nocturne-ein-konzert-im-dunkeln": {
-"title": "Nocturne - Ein Konzert im Dunkeln",
-"venue": "Theodorskirche | Kirche",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "19:00",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/nocturne-ein-konzert-im-dunkeln-basel-7527756987934728835.html",
-"category": "Konzert"
-},
-"2026-11-21-kaschemme-der-indie-slot-w-cara-sonic-the-mile-hig": {
-"title": "DER INDIE SLOT w/ CARA SONIC & THE MILE HIGH CLUB",
-"venue": "Kaschemme",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "19:30",
-"end": "22:15",
-"url": "https://www.kaschemme.ch/programm/2026/11/21/der-indie-slot-w-cara-sonic-amp-the-mile-high-club",
-"category": "Anderes"
-},
-"2026-11-21-kulturraum-d-almar-trio": {
-"title": "Almar Trio",
-"venue": "Kulturraum Doble A",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "19:30",
-"end": "21:00",
-"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/almar-trio-basel-7514259180053600409.html",
-"category": "Konzert"
-},
-"2026-11-21-stadtcasino--basel-proms-2026": {
-"category": "Konzert / Klassik",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "19:30",
-"title": "Basel Proms 2026",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/basel-proms/",
-"venue": "Stadtcasino Basel",
-"doors": "18:30"
-},
-"2026-11-21-offene-kirch-u30-party-basel-80s-special": {
-"title": "Ü30-Party Basel (80s Special)",
-"venue": "Offene Kirche Elisabethen",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "20:00",
-"price": "ab CHF 25",
-"url": "https://eventfrog.ch/de/p/partys/disco/ue30-party-basel-80s-special-basel-7419157910922472069.html",
-"category": "Party"
-},
-"2026-11-21-soho-basel-pure-soho-s-finest": {
-"title": "PURE – SOHO'S FINEST",
-"venue": "soho basel",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "20:00",
-"end": "04:00",
-"url": "https://eventfrog.ch/de/p/partys/mottoparty/pure-soho-s-finest-basel-7514059911044552908.html",
-"category": "Party"
-},
-"2026-11-21-atlantis-disgroove": {
-"title": "Disgroove",
-"venue": "Atlantis",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "20:30",
-"end": "22:30",
-"price": "ab CHF 12.50",
-"url": "https://eventfrog.ch/de/p/konzerte/indie-alternative/disgroove-basel-7465704884022563490.html",
-"category": "Konzert"
-},
-"2026-11-21-cube-concept-15-years-fusion-caribe-anniversary-party": {
-"title": "15 YEARS FUSIÓN CARIBE - ANNIVERSARY PARTY",
-"venue": "Cube Concept Club @Bambusnest, Messeplatz 10 (1. Stock), Messe Basel, Schweiz",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "21:00",
-"end": "03:00",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/15-years-fusion-caribe-anniversary-party-basel-7521938782435726772.html",
-"category": "Party"
-},
-"2026-11-21-bar-futura-i-ll-house-you-at-bar-futura": {
-"title": "I'll House You at Bar Futura",
-"venue": "Bar Futura",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "22:00",
-"end": "02:00",
-"url": "https://eventfrog.ch/en/p/parties/house-techno/i-ll-house-you-at-bar-futura-basel-7526198614982420317.html",
-"category": "Party"
-},
-"2026-11-21-bar-rouge-bichota-back-to-2000s-vol-2": {
-"title": "Bichota - Back to 2000s Vol. 2",
-"venue": "Bar Rouge",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"price": "ab CHF 0.05",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/bichota-back-to-2000s-vol-2-basel-7518609259858251396.html",
-"category": "Party"
-},
-"2026-11-21-basso-lento-atric-live-maja-ohja-thomasson": {
-"category": "Club / House",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "22:00",
-"title": "Lento: Atric (live), Maja Ohja, Thomasson",
-"url": "https://www.bassoverse.space/programm/lento-21-11-2026",
-"venue": "Basso",
-"style": "Slow House, Dirty Bounce",
-"price": "Presale CHF 10"
-},
-"2026-11-21-grenzwert-burning-sole-records": {
-"title": "Burning Sole Records",
-"venue": "Grenzwert",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "22:00",
-"style": "Funk",
-"url": "https://grenzwert.ch/programm/",
-"category": "Party / Funk"
-},
-"2026-11-21-kinker-schranz": {
-"title": "SCHRANZ",
-"venue": "Kinker",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "22:00",
-"url": "https://www.kinker.ch/events/7523352255208140362",
-"category": "Club / Techno"
-},
-"2026-11-21-alice-club-fiesta-latina-alice-club-basel": {
-"title": "FIESTA LATINA @ ALICE CLUB BASEL",
-"venue": "Alice Club",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "23:00",
-"end": "05:00",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/fiesta-latina-alice-club-basel-basel-7523762151510566793.html",
-"category": "Party"
-},
-"2026-11-21-club-cello-e-purple-music-party": {
-"title": "purple music party",
-"venue": "Club Cello (ehem. Singer Klub)",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"url": "https://eventfrog.ch/de/p/partys/sonstige-partys/purple-music-party-basel-7521519910201103664.html",
-"category": "Party"
-},
-"2026-11-21-das-viertel-zweiklang-presents-hotlap": {
-"title": "Zweiklang Presents: Hotlap",
-"venue": "Das Viertel",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "23:00",
-"end": "06:00",
-"style": "Melodic House / Afrohouse / House",
-"url": "https://ticketing.dasviertel.ch/event/zweiklang-presents-hotlap-n6746y",
-"category": "Club / Melodic House"
-},
-"2026-11-21-kaschemme-indie-rock": {
-"title": "INDIE ROCK",
-"venue": "Kaschemme",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "23:00",
-"end": "06:00",
-"url": "https://www.kaschemme.ch/programm/2026/11/21/indie-rock",
-"category": "Anderes"
-},
-"2026-11-21-renee-soul-kollage-pinto-galli-whookey": {
-"title": "Soul Kollage: Pinto Galli & Whookey",
-"venue": "Renée",
-"date": "2026-11-21",
-"source": "crawler",
-"time": "23:00",
-"style": "Soul, Disco, Afro, Tropical",
-"url": "https://www.renee.ch",
-"category": "Party / Soul"
-},
 "2026-11-22-kulturraum-d-clark-dettwiler-hoi-leni-helene-bossert-": {
 "title": "Clark & Dettwiler - \" Hoi Leni\" - Helene Bossert vertont",
 "venue": "Kulturraum Doble A",
@@ -3851,6 +3625,16 @@
 "category": "Konzert / Klassik",
 "doors": "18:30"
 },
+"2027-01-08-gare-du-nord-double-bill-james-morley-enno-poppe-ense": {
+"title": "Double Bill: James Morley / Enno Poppe & Ensemble Contrechamps",
+"venue": "Gare du Nord",
+"date": "2027-01-08",
+"source": "crawler",
+"time": "20:00",
+"style": "Double Bill",
+"url": "https://www.garedunord.ch/de/programm/3241/double-bill-morley",
+"category": "Konzert / Neue Musik"
+},
 "2027-01-08-parterre-one-formel-80-die-80er-party-in-basel-mit-de": {
 "title": "Formel 80 - DIE 80er Party in Basel mit den Clips (Jan 2027)",
 "venue": "Parterre One",
@@ -4839,6 +4623,27 @@
 "time": "19:30",
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/230227_gfk/",
 "category": "Konzert / Klassik",
+"doors": "18:30"
+},
+"2027-02-24-stadtcasino--sinfonieorchester-basel-titan": {
+"title": "Sinfonieorchester Basel Titan",
+"venue": "Stadtcasino Basel",
+"date": "2027-02-24",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/240227_sob/",
+"category": "Konzert / Klassik",
+"doors": "18:30",
+"end": "21:30"
+},
+"2027-02-24-stadtcasino--virgile-barthe-amg-rising-stars": {
+"title": "Virgile Barthe AMG Rising Stars",
+"venue": "Stadtcasino Basel",
+"date": "2027-02-24",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/24022027_virgile_barthe/",
+"category": "Konzert",
 "doors": "18:30"
 }
 }
