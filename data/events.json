@@ -1,95 +1,4 @@
 {
-"2026-11-22-kulturraum-d-clark-dettwiler-hoi-leni-helene-bossert-": {
-"title": "Clark & Dettwiler - \" Hoi Leni\" - Helene Bossert vertont",
-"venue": "Kulturraum Doble A",
-"date": "2026-11-22",
-"source": "crawler",
-"time": "17:00",
-"end": "18:30",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/clark-dettwiler-hoi-leni-helene-bossert-vertont-basel-7514274009648787687.html",
-"category": "Konzert"
-},
-"2026-11-22-leonhardskir-konzert-sternenstaub-mit-obertonchor-par": {
-"title": "Konzert \"Sternenstaub\" mit Obertonchor Partial",
-"venue": "Leonhardskirche",
-"date": "2026-11-22",
-"source": "crawler",
-"time": "17:00",
-"end": "18:30",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/konzert-sternenstaub-mit-obertonchor-partial-basel-7525538181363586313.html",
-"category": "Konzert"
-},
-"2026-11-22-st-leonhards-konzert": {
-"title": "Konzert",
-"venue": "St.Leonhardskirche Basel",
-"date": "2026-11-22",
-"source": "crawler",
-"time": "17:00",
-"end": "18:30",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/konzert-basel-7518378357228102078.html",
-"category": "Konzert"
-},
-"2026-11-22-stadtcasino--philharmonische-orchester-basel-virtuoso": {
-"title": "Philharmonische Orchester Basel VIRTUOSO",
-"venue": "Stadtcasino Basel",
-"date": "2026-11-22",
-"source": "crawler",
-"time": "17:00",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/philharmonische-orchester-basel/",
-"category": "Konzert / Klassik",
-"doors": "16:00"
-},
-"2026-11-22-the-core-in-motion-entspannungskonzert": {
-"title": "In motion Entspannungskonzert",
-"venue": "the Core",
-"date": "2026-11-22",
-"source": "crawler",
-"time": "17:00",
-"end": "18:00",
-"price": "ab CHF 25",
-"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/in-motion-entspannungskonzert-basel-7516116733196802927.html",
-"category": "Konzert"
-},
-"2026-11-22-zunftsaal-sc-zwischen-himmel-und-erde": {
-"title": "Zwischen Himmel und Erde",
-"venue": "Zunftsaal Schmiedenhof, Basel",
-"date": "2026-11-22",
-"source": "crawler",
-"time": "17:00",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/zwischen-himmel-und-erde-basel-7527844602235112868.html",
-"category": "Konzert"
-},
-"2026-11-22-basler-munst-orgelkonzert-bach-italien-im-basler-muns": {
-"title": "Orgelkonzert - Bach & Italien im Basler Münster",
-"venue": "Basler Münster",
-"date": "2026-11-22",
-"source": "crawler",
-"time": "18:00",
-"end": "19:00",
-"url": "https://eventfrog.ch/de/p/konzerte/kirchenmusik/orgelkonzert-bach-italien-im-basler-muenster-basel-7526250347121089405.html",
-"category": "Konzert"
-},
-"2026-11-22-kaschemme-abgesagt": {
-"title": "ABGESAGT!",
-"venue": "Kaschemme",
-"date": "2026-11-22",
-"source": "crawler",
-"time": "19:00",
-"end": "23:59",
-"style": "Conquering Basilea",
-"url": "https://www.kaschemme.ch/programm/2026/11/22/conquering-basilea-fleshcrawl-avulsed-violentor",
-"category": "Anderes"
-},
-"2026-11-22-kaschemme-conquering-basilea-fleshcrawl-avulsed-vi": {
-"title": "Conquering Basilea: FLESHCRAWL, AVULSED, VIOLENTOR",
-"venue": "Kaschemme",
-"date": "2026-11-22",
-"source": "crawler",
-"time": "19:00",
-"end": "23:59",
-"url": "https://www.kaschemme.ch/programm/2026/11/22/conquering-basilea-fleshcrawl-avulsed-violentor",
-"category": "Anderes"
-},
 "2026-11-23-grenzwert-murder-monday": {
 "title": "Murder Monday",
 "venue": "Grenzwert",
@@ -2112,6 +2021,17 @@
 "style": "Slow House, Dirty Bounce",
 "price": "Presale CHF 10"
 },
+"2026-12-12-candela-base-sanja-vucic": {
+"title": "Sanja Vucic",
+"venue": "Candela Basel",
+"date": "2026-12-12",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 35",
+"url": "https://eventfrog.ch/de/p/konzerte/folk/sanja-vucic-basel-7535384855573463774.html",
+"category": "Konzert"
+},
 "2026-12-12-club-parterr-friends-of-trance-part-19": {
 "title": "Friends of Trance - Part 19",
 "venue": "Club Parterre One Music",
@@ -2802,6 +2722,16 @@
 "style": "World Music",
 "url": "https://grenzwert.ch/programm/",
 "category": "Anderes"
+},
+"2026-12-19-restaurant-z-plattentaufe-von-dave-from-hollywood": {
+"title": "Plattentaufe von Dave From Hollywood",
+"venue": "Restaurant zum Goldenen Fass",
+"date": "2026-12-19",
+"source": "crawler",
+"time": "22:00",
+"price": "ab CHF 15",
+"url": "https://eventfrog.ch/de/p/konzerte/pop-rock/plattentaufe-von-dave-from-hollywood-basel-7535004755610833229.html",
+"category": "Konzert"
 },
 "2026-12-19-club-cello-e-club-cello-x-wgs": {
 "title": "club cello x wgs",
@@ -3729,6 +3659,17 @@
 "url": "https://sommercasino.ch/events/tanzbaer-basel/",
 "category": "Party"
 },
+"2027-01-09-club-cello-balsie": {
+"title": "Balsié",
+"venue": "Club Cello",
+"date": "2027-01-09",
+"source": "crawler",
+"time": "23:00",
+"end": "04:00",
+"price": "ab CHF 12",
+"url": "https://eventfrog.ch/en/p/parties/latin-salsa-bachata/balsie-basel-7535371159006669079.html",
+"category": "Party"
+},
 "2027-01-09-das-viertel-v-mit-leblanc": {
 "title": "V mit Leblanc",
 "venue": "Das Viertel",
@@ -3749,6 +3690,15 @@
 "style": "Midtempo, Deep House, Indie Dance, House",
 "url": "https://www.bassoverse.space/beats",
 "category": "Club / Midtempo"
+},
+"2027-01-10-gare-du-nord-wintergaste-2027-aus-den-fugen-von-alain": {
+"title": "WINTERGÄSTE 2027 – «Aus den Fugen» von Alain Claude Sulzer: Szenische Lesung",
+"venue": "Gare du Nord",
+"date": "2027-01-10",
+"source": "crawler",
+"time": "11:00",
+"url": "https://www.garedunord.ch/de/programm/3233/wintergaste-2027",
+"category": "Konzert / Neue Musik"
 },
 "2027-01-10-theater-faut-six-in-harmony-ein-bisschen-leichtsinn": {
 "title": "SIX IN HARMONY - EIN BISSCHEN LEICHTSINN ...",
@@ -4645,5 +4595,16 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/24022027_virgile_barthe/",
 "category": "Konzert",
 "doors": "18:30"
+},
+"2027-02-25-stadtcasino--sinfonieorchester-basel-titan": {
+"title": "Sinfonieorchester Basel Titan",
+"venue": "Stadtcasino Basel",
+"date": "2027-02-25",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/250227_sob/",
+"category": "Konzert / Klassik",
+"doors": "18:30",
+"end": "21:30"
 }
 }
