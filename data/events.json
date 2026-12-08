@@ -1,14 +1,4 @@
 {
-"2026-11-23-grenzwert-murder-monday": {
-"title": "Murder Monday",
-"venue": "Grenzwert",
-"date": "2026-11-23",
-"source": "crawler",
-"time": "20:00",
-"style": "Stand-up Comedy (English) · Eintritt frei",
-"url": "https://grenzwert.ch/programm/",
-"category": "Bühne / Stand-up Comedy (English) · Eintritt frei"
-},
 "2026-11-24-druckereihal-bondar": {
 "title": "Bondar",
 "venue": "Druckereihalle - Kultur im Ackermannshof",
@@ -1777,6 +1767,16 @@
 "category": "Konzert / Klassik",
 "doors": "18:30"
 },
+"2026-12-11-cantilena-amadava-live-konzert": {
+"title": "Amadava - Live-Konzert",
+"venue": "Cantilena",
+"date": "2026-12-11",
+"source": "crawler",
+"time": "20:00",
+"end": "22:00",
+"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/amadava-live-konzert-basel-7535747076858079602.html",
+"category": "Konzert"
+},
 "2026-12-11-freibad-ums-njip-a-christmas-carol": {
 "title": "UMS'nJIP - A Christmas Carol",
 "venue": "Freibad",
@@ -1865,6 +1865,16 @@
 "style": "Moonshake Disco",
 "url": "https://www.renee.ch",
 "category": "Party / Moonshake Disco"
+},
+"2026-12-11-basso-fritto-misto-ilia-sdem-kenzo-gorgonzola": {
+"title": "Fritto Misto: Ilia, SdeM, Kenzo, Gorgonzola",
+"venue": "Basso",
+"date": "2026-12-11",
+"source": "crawler",
+"time": "",
+"style": "house, garage, techno",
+"url": "https://www.bassoverse.space/beats",
+"category": "Club / House"
 },
 "2026-12-12-theater-base-morning-concert-of-guitar-improvisation-": {
 "title": "Morning Concert of Guitar Improvisation — Serge Nabroskyn",
@@ -2265,6 +2275,16 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/14122026_kob/",
 "category": "Konzert / Klassik",
 "doors": "18:30"
+},
+"2026-12-14-grenzwert-murder-monday": {
+"title": "Murder Monday",
+"venue": "Grenzwert",
+"date": "2026-12-14",
+"source": "crawler",
+"time": "20:00",
+"style": "Stand-up Comedy (English) · Eintritt frei",
+"url": "https://grenzwert.ch/programm/",
+"category": "Bühne / Stand-up Comedy (English) · Eintritt frei"
 },
 "2026-12-15-sommercasino-schmuck-gestalten-mit-noah-giger": {
 "title": "Schmuck gestalten mit Noah Giger",
