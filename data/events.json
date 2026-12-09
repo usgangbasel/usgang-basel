@@ -1,44 +1,4 @@
 {
-"2026-11-24-druckereihal-bondar": {
-"title": "Bondar",
-"venue": "Druckereihalle - Kultur im Ackermannshof",
-"date": "2026-11-24",
-"source": "crawler",
-"time": "20:00",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/bondar-basel-7528804724000222783.html",
-"category": "Konzert"
-},
-"2026-11-24-gare-du-nord-parametastrings-sonic-boom-percaso-strin": {
-"title": "«Parametastrings»: Sonic Boom – Percaso String Quartet & Carmel Curiel",
-"venue": "Gare du Nord",
-"date": "2026-11-24",
-"source": "crawler",
-"time": "20:00",
-"style": "Sonic Boom",
-"url": "https://www.garedunord.ch/de/programm/3099/sonic-boom-parametastrings",
-"category": "Konzert / Neue Musik",
-"end": "21:00"
-},
-"2026-11-24-saali-golden-hula-club": {
-"title": "HULA CLUB",
-"venue": "Sääli (Goldenes Fass)",
-"date": "2026-11-24",
-"source": "crawler",
-"time": "20:00",
-"doors": "19:30",
-"url": "https://www.goldenes-fass.ch/saali/",
-"category": "Konzert"
-},
-"2026-11-24-stadtcasino--vortrag-mit-robert-betz-was-dir-dein-kor": {
-"title": "Vortrag mit Robert Betz Was dir dein Körper sagen will!",
-"venue": "Stadtcasino Basel",
-"date": "2026-11-24",
-"source": "crawler",
-"time": "20:00",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/24112027-vortrag-mit-robert-betz/",
-"category": "Konzert",
-"doors": "19:00"
-},
 "2026-11-25-stadtcasino--maxime-trechsel-yixuan-kassia-ren-gabrie": {
 "title": "Maxime Trechsel, Yixuan Kassia Ren & Gabriel Webb AMG Rising Stars",
 "venue": "Stadtcasino Basel",
@@ -2753,6 +2713,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/pop-rock/plattentaufe-von-dave-from-hollywood-basel-7535004755610833229.html",
 "category": "Konzert"
 },
+"2026-12-19-saali-zum-go-plattentaufe-von-dave-from-hollywood": {
+"title": "Plattentaufe von Dave From Hollywood",
+"venue": "Sääli zum goldenen Fass",
+"date": "2026-12-19",
+"source": "crawler",
+"time": "22:00",
+"price": "ab CHF 15",
+"url": "https://eventfrog.ch/de/p/konzerte/pop-rock/plattentaufe-von-dave-from-hollywood-basel-7535004755610833229.html",
+"category": "Konzert"
+},
 "2026-12-19-club-cello-e-club-cello-x-wgs": {
 "title": "club cello x wgs",
 "venue": "Club Cello (ehem. Singer Klub)",
@@ -2997,6 +2967,17 @@
 "url": "https://grenzwert.ch/programm/",
 "category": "Anderes"
 },
+"2026-12-25-club-cello-m-x-mas-special": {
+"title": "X-Mas Special",
+"venue": "Club Cello, Marktplatz 34, 4001 Basel, CH",
+"date": "2026-12-25",
+"source": "crawler",
+"time": "23:00",
+"end": "04:00",
+"price": "ab CHF 5",
+"url": "https://eventfrog.ch/de/p/partys/dancehall/x-mas-special-basel-7533810484291609297.html",
+"category": "Party"
+},
 "2026-12-25-das-viertel-heatwaves": {
 "title": "Heatwaves",
 "venue": "Das Viertel",
@@ -3226,6 +3207,16 @@
 "source": "crawler",
 "time": "19:30",
 "url": "https://eventfrog.ch/de/p/konzerte/gospel/the-harlem-gospel-singers-basel-7478412938790851522.html",
+"category": "Konzert"
+},
+"2026-12-29-saali-golden-hula-club": {
+"title": "HULA CLUB",
+"venue": "Sääli (Goldenes Fass)",
+"date": "2026-12-29",
+"source": "crawler",
+"time": "20:00",
+"doors": "19:30",
+"url": "https://www.goldenes-fass.ch/saali/",
 "category": "Konzert"
 },
 "2026-12-29-stadtcasino--wiener-johann-strauss-konzert-gala-werke": {
@@ -3720,6 +3711,15 @@
 "url": "https://www.garedunord.ch/de/programm/3233/wintergaste-2027",
 "category": "Konzert / Neue Musik"
 },
+"2027-01-10-gare-du-nord-wintergaste-2027-aus-den-fugen-von-alain-1630": {
+"title": "WINTERGÄSTE 2027 – «Aus den Fugen» von Alain Claude Sulzer: Szenische Lesung",
+"venue": "Gare du Nord",
+"date": "2027-01-10",
+"source": "crawler",
+"time": "16:30",
+"url": "https://www.garedunord.ch/de/programm/3234/wintergaste-2027",
+"category": "Konzert / Neue Musik"
+},
 "2027-01-10-theater-faut-six-in-harmony-ein-bisschen-leichtsinn": {
 "title": "SIX IN HARMONY - EIN BISSCHEN LEICHTSINN ...",
 "venue": "Theater Fauteuil - Tabourettli",
@@ -4123,6 +4123,17 @@
 "category": "Konzert",
 "doors": "18:30"
 },
+"2027-01-29-das-viertel-sicnov-clubnacht-bs": {
+"title": "SICΛNOVΛ – «clubnacht BS»",
+"venue": "Das Viertel",
+"date": "2027-01-29",
+"source": "crawler",
+"time": "23:00",
+"end": "06:00",
+"style": "Tech House / Melodic House",
+"url": "https://ticketing.dasviertel.ch/event/sicnov-clubnacht-bs-0bmk66?fbclid=IwY2xjawWExrxleHRuA2FlbQIxMABwZG9mAWJyaWQRMGVMS3lpM0dRRmVhbmNSV05zcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfW4vRFSWF_1NqZ0dfqeAvhGCQd590IYEGrP7xWPIMRyUBEnHkbB5MlLd5Y9k_aem_jhGz5bTCZzxM71FdgvrIuA",
+"category": "Club / Tech House"
+},
 "2027-01-29-elysia-elysia-chlar-friends": {
 "title": "Elysia Chlär & Friends",
 "venue": "Elysia",
@@ -4277,6 +4288,17 @@
 "url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/mizmorim-kammermusik-festival-jewish-salon-reloaded-basel-7518625245151948616.html",
 "category": "Konzert"
 },
+"2027-01-31-atlantis-silver-groove": {
+"title": "Silver Groove",
+"venue": "Atlantis",
+"date": "2027-01-31",
+"source": "crawler",
+"time": "17:45",
+"end": "22:00",
+"price": "ab CHF 6",
+"url": "https://eventfrog.ch/de/p/partys/70s/silver-groove-basel-7530968012343523398.html",
+"category": "Party"
+},
 "2027-01-31-stadtcasino--le-concert-olympique-mit-kit-armstrong-a": {
 "title": "Le Concert Olympique mit Kit Armstrong AMG Solistenabende",
 "venue": "Stadtcasino Basel",
@@ -4368,6 +4390,16 @@
 "category": "Konzert / Klassik",
 "doors": "18:30"
 },
+"2027-02-05-sommercasino-decay-remains-i-delusionist-drill-flare-": {
+"title": "Decay Remains | I Delusionist | Drill | Flare (FR)",
+"venue": "Sommercasino",
+"date": "2027-02-05",
+"source": "crawler",
+"time": "18:00",
+"doors": "18:00",
+"url": "https://sommercasino.ch/events/decay-remains-i-delusionist-drill-flare-fr/",
+"category": "Konzert"
+},
 "2027-02-05-don-bosco-ba-parno-graszt-basel": {
 "title": "Parno Graszt // BASEL",
 "venue": "Don Bosco Basel",
@@ -4409,6 +4441,17 @@
 "price": "ab CHF 15",
 "url": "https://eventfrog.ch/de/p/konzerte/pop-rock/elements-of-floyd-basel-7526613628797123506.html",
 "category": "Konzert"
+},
+"2027-02-05-bar-rouge-above-the-city": {
+"title": "ABOVE THE CITY",
+"venue": "Bar Rouge",
+"date": "2027-02-05",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/charts-open-format/above-the-city-basel-7536055719834949832.html",
+"category": "Party"
 },
 "2027-02-06-sommercasino-aeons-of-darkness-v": {
 "title": "Aeons of Darkness V",
@@ -4626,5 +4669,25 @@
 "category": "Konzert / Klassik",
 "doors": "18:30",
 "end": "21:30"
+},
+"2027-02-27-sommercasino-metalcore-madness-vol-ii": {
+"title": "Metalcore Madness Vol. II",
+"venue": "Sommercasino",
+"date": "2027-02-27",
+"source": "crawler",
+"time": "19:00",
+"doors": "19:00",
+"url": "https://sommercasino.ch/events/metalcore-madness-vol-ii/",
+"category": "Konzert"
+},
+"2027-02-27-stadtcasino--till-reiners-das-ist-alles-teil-der-show": {
+"title": "Till Reiners Das ist alles Teil der Show",
+"venue": "Stadtcasino Basel",
+"date": "2027-02-27",
+"source": "crawler",
+"time": "20:00",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/270227_till_reiners/",
+"category": "Konzert",
+"doors": "19:00"
 }
 }
