@@ -1,25 +1,4 @@
 {
-"2026-11-25-stadtcasino--maxime-trechsel-yixuan-kassia-ren-gabrie": {
-"title": "Maxime Trechsel, Yixuan Kassia Ren & Gabriel Webb AMG Rising Stars",
-"venue": "Stadtcasino Basel",
-"date": "2026-11-25",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/maxime-trechsel/",
-"category": "Konzert",
-"doors": "18:30"
-},
-"2026-11-25-gare-du-nord-third-space-ensemble-bruit": {
-"title": "Third Space: Ensemble Bruit",
-"venue": "Gare du Nord",
-"date": "2026-11-25",
-"source": "crawler",
-"time": "20:00",
-"style": "Konzert",
-"url": "https://www.garedunord.ch/de/programm/3177/third-space",
-"category": "Konzert / Neue Musik",
-"end": "21:30"
-},
 "2026-11-26-kaschemme-uptown-dj-lab": {
 "title": "UPTOWN DJ-LAB",
 "venue": "Kaschemme",
@@ -2936,6 +2915,16 @@
 "url": "https://ticketing.dasviertel.ch/event/paolo-ferrara-16rvcr",
 "category": "Club / Techno"
 },
+"2026-12-25-peterskirche-feier-mit-licht-und-musik": {
+"title": "Feier mit Licht und Musik",
+"venue": "Peterskirche",
+"date": "2026-12-25",
+"source": "crawler",
+"time": "17:00",
+"end": "18:00",
+"url": "https://eventfrog.ch/de/p/konzerte/kirchenmusik/feier-mit-licht-und-musik-basel-7536689248465903745.html",
+"category": "Konzert"
+},
 "2026-12-25-bar-rouge-red-friday": {
 "title": "RED FRIDAY",
 "venue": "Bar Rouge",
@@ -3793,6 +3782,16 @@
 "url": "https://eventfrog.ch/de/p/partys/80s/rollschuh-disco-basel-7520753625922046943.html",
 "category": "Party"
 },
+"2027-01-16-gare-du-nord-strata-stone-voice-resonance-the-stone-a": {
+"title": "«STRATA» – stone / voice / resonance: The Stone Alphabet & SoloVoices",
+"venue": "Gare du Nord",
+"date": "2027-01-16",
+"source": "crawler",
+"time": "19:00",
+"style": "Konzert",
+"url": "https://www.garedunord.ch/de/programm/3181/strata",
+"category": "Konzert / Neue Musik"
+},
 "2027-01-16-offene-kirch-u30-party-basel": {
 "title": "Ü30-Party Basel",
 "venue": "Offene Kirche Elisabethen",
@@ -4111,6 +4110,16 @@
 "time": "14:00",
 "end": "14:40",
 "url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/klangfuechse-basel-7497579735200873965.html",
+"category": "Konzert"
+},
+"2027-01-29-basel-walden-winterliche-piano-gala-in-basel-julia-ha": {
+"title": "Winterliche Piano Gala in Basel Julia Hamos, Klavier",
+"venue": "Basel, Waldenburgerstrasse 34",
+"date": "2027-01-29",
+"source": "crawler",
+"time": "19:30",
+"end": "23:00",
+"url": "https://eventfrog.ch/de/p/konzerte/winterliche-piano-gala-in-basel-julia-hamos-klavier-basel-7536565920912678199.html",
 "category": "Konzert"
 },
 "2027-01-29-stadtcasino--abba-gold-emotion-tour-the-concert-show": {
@@ -4597,6 +4606,17 @@
 "url": "https://eventfrog.ch/de/p/partys/pop-rock/tanznacht40-basel-basel-7487889772066672705.html",
 "category": "Party"
 },
+"2027-02-18-valhalla-bas-kanine-a-night-in-texas": {
+"title": "Kanine & A Night in Texas",
+"venue": "Valhalla Basel",
+"date": "2027-02-18",
+"source": "crawler",
+"time": "20:00",
+"end": "22:00",
+"price": "ab CHF 15",
+"url": "https://eventfrog.ch/de/p/konzerte/hard-rock-heavy-metal/kanine-a-night-in-texas-basel-7516498732361238685.html",
+"category": "Konzert"
+},
 "2027-02-19-sommercasino-the-b-side-im-tramli": {
 "title": "The B-Side im Trämli",
 "venue": "Sommercasino",
@@ -4689,5 +4709,25 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/270227_till_reiners/",
 "category": "Konzert",
 "doors": "19:00"
+},
+"2027-02-28-stadtcasino--neues-orchester-basel-freiheit": {
+"title": "Neues Orchester Basel Freiheit",
+"venue": "Stadtcasino Basel",
+"date": "2027-02-28",
+"source": "crawler",
+"time": "17:00",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/28022027_nob/",
+"category": "Konzert / Klassik",
+"doors": "16:00"
+},
+"2027-02-28-stadtcasino--spirited-away-ein-konzertabend-mit-der-m": {
+"title": "Spirited Away Ein Konzertabend mit der Musik von Joe Hisaishi aus Hayao Miyazakis Animationsfilm «Chihiros Reise ins Zauberland» (Spirited Away)",
+"venue": "Stadtcasino Basel",
+"date": "2027-02-28",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/spirited-away/",
+"category": "Konzert",
+"doors": "18:30"
 }
 }
