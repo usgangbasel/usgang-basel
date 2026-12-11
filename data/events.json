@@ -1,89 +1,4 @@
 {
-"2026-11-26-kaschemme-uptown-dj-lab": {
-"title": "UPTOWN DJ-LAB",
-"venue": "Kaschemme",
-"date": "2026-11-26",
-"source": "crawler",
-"time": "18:00",
-"end": "22:00",
-"price": "frei",
-"url": "https://www.kaschemme.ch/programm/2026/djlab1126",
-"category": "Anderes"
-},
-"2026-11-26-stadtcasino--kayhan-kalhor": {
-"title": "Kayhan Kalhor",
-"venue": "Stadtcasino Basel",
-"date": "2026-11-26",
-"source": "crawler",
-"time": "20:00",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/26112026_kayhan-kalhor-verschiebetermin/",
-"category": "Konzert",
-"doors": "19:00"
-},
-"2026-11-26-atlantis-songwriter-slam-26-27-3-akt": {
-"title": "SONGWRITER SLAM 26/27 (3. Akt)",
-"venue": "Atlantis",
-"date": "2026-11-26",
-"source": "crawler",
-"time": "20:30",
-"end": "22:30",
-"price": "ab CHF 8",
-"url": "https://eventfrog.ch/de/p/konzerte/singer-songwriter/songwriter-slam-26-27-3-akt-basel-7470104766594430743.html",
-"category": "Konzert"
-},
-"2026-11-26-bar-rouge-party-time-thursday": {
-"title": "Party Time - Thursday",
-"venue": "Bar Rouge",
-"date": "2026-11-26",
-"source": "crawler",
-"time": "22:00",
-"end": "02:00",
-"url": "https://eventfrog.ch/de/p/partys/disco/party-time-thursday-basel-7531038920944971883.html",
-"category": "Party"
-},
-"2026-11-26-das-viertel-sportstudiparty-2026-dsbg": {
-"title": "Sportstudiparty 2026 Dsbg",
-"venue": "Das Viertel",
-"date": "2026-11-26",
-"source": "crawler",
-"time": "22:00",
-"end": "05:00",
-"style": "House / Techno",
-"url": "https://www.dasviertel.ch/programmklub",
-"category": "Club / House"
-},
-"2026-11-26-das-viertel-studentenfutter-xxl": {
-"title": "Studentenfutter XXL",
-"venue": "Das Viertel",
-"date": "2026-11-26",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"price": "frei",
-"style": "Open Format / POP / Charts",
-"url": "https://www.dasviertel.ch/programmklub",
-"category": "Party / Open Format"
-},
-"2026-11-26-parterre-one-studentenparty": {
-"title": "STUDENTENPARTY",
-"venue": "Parterre One",
-"date": "2026-11-26",
-"source": "crawler",
-"time": "23:00",
-"price": "ab CHF 9",
-"url": "https://eventfrog.ch/en/p/parties/student-party/studentenparty-basel-7523374380946062488.html",
-"category": "Party"
-},
-"2026-11-26-renee-el-sina": {
-"title": "El Sina",
-"venue": "Renée",
-"date": "2026-11-26",
-"source": "crawler",
-"time": "23:00",
-"style": "70's, Art Rock, Soul, Post-Punk",
-"url": "https://www.renee.ch",
-"category": "Party / 70's"
-},
 "2026-11-27-aula-gymnasi-gm-euphoric-disco-2026": {
 "title": "GM Euphoric Disco 2026",
 "venue": "Aula, Gymnasium am Münsterplatz",
@@ -3057,6 +2972,16 @@
 "url": "https://grenzwert.ch/programm/",
 "category": "Party / Funk"
 },
+"2026-12-26-alice-club-fiesta-latina-alice-club-basel": {
+"title": "FIESTA LATINA @ ALICE CLUB BASEL",
+"venue": "Alice Club",
+"date": "2026-12-26",
+"source": "crawler",
+"time": "23:00",
+"end": "05:00",
+"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/fiesta-latina-alice-club-basel-basel-7536929873358517814.html",
+"category": "Party"
+},
 "2026-12-26-club-cello-e-gayties": {
 "title": "Gayties",
 "venue": "Club Cello (ehem. Singer Klub)",
@@ -3813,6 +3738,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/hard-rock-heavy-metal/fight-from-within-nicolas-cage-fighter-support-tba-basel-7508128821482108677.html",
 "category": "Konzert"
 },
+"2027-01-16-gare-du-nord-strata-stone-voice-resonance-the-stone-a-2030": {
+"title": "«STRATA» – stone / voice / resonance: The Stone Alphabet & SoloVoices",
+"venue": "Gare du Nord",
+"date": "2027-01-16",
+"source": "crawler",
+"time": "20:30",
+"style": "Konzert",
+"url": "https://www.garedunord.ch/de/programm/3182/strata",
+"category": "Konzert / Neue Musik"
+},
 "2027-01-16-bar-rouge-bichota-reggaeton-royalty-edition": {
 "title": "Bichota - Reggaeton Royalty Edition",
 "venue": "Bar Rouge",
@@ -3834,6 +3769,16 @@
 "style": "House / HIP HOP",
 "url": "https://ticketing.dasviertel.ch/event/30-30-xxl-hwdaaa",
 "category": "Club / House"
+},
+"2027-01-16-basso-subshift-silas-marc-fuhrmann-chandrani": {
+"title": "Subshift: Silas, Marc Fuhrmann, Chandrani",
+"venue": "Basso",
+"date": "2027-01-16",
+"source": "crawler",
+"time": "",
+"style": "Techno, Progressive, Melodic",
+"url": "https://www.bassoverse.space/beats",
+"category": "Club / Techno"
 },
 "2027-01-17-stadtcasino--juan-jose-pena-aguirre-nicolas-comi-amg-": {
 "title": "Juan-José Peña Aguirre & Nicolas Comi AMG Rising Stars",
@@ -3897,6 +3842,16 @@
 "end": "21:00",
 "url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/live-konzert-mit-marcella-carboni-jazz-auf-der-harfe-basel-7533515237741348903.html",
 "category": "Konzert"
+},
+"2027-01-22-sommercasino-filmriss-musikquiz": {
+"title": "Filmriss Musikquiz",
+"venue": "Sommercasino",
+"date": "2027-01-22",
+"source": "crawler",
+"time": "19:00",
+"doors": "19:00",
+"url": "https://sommercasino.ch/events/filmriss-musikquiz/",
+"category": "Spiel & Spass"
 },
 "2027-01-22-stadtcasino--collegium-musicum-basel-ard-preisgewinne": {
 "title": "Collegium Musicum Basel ARD-Preisgewinner jubilieren triumphierend",
@@ -4011,6 +3966,16 @@
 "time": "",
 "url": "https://sommercasino.ch/events/how-to-stage-2/",
 "category": "Workshop"
+},
+"2027-01-24-khaus-set-on-osomo-horizontal-concert-liegekonzert-so": {
+"title": "OSOMO - HORIZONTAL CONCERT - Liegekonzert Sonntag 17 Uhr",
+"venue": "kHaus set on Basel’s Rhine promenade with views of the Old Town, kHaus is a vibr",
+"date": "2027-01-24",
+"source": "crawler",
+"time": "17:00",
+"end": "18:45",
+"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/osomo-horizontal-concert-liegekonzert-sonntag-17-uhr-basel-7537105205986333710.html",
+"category": "Konzert"
 },
 "2027-01-24-the-core-entspannungskonzert-von-in-motion": {
 "title": "Entspannungskonzert von In motion",
@@ -4616,6 +4581,28 @@
 "price": "ab CHF 15",
 "url": "https://eventfrog.ch/de/p/konzerte/hard-rock-heavy-metal/kanine-a-night-in-texas-basel-7516498732361238685.html",
 "category": "Konzert"
+},
+"2027-02-19-atlantis-laessig": {
+"title": "Laessig",
+"venue": "Atlantis",
+"date": "2027-02-19",
+"source": "crawler",
+"time": "20:30",
+"end": "22:30",
+"price": "ab CHF 12.50",
+"url": "https://eventfrog.ch/de/p/konzerte/pop-rock/laessig-basel-7485322673817441370.html",
+"category": "Konzert"
+},
+"2027-02-19-corrientes-friday-hop": {
+"title": "Friday Hop",
+"venue": "Corrientes",
+"date": "2027-02-19",
+"source": "crawler",
+"time": "20:30",
+"end": "00:30",
+"price": "ab CHF 10",
+"url": "https://eventfrog.ch/de/p/partys/swing/friday-hop-basel-7520200177342239450.html",
+"category": "Party"
 },
 "2027-02-19-sommercasino-the-b-side-im-tramli": {
 "title": "The B-Side im Trämli",
