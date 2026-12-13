@@ -1,320 +1,4 @@
 {
-"2026-11-28-quartiertref-kurdischer-musik-und-tanzabend": {
-"title": "Kurdischer Musik- und Tanzabend",
-"venue": "Quartiertreffpunkt KLYCK",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "18:00",
-"url": "https://eventfrog.ch/de/p/partys/disco/kurdischer-musik-und-tanzabend-basel-7518345400161452905.html",
-"category": "Party"
-},
-"2026-11-28-cube-concept-heimspiil-2026": {
-"title": "Heimspiil 2026",
-"venue": "Cube Concept Club",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "19:00",
-"end": "02:00",
-"price": "ab CHF 18",
-"url": "https://eventfrog.ch/de/p/fasnacht-fasching-karneval/party/heimspiil-2026-basel-7483083975059085632.html",
-"category": "Party"
-},
-"2026-11-28-dorfkirche-k-voce-all-you-need-is-love": {
-"title": "Voce: All You Need Is Love",
-"venue": "Dorfkirche Kleinhüningen",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "19:00",
-"end": "21:00",
-"url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/voce-all-you-need-is-love-basel-7472947621188868024.html",
-"category": "Konzert"
-},
-"2026-11-28-kleinbasel-kneipen-karussell-kleinbasel": {
-"title": "Kneipen-Karussell Kleinbasel",
-"venue": "Kleinbasel",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "19:00",
-"end": "23:30",
-"price": "ab CHF 10",
-"url": "https://eventfrog.ch/de/p/partys/afterwork/kneipen-karussell-kleinbasel-basel-7527005202160853712.html",
-"category": "Party"
-},
-"2026-11-28-peterskirche-chorklang-hoch3-drei-chore-singen-romant": {
-"title": "Chorklang hoch3 – Drei Chöre singen romantische Meisterwerke",
-"venue": "Peterskirche",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "19:00",
-"end": "20:00",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/chorklang-hoch3-drei-choere-singen-romantische-meisterwerke-basel-7517469346605567863.html",
-"category": "Konzert"
-},
-"2026-11-28-stadtcasino--basel-sinfonietta-jenseits-messiaen": {
-"category": "Konzert / Klassik",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "19:00",
-"title": "Basel Sinfonietta: Jenseits Messiaen",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/281126_sinfonietta/",
-"venue": "Stadtcasino Basel",
-"doors": "18:00"
-},
-"2026-11-28-kulturraum-d-duo-lacolla-maguna": {
-"title": "Duo Lacolla -Maguna",
-"venue": "Kulturraum Doble A",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "19:30",
-"end": "21:00",
-"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/duo-lacolla-maguna-basel-7514280987351641725.html",
-"category": "Konzert"
-},
-"2026-11-28-martinskirch-basler-bach-chor-bach-weihnachtsoratoriu": {
-"title": "Basler Bach-Chor: Bach – Weihnachtsoratorium I-VI, BWV 248",
-"venue": "Martinskirche",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "19:30",
-"end": "21:30",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/basler-bach-chor-bach-weihnachtsoratorium-i-vi-bwv-248-basel-7510988973738612623.html",
-"category": "Konzert"
-},
-"2026-11-28-basler-munst-basler-gospelnacht": {
-"title": "Basler Gospelnacht",
-"venue": "Basler Münster",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "20:00",
-"end": "21:15",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/basler-gospelnacht-basel-7525550285143443947.html",
-"category": "Konzert"
-},
-"2026-11-28-feuerschiff--asmaa-hamzaoui-bnat-timbouktou-x-trio-ze": {
-"title": "Asmâa Hamzaoui & Bnat Timbouktou x Trio Zeytouna in Basel",
-"venue": "Feuerschiff Gannet am Klybeckquai",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "20:00",
-"end": "22:30",
-"price": "ab CHF 15",
-"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/asmaa-hamzaoui-bnat-timbouktou-x-trio-zeytouna-in-basel-basel-7508114447925296936.html",
-"category": "Konzert"
-},
-"2026-11-28-gare-du-nord-hear-it-coming-andreas-eduardo-frank-uli": {
-"title": "«Hear It Coming»: Andreas Eduardo Frank, Uli Fussenegger, Thomas Giger, Jeanne Larrouturou, Sarah Maria Sun, Marcus Weiss & SWR Experimentalstudio",
-"venue": "Gare du Nord",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "20:00",
-"style": "Musiktheater/Performance",
-"url": "https://www.garedunord.ch/de/programm/3203/hear-it-coming",
-"category": "Bühne / Musiktheater",
-"end": "21:00"
-},
-"2026-11-28-kaserne-base-stress-a-late-night-with-stress": {
-"category": "Konzert / Rap",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "20:00",
-"title": "Stress – A Late Night With Stress",
-"url": "https://kaserne-basel.ch/de/events/stress",
-"venue": "Kaserne Basel"
-},
-"2026-11-28-sommercasino-prb-fescht": {
-"title": "PRB Fescht",
-"venue": "Sommercasino",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "20:00",
-"doors": "20:00",
-"url": "https://sommercasino.ch/events/prb-fescht/",
-"category": "Konzerte + Party"
-},
-"2026-11-28-atlantis-tanznacht40-atlantis": {
-"title": "Tanznacht40 - Atlantis",
-"venue": "Atlantis",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "21:00",
-"url": "https://eventfrog.ch/de/p/partys/disco/tanznacht40-atlantis-basel-7435246136720386563.html",
-"category": "Party"
-},
-"2026-11-28-parterre-one-schwarz-ton-depeche-mode-vs-the-cure": {
-"title": "Schwarz.Ton: Depeche Mode vs The Cure",
-"venue": "Parterre One",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "21:00",
-"end": "04:00",
-"price": "ab CHF 17",
-"url": "https://eventfrog.ch/de/p/partys/gothic-wave/schwarz-ton-depeche-mode-vs-the-cure-basel-7517912703731557956.html",
-"category": "Party"
-},
-"2026-11-28-renee-concert": {
-"title": "Concert",
-"venue": "Renée",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "21:00",
-"style": "Alternative Indie",
-"url": "https://www.renee.ch",
-"category": "Konzert / Alternative Indie"
-},
-"2026-11-28-saal1-kuchli-daft-punk-tribute-show-live-performance": {
-"title": "DAFT PUNK TRIBUTE SHOW (LIVE PERFORMANCE)",
-"venue": "Saal1 Küchlin Basel",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "21:00",
-"end": "23:30",
-"price": "ab CHF 30",
-"url": "https://eventfrog.ch/de/p/konzerte/house/daft-punk-tribute-show-live-performance-basel-7502088078242117179.html",
-"category": "Konzert"
-},
-"2026-11-28-bar-rouge-mamacita-hot-latin-cool-urban": {
-"title": "MAMACITA - HOT LATIN COOL URBAN",
-"venue": "Bar Rouge",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/mamacita-hot-latin-cool-urban-basel-7486822190362398420.html",
-"category": "Party"
-},
-"2026-11-28-grenzwert-dersu": {
-"title": "Dersu",
-"venue": "Grenzwert",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "22:00",
-"style": "World Musik",
-"url": "https://grenzwert.ch/programm/",
-"category": "Anderes"
-},
-"2026-11-28-kaschemme-10-jahre-neuprodukt": {
-"title": "10 JAHRE NEUPRODUKT",
-"venue": "Kaschemme",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "22:00",
-"end": "07:00",
-"url": "https://www.kaschemme.ch/programm/2611/neuprodukt",
-"category": "Anderes"
-},
-"2026-11-28-kinker-kinker-loves-techno": {
-"title": "KINKER Loves Techno",
-"venue": "Kinker",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "22:00",
-"url": "https://www.kinker.ch/events/7523348507727550972",
-"category": "Club / Techno"
-},
-"2026-11-28-alice-club-la-grande-notte-italiana-alice-club-base": {
-"title": "La Grande Notte Italiana @ Alice Club Basel",
-"venue": "Alice Club",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "23:00",
-"end": "05:00",
-"price": "ab CHF 8",
-"url": "https://eventfrog.ch/de/p/partys/hip-hop-rap/la-grande-notte-italiana-alice-club-basel-basel-7520502098175213557.html",
-"category": "Party"
-},
-"2026-11-28-buslinie-30-buslinie-30": {
-"title": "BUSLINIE 30",
-"venue": "Buslinie 30",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"price": "ab CHF 10",
-"url": "https://eventfrog.ch/de/p/partys/00s/buslinie-30-basel-7525572756450060517.html",
-"category": "Party"
-},
-"2026-11-28-candela-base-noche-colombiana-basel-parranda-navidena": {
-"title": "NOCHE COLOMBIANA BASEL (Parranda Navideña)",
-"venue": "CANDELA BASEL",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"price": "ab CHF 5",
-"url": "https://eventfrog.ch/en/p/parties/latin-salsa-bachata/noche-colombiana-basel-parranda-navidena-basel-7527748229292659687.html",
-"category": "Party"
-},
-"2026-11-28-club-cello-e-buslinie-30": {
-"title": "buslinie 30",
-"venue": "Club Cello (ehem. Singer Klub)",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"url": "https://eventfrog.ch/de/p/partys/sonstige-partys/buslinie-30-basel-7526247210461186420.html",
-"category": "Party"
-},
-"2026-11-28-das-viertel-gayties-special-edition-xxl": {
-"title": "Gayties - Special Edition XXL",
-"venue": "Das Viertel",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "23:00",
-"end": "05:00",
-"style": "ALL Time Hits Only",
-"url": "https://eventfrog.ch/de/p/partys/disco/gayties-special-7506618176907523786.html",
-"category": "Anderes"
-},
-"2026-11-28-lora-basel-afrobesque": {
-"title": "AFROBESQUE",
-"venue": "LORA BASEL",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/partys/house-techno/afrobesque-basel-7520587254785392545.html",
-"category": "Party"
-},
-"2026-11-28-nordstern-raw-x-nordstern-alignment-rouge-mha-iri-": {
-"title": "RAW x Nordstern: Alignment, Roüge, Mha Iri, Köhler",
-"venue": "Nordstern",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "23:00",
-"url": "https://tickets.nordstern.com/en/c/nordstern-x-raw-2521",
-"category": "Club / Elektronisch"
-},
-"2026-11-28-postkantine--amenthia-night-at-postkantine-w-conrad-p": {
-"title": "Amenthia night at Postkantine w/ Conrad Pack, Salma Rosa",
-"venue": "Postkantine Basel",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "23:00",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/en/p/parties/house-techno/amenthia-night-at-postkantine-w-conrad-pack-salma-rosa-basel-7523805761299831498.html",
-"category": "Party"
-},
-"2026-11-28-renee-lsdj": {
-"title": "LSDJ",
-"venue": "Renée",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "23:00",
-"style": "Moonshake Disco",
-"url": "https://www.renee.ch",
-"category": "Party / Moonshake Disco"
-},
-"2026-11-28-basso-ben-kaczor-invites-ben-kaczor-b2b-ludovi": {
-"title": "Ben Kaczor Invites: Ben Kaczor b2b Ludoviko all night long",
-"venue": "Basso",
-"date": "2026-11-28",
-"source": "crawler",
-"time": "",
-"style": "Dub Techno, Techno, Minimal",
-"url": "https://www.bassoverse.space/beats",
-"category": "Club / Dub Techno"
-},
 "2026-11-29-sommercasino-profi-workshop": {
 "title": "Profi-Workshop",
 "venue": "Sommercasino",
@@ -3376,6 +3060,17 @@
 "url": "https://eventfrog.ch/de/p/konzerte/folk/dew-basel-7525949070717747464.html",
 "category": "Konzert"
 },
+"2027-01-08-bar-rouge-red-friday": {
+"title": "RED FRIDAY",
+"venue": "Bar Rouge",
+"date": "2027-01-08",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/charts-open-format/red-friday-basel-7537594288735037534.html",
+"category": "Party"
+},
 "2027-01-08-bar-rouge-house-basel": {
 "title": "HOUSE BASEL",
 "venue": "Bar Rouge",
@@ -3663,6 +3358,16 @@
 "style": "Techno, Progressive, Melodic",
 "url": "https://www.bassoverse.space/beats",
 "category": "Club / Techno"
+},
+"2027-01-17-gare-du-nord-strata-stone-voice-resonance-the-stone-a": {
+"title": "«STRATA» – stone / voice / resonance: The Stone Alphabet & SoloVoices",
+"venue": "Gare du Nord",
+"date": "2027-01-17",
+"source": "crawler",
+"time": "15:00",
+"style": "Konzert",
+"url": "https://www.garedunord.ch/de/programm/3183/strata",
+"category": "Konzert / Neue Musik"
 },
 "2027-01-17-stadtcasino--juan-jose-pena-aguirre-nicolas-comi-amg-": {
 "title": "Juan-José Peña Aguirre & Nicolas Comi AMG Rising Stars",
@@ -3981,6 +3686,17 @@
 "category": "Konzert",
 "doors": "18:30"
 },
+"2027-01-29-bar-rouge-red-friday": {
+"title": "RED FRIDAY",
+"venue": "Bar Rouge",
+"date": "2027-01-29",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/charts-open-format/red-friday-basel-7537599413083976970.html",
+"category": "Party"
+},
 "2027-01-29-kaschemme-hey-hey-y2k-clubnacht-bs-kaschemme": {
 "title": "HEY, HEY Y2K! - CLUBNACHT BS KASCHEMME",
 "venue": "Kaschemme",
@@ -4124,6 +3840,17 @@
 "end": "22:30",
 "url": "https://eventfrog.ch/de/p/konzerte/hip-hop-rap/lyrikfestival-basel-big-zis-dj-scarlett-basel-7534293553939230792.html",
 "category": "Konzert"
+},
+"2027-01-30-bar-rouge-mamacita-hot-latin-cool-urban": {
+"title": "MAMACITA - HOT LATIN COOL URBAN",
+"venue": "Bar Rouge",
+"date": "2027-01-30",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/mamacita-hot-latin-cool-urban-basel-7537597447557677048.html",
+"category": "Party"
 },
 "2027-01-31-geburtshaus--babykonzerte-basel": {
 "title": "Babykonzerte Basel",
@@ -4620,6 +4347,16 @@
 "time": "19:30",
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/spirited-away/",
 "category": "Konzert",
+"doors": "18:30"
+},
+"2027-03-03-stadtcasino--adorno-quartett-kammermusik-um-halb-acht": {
+"title": "Adorno Quartett Kammermusik um halb acht",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-03",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/230327_k128/",
+"category": "Konzert / Klassik",
 "doors": "18:30"
 }
 }
