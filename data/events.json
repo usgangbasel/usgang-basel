@@ -1,175 +1,4 @@
 {
-"2026-11-29-sommercasino-profi-workshop": {
-"title": "Profi-Workshop",
-"venue": "Sommercasino",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "09:30",
-"url": "https://sommercasino.ch/events/profi-workshop/",
-"category": "Workshop"
-},
-"2026-11-29-kaschemme-weil-sonntag": {
-"title": "WEIL SONNTAG",
-"venue": "Kaschemme",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "10:00",
-"end": "22:00",
-"url": "https://www.kaschemme.ch/programm/2611/weilsonntag",
-"category": "Anderes"
-},
-"2026-11-29-geburtshaus--babykonzerte-basel": {
-"title": "Babykonzerte Basel",
-"venue": "Geburtshaus Matthea",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "11:00",
-"end": "11:40",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/babykonzerte-basel-basel-7511711114901591816.html",
-"category": "Konzert"
-},
-"2026-11-29-theater-base-maxi-musik-der-josa-mit-der-zauberfiedel": {
-"title": "maxi.musik: Der Josa mit der Zauberfiedel",
-"venue": "Theater Basel - Kleine Bühne",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "14:30",
-"end": "15:30",
-"url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/maxi-musik-der-josa-mit-der-zauberfiedel-basel-7518253256138575313.html",
-"category": "Konzert"
-},
-"2026-11-29-geburtshaus--babykonzerte-basel-1500": {
-"title": "Babykonzerte Basel",
-"venue": "Geburtshaus Matthea",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "15:00",
-"end": "15:40",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/babykonzerte-basel-basel-7511711363992926460.html",
-"category": "Konzert"
-},
-"2026-11-29-stadtcasino--eine-hommage-an-ludovico-einaudi-burak-c": {
-"title": "Eine Hommage an Ludovico Einaudi Burak Çebi",
-"venue": "Stadtcasino Basel",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "16:00",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/2026-11-29-burak_cebi-weltkonzerte/",
-"category": "Konzert",
-"doors": "15:00"
-},
-"2026-11-29-theater-base-maxi-musik-der-josa-mit-der-zauberfiedel-1630": {
-"title": "maxi.musik: Der Josa mit der Zauberfiedel",
-"venue": "Theater Basel - Kleine Bühne",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "16:30",
-"end": "17:30",
-"url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/maxi-musik-der-josa-mit-der-zauberfiedel-basel-7518253256197295674.html",
-"category": "Konzert"
-},
-"2026-11-29-theater-faut-rossano-sportiello-charl-du-plessis": {
-"title": "Rossano Sportiello & Charl du Plessis",
-"venue": "Theater Fauteuil - Tabourettli",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "16:30",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/rossano-sportiello-charl-du-plessis-basel-7469490326048120799.html",
-"category": "Konzert"
-},
-"2026-11-29-martinskirch-basler-bach-chor-bach-weihnachtsoratoriu": {
-"title": "Basler Bach-Chor: Bach – Weihnachtsoratorium I-VI, BWV 248",
-"venue": "Martinskirche",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "17:00",
-"end": "19:00",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/basler-bach-chor-bach-weihnachtsoratorium-i-vi-bwv-248-basel-7510989892492477776.html",
-"category": "Konzert"
-},
-"2026-11-29-peterskirche-chorklang-hoch3-drei-chore-singen-romant": {
-"title": "Chorklang hoch3 – Drei Chöre singen romantische Meisterwerke",
-"venue": "Peterskirche",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "17:00",
-"end": "18:00",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/chorklang-hoch3-drei-choere-singen-romantische-meisterwerke-basel-7517481072956853785.html",
-"category": "Konzert"
-},
-"2026-11-29-stadtcasino--neues-orchester-basel-nordischer-zauber": {
-"title": "Neues Orchester Basel Nordischer Zauber",
-"venue": "Stadtcasino Basel",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "17:00",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/29112026_nob/",
-"category": "Konzert / Klassik",
-"doors": "16:00"
-},
-"2026-11-29-theater-faut-4-lefanz-20-jahre-4-lefanz": {
-"title": "4-LEFANZ - 20 Jahre 4-lefanz",
-"venue": "Theater Fauteuil - Tabourettli",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "17:00",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/4-lefanz-20-jahre-4-lefanz-basel-7469490810909683542.html",
-"category": "Konzert"
-},
-"2026-11-29-theodorskirc-misatango-von-martin-palmeri": {
-"title": "Misatango von Martín Palmeri",
-"venue": "Theodorskirche | Kirche",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "17:00",
-"end": "18:30",
-"price": "ab CHF 5",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/misatango-von-martin-palmeri-basel-7491226334489753895.html",
-"category": "Konzert"
-},
-"2026-11-29-dorfkirche-k-voce-all-you-need-is-love": {
-"title": "Voce: All You Need Is Love",
-"venue": "Dorfkirche Kleinhüningen",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "19:00",
-"end": "21:00",
-"url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/voce-all-you-need-is-love-basel-7472948333134264696.html",
-"category": "Konzert"
-},
-"2026-11-29-gare-du-nord-hear-it-coming-andreas-eduardo-frank-uli": {
-"title": "«Hear It Coming»: Andreas Eduardo Frank, Uli Fussenegger, Thomas Giger, Jeanne Larrouturou, Sarah Maria Sun, Marcus Weiss & SWR Experimentalstudio",
-"venue": "Gare du Nord",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "19:00",
-"style": "Musiktheater/Performance",
-"url": "https://www.garedunord.ch/de/programm/3204/hear-it-coming",
-"category": "Bühne / Musiktheater",
-"end": "20:00"
-},
-"2026-11-29-basler-munst-basler-gospelnacht": {
-"title": "Basler Gospelnacht",
-"venue": "Basler Münster",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "20:00",
-"end": "21:15",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/basler-gospelnacht-basel-7525553411393074150.html",
-"category": "Konzert"
-},
-"2026-11-29-stadtcasino--eine-hommage-an-ludovico-einaudi-burak-c-2000": {
-"title": "Eine Hommage an Ludovico Einaudi Burak Çebi",
-"venue": "Stadtcasino Basel",
-"date": "2026-11-29",
-"source": "crawler",
-"time": "20:00",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/29112026-burak_cebi-weltkonzerte_2000/",
-"category": "Konzert",
-"doors": "19:00"
-},
 "2026-11-30-druckereihal-wandering-sounds": {
 "title": "Wandering Sounds",
 "venue": "Druckereihalle - Kultur im Ackermannshof",
@@ -1958,6 +1787,16 @@
 "url": "https://grenzwert.ch/programm/",
 "category": "Konzert / Rock’n’Roll"
 },
+"2026-12-18-alice-club-new-wave-alice-club-basel": {
+"title": "NEW WAVE @ ALICE CLUB BASEL",
+"venue": "Alice Club",
+"date": "2026-12-18",
+"source": "crawler",
+"time": "23:00",
+"end": "05:00",
+"url": "https://eventfrog.ch/de/p/partys/studierendenparty/new-wave-alice-club-basel-basel-7522882815836337090.html",
+"category": "Party"
+},
 "2026-12-18-bambusnest-c-christmas-semesterendparty-basel": {
 "title": "Christmas SemesterENDparty Basel",
 "venue": "Bambusnest Cube",
@@ -2366,6 +2205,16 @@
 "style": "Techno / Hardtechno",
 "url": "https://www.dasviertel.ch/programmklub",
 "category": "Club / Techno"
+},
+"2026-12-24-alice-club-new-wave-alice-club-basel": {
+"title": "NEW WAVE @ ALICE CLUB BASEL",
+"venue": "Alice Club",
+"date": "2026-12-24",
+"source": "crawler",
+"time": "23:00",
+"end": "05:00",
+"url": "https://eventfrog.ch/de/p/partys/studierendenparty/new-wave-alice-club-basel-basel-7522882971147222355.html",
+"category": "Party"
 },
 "2026-12-24-das-viertel-paolo-ferrara": {
 "title": "Paolo Ferrara",
@@ -2832,6 +2681,17 @@
 "url": "https://eventfrog.ch/de/p/partys/mottoparty/cabaret-bizarre-new-year-s-eve-basel-7518671662746749683.html",
 "category": "Party"
 },
+"2026-12-31-za-zaa-socia-silvester-w-starmachine-karaoke-band": {
+"title": "Silvester w/ Starmachine Karaoke Band",
+"venue": "Za Zaa Social Club",
+"date": "2026-12-31",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 20",
+"url": "https://eventfrog.ch/en/p/parties/karaoke/silvester-w-starmachine-karaoke-band-basel-7535991734267841440.html",
+"category": "Party"
+},
 "2026-12-31-club-cello-e-silvest-reunion-2": {
 "title": "silvest reunion 2",
 "venue": "Club Cello (ehem. Singer Klub)",
@@ -3092,6 +2952,17 @@
 "price": "ab CHF 8.80",
 "url": "https://eventfrog.ch/de/p/partys/hip-hop-rap/welcome-to-27-basel-7533693232716248093.html",
 "category": "Party"
+},
+"2027-01-08-das-viertel-coruba": {
+"title": "Coruba",
+"venue": "Das Viertel",
+"date": "2027-01-08",
+"source": "crawler",
+"time": "23:00",
+"end": "06:00",
+"style": "Afrobeat / Dancehall",
+"url": "https://ticketing.dasviertel.ch/event/coruba-soundsystem-bqt016",
+"category": "Party / Afrobeat"
 },
 "2027-01-08-kaschemme-astro-capricornus": {
 "title": "ASTRO:CAPRICORNUS",
@@ -3367,6 +3238,16 @@
 "time": "15:00",
 "style": "Konzert",
 "url": "https://www.garedunord.ch/de/programm/3183/strata",
+"category": "Konzert / Neue Musik"
+},
+"2027-01-17-gare-du-nord-strata-stone-voice-resonance-the-stone-a-1700": {
+"title": "«STRATA» – stone / voice / resonance: The Stone Alphabet & SoloVoices",
+"venue": "Gare du Nord",
+"date": "2027-01-17",
+"source": "crawler",
+"time": "17:00",
+"style": "Konzert",
+"url": "https://www.garedunord.ch/de/programm/3184/strata",
 "category": "Konzert / Neue Musik"
 },
 "2027-01-17-stadtcasino--juan-jose-pena-aguirre-nicolas-comi-amg-": {
@@ -3778,6 +3659,16 @@
 "end": "19:15",
 "url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/lumiere-concerts-cinema-magic-by-pavlina-piano-basel-7527674677633770136.html",
 "category": "Konzert"
+},
+"2027-01-30-happybeats-s-season-opening-happybeats": {
+"title": "Season Opening HappyBeats",
+"venue": "HappyBeats Season Opening",
+"date": "2027-01-30",
+"source": "crawler",
+"time": "18:00",
+"end": "01:00",
+"url": "https://eventfrog.ch/de/p/partys/house-techno/season-opening-happybeats-basel-7538171730944077809.html",
+"category": "Party"
 },
 "2027-01-30-fiera-mamagehttanzen-basel": {
 "title": "MAMAGEHTTANZEN Basel",
@@ -4328,6 +4219,17 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/270227_till_reiners/",
 "category": "Konzert",
 "doors": "19:00"
+},
+"2027-02-27-das-viertel-afrohaus-w-rosey-gold": {
+"title": "Afrohaus w/ Rosey Gold",
+"venue": "Das Viertel",
+"date": "2027-02-27",
+"source": "crawler",
+"time": "23:00",
+"end": "06:00",
+"style": "Afrohouse / Afrobeat",
+"url": "https://ticketing.dasviertel.ch/event/afrohaus-w-rosey-gold-nkycjg",
+"category": "Club / Afrohouse"
 },
 "2027-02-28-stadtcasino--neues-orchester-basel-freiheit": {
 "title": "Neues Orchester Basel Freiheit",
