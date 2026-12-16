@@ -1,54 +1,4 @@
 {
-"2026-12-01-sommercasino-bubble-buster-jam": {
-"title": "Bubble Buster Jam",
-"venue": "Sommercasino",
-"date": "2026-12-01",
-"source": "crawler",
-"time": "19:00",
-"doors": "19:00",
-"url": "https://sommercasino.ch/events/bubble-buster-jam-7/",
-"category": "Jam Session"
-},
-"2026-12-01-stadtcasino--hollywood-christmas": {
-"title": "Hollywood Christmas",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-01",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/01122026-hollywood-christmas/",
-"category": "Konzert",
-"doors": "18:30"
-},
-"2026-12-01-theater-faut-silvan-zingg-trio-gaste": {
-"title": "Silvan-Zingg-Trio & Gäste",
-"venue": "Theater Fauteuil - Kaisersaal",
-"date": "2026-12-01",
-"source": "crawler",
-"time": "19:30",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/silvan-zingg-trio-gaeste-basel-7487892412934694843.html",
-"category": "Konzert"
-},
-"2026-12-01-gare-du-nord-dada-remix-ensemble-aventure": {
-"title": "DADA Remix: Ensemble Aventure",
-"venue": "Gare du Nord",
-"date": "2026-12-01",
-"source": "crawler",
-"time": "20:00",
-"style": "Konzert",
-"url": "https://www.garedunord.ch/de/programm/3178/dada-remix",
-"category": "Konzert / Neue Musik",
-"end": "21:40"
-},
-"2026-12-01-saali-golden-hula-club": {
-"title": "HULA CLUB",
-"venue": "Sääli (Goldenes Fass)",
-"date": "2026-12-01",
-"source": "crawler",
-"time": "20:00",
-"doors": "19:30",
-"url": "https://www.goldenes-fass.ch/saali/",
-"category": "Konzert"
-},
 "2026-12-02-ggg-stadtbib-the-urban-country-club": {
 "title": "The Urban Country Club",
 "venue": "GGG Stadtbibliothek Basel West",
@@ -2848,6 +2798,16 @@
 "url": "https://sommercasino.ch/events/bubble-buster-jam-8/",
 "category": "Jam Session"
 },
+"2027-01-05-saali-golden-hula-club": {
+"title": "HULA CLUB",
+"venue": "Sääli (Goldenes Fass)",
+"date": "2027-01-05",
+"source": "crawler",
+"time": "20:00",
+"doors": "19:30",
+"url": "https://www.goldenes-fass.ch/saali/",
+"category": "Konzert"
+},
 "2027-01-07-gare-du-nord-walk-in-im-gare-du-nord-raume-des-gare-d": {
 "title": "Walk-in im Gare du Nord: Räume des Gare du Nord mieten für private und geschäftliche Events",
 "venue": "Gare du Nord",
@@ -3095,6 +3055,15 @@
 "category": "Konzert / Klassik",
 "doors": "18:30"
 },
+"2027-01-14-theater-faut-cantuccini-gottliche-zeiten": {
+"title": "Cantuccini - Göttliche Zeiten",
+"venue": "Theater Fauteuil - Tabourettli",
+"date": "2027-01-14",
+"source": "crawler",
+"time": "20:00",
+"url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/cantuccini-goettliche-zeiten-basel-7538898484717450902.html",
+"category": "Konzert"
+},
 "2027-01-15-barakuba-sing-mit-mir-entdecke-das-ultimative-mit": {
 "title": "SING MIT MIR! Entdecke das ultimative Mitsing-Erlebnis!",
 "venue": "Barakuba",
@@ -3114,6 +3083,15 @@
 "price": "ab CHF 25",
 "url": "https://eventfrog.ch/de/p/partys/disco/ue50-party-basel-basel-7447688980303201455.html",
 "category": "Party"
+},
+"2027-01-15-theater-faut-cantuccini-gottliche-zeiten": {
+"title": "Cantuccini - Göttliche Zeiten",
+"venue": "Theater Fauteuil - Tabourettli",
+"date": "2027-01-15",
+"source": "crawler",
+"time": "20:00",
+"url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/cantuccini-goettliche-zeiten-basel-7538898545706829666.html",
+"category": "Konzert"
 },
 "2027-01-15-das-viertel-hits-the-one-and-only": {
 "title": "Hits - the ONE and Only",
@@ -3177,6 +3155,15 @@
 "price": "ab CHF 25",
 "url": "https://eventfrog.ch/de/p/partys/disco/ue30-party-basel-basel-7419157692822852270.html",
 "category": "Party"
+},
+"2027-01-16-theater-faut-cantuccini-gottliche-zeiten": {
+"title": "Cantuccini - Göttliche Zeiten",
+"venue": "Theater Fauteuil - Tabourettli",
+"date": "2027-01-16",
+"source": "crawler",
+"time": "20:00",
+"url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/cantuccini-goettliche-zeiten-basel-7538898545778133443.html",
+"category": "Konzert"
 },
 "2027-01-16-valhalla-bas-fight-from-within-nicolas-cage-fighter-s": {
 "title": "Fight from Within & Nicolas Cage Fighter (support TBA",
@@ -3251,6 +3238,15 @@
 "url": "https://www.garedunord.ch/de/programm/3184/strata",
 "category": "Konzert / Neue Musik"
 },
+"2027-01-17-theater-faut-cantuccini-gottliche-zeiten": {
+"title": "Cantuccini - Göttliche Zeiten",
+"venue": "Theater Fauteuil - Tabourettli",
+"date": "2027-01-17",
+"source": "crawler",
+"time": "17:00",
+"url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/cantuccini-goettliche-zeiten-basel-7538898545832659396.html",
+"category": "Konzert"
+},
 "2027-01-17-stadtcasino--juan-jose-pena-aguirre-nicolas-comi-amg-": {
 "title": "Juan-José Peña Aguirre & Nicolas Comi AMG Rising Stars",
 "venue": "Stadtcasino Basel",
@@ -3323,6 +3319,16 @@
 "doors": "19:00",
 "url": "https://sommercasino.ch/events/filmriss-musikquiz/",
 "category": "Spiel & Spass"
+},
+"2027-01-22-druckereihal-saisonkonzert-4-dabei-sein": {
+"title": "Saisonkonzert 4  Dabei sein",
+"venue": "Druckereihalle - Kultur im Ackermannshof",
+"date": "2027-01-22",
+"source": "crawler",
+"time": "19:30",
+"end": "20:30",
+"url": "https://eventfrog.ch/de/p/konzerte/neue-musik-zeitgenoessisches/saisonkonzert-4-dabei-sein-basel-7538895673866901420.html",
+"category": "Konzert"
 },
 "2027-01-22-stadtcasino--collegium-musicum-basel-ard-preisgewinne": {
 "title": "Collegium Musicum Basel ARD-Preisgewinner jubilieren triumphierend",
@@ -3438,6 +3444,16 @@
 "style": "Tech House",
 "url": "https://ticketing.dasviertel.ch/event/pazzoide-friends-7gq8no",
 "category": "Club / Tech House"
+},
+"2027-01-23-basso-accept-all-cookies-invites-accept-all-co": {
+"title": "Accept all cookies Invites: Accept All Cookies, gldrsh, Johnny Ca$hmoney",
+"venue": "Basso",
+"date": "2027-01-23",
+"source": "crawler",
+"time": "",
+"style": "Techno, House",
+"url": "https://www.bassoverse.space/beats",
+"category": "Club / Techno"
 },
 "2027-01-23-sommercasino-how-to-stage": {
 "title": "«How To Stage»",
@@ -3752,6 +3768,17 @@
 "end": "04:00",
 "price": "ab CHF 0.05",
 "url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/mamacita-hot-latin-cool-urban-basel-7537597447557677048.html",
+"category": "Party"
+},
+"2027-01-30-candela-base-brasil-do-candela-grupo-odara": {
+"title": "Brasil do Candela ( Grupo Odara)",
+"venue": "Candela Basel",
+"date": "2027-01-30",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 12",
+"url": "https://eventfrog.ch/de/p/partys/sonstige-partys/brasil-do-candela-grupo-odara-basel-7538713930564131617.html",
 "category": "Party"
 },
 "2027-01-31-geburtshaus--babykonzerte-basel": {
@@ -4115,6 +4142,16 @@
 "url": "https://eventfrog.ch/de/p/partys/pop-rock/tanznacht40-basel-basel-7487889772066672705.html",
 "category": "Party"
 },
+"2027-02-13-basso-select-maeksll-all-night-long": {
+"title": "Select: MAEKSLL (All Night Long)",
+"venue": "Basso",
+"date": "2027-02-13",
+"source": "crawler",
+"time": "",
+"style": "Hypnotic Techno",
+"url": "https://www.bassoverse.space/beats",
+"category": "Club / Hypnotic Techno"
+},
 "2027-02-18-valhalla-bas-kanine-a-night-in-texas": {
 "title": "Kanine & A Night in Texas",
 "venue": "Valhalla Basel",
@@ -4169,6 +4206,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/folk/buradayz-ilkay-akkaya-azad-karahan-basel-7534377781884386008.html",
 "category": "Konzert"
 },
+"2027-02-20-parterre-one-schwarz-tanz": {
+"title": "Schwarz.Tanz",
+"venue": "Parterre One",
+"date": "2027-02-20",
+"source": "crawler",
+"time": "21:00",
+"price": "ab CHF 17",
+"url": "https://eventfrog.ch/de/p/partys/gothic-wave/schwarz-tanz-basel-7538928430974271929.html",
+"category": "Party"
+},
 "2027-02-21-stadtcasino--kammerorchester-i-tempi-preistragerkonze": {
 "title": "Kammerorchester I TEMPI Preisträgerkonzert",
 "venue": "Stadtcasino Basel",
@@ -4220,6 +4267,15 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/24022027_virgile_barthe/",
 "category": "Konzert",
 "doors": "18:30"
+},
+"2027-02-24-theater-faut-marie-clemence-zaitra-la-joie-est-manife": {
+"title": "Marie-Clémence Zaïtra - La joie est manifeste",
+"venue": "Theater Fauteuil - Tabourettli",
+"date": "2027-02-24",
+"source": "crawler",
+"time": "20:00",
+"url": "https://eventfrog.ch/de/p/konzerte/singer-songwriter/marie-clemence-zaitra-la-joie-est-manifeste-basel-7531359980345140687.html",
+"category": "Konzert"
 },
 "2027-02-25-stadtcasino--sinfonieorchester-basel-titan": {
 "title": "Sinfonieorchester Basel Titan",
@@ -4302,5 +4358,35 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/05032027_yulianna_avdeeva/",
 "category": "Konzert / Klassik",
 "doors": "18:30"
+},
+"2027-03-06-stadtcasino--la-cetra-basel-beethoven-im-originalklan": {
+"title": "La Cetra Basel Beethoven im Originalklang",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-06",
+"source": "crawler",
+"time": "19:00",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/06032027_la_cetra/",
+"category": "Konzert",
+"doors": "18:00"
+},
+"2027-03-06-stadtcasino--sarah-coponat-klavierabend": {
+"title": "Sarah Coponat Klavierabend",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-06",
+"source": "crawler",
+"time": "20:00",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/sarah-coponat/",
+"category": "Konzert",
+"doors": "19:00"
+},
+"2027-03-06-basso-basso-daydance": {
+"title": "BASSO DAYDANCE",
+"venue": "Basso",
+"date": "2027-03-06",
+"source": "crawler",
+"time": "",
+"style": "Midtempo, Deep House, Indie Dance, House",
+"url": "https://www.bassoverse.space/beats",
+"category": "Club / Midtempo"
 }
 }
