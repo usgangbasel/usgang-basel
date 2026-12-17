@@ -1,33 +1,4 @@
 {
-"2026-12-02-ggg-stadtbib-the-urban-country-club": {
-"title": "The Urban Country Club",
-"venue": "GGG Stadtbibliothek Basel West",
-"date": "2026-12-02",
-"source": "crawler",
-"time": "19:30",
-"end": "21:30",
-"url": "https://eventfrog.ch/de/p/konzerte/folk/the-urban-country-club-basel-7478740600197508431.html",
-"category": "Konzert"
-},
-"2026-12-02-stadtcasino--sergey-khachatryan-lusine-khachatryan-am": {
-"title": "Sergey Khachatryan & Lusine Khachatryan AMG Solistenabende",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-02",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/02122026-amg-solistenabende/",
-"category": "Konzert / Klassik",
-"doors": "19:30"
-},
-"2026-12-02-theater-faut-silvan-zingg-trio-gaste": {
-"title": "Silvan-Zingg-Trio & Gäste",
-"venue": "Theater Fauteuil - Kaisersaal",
-"date": "2026-12-02",
-"source": "crawler",
-"time": "19:30",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/silvan-zingg-trio-gaeste-basel-7487892469071262961.html",
-"category": "Konzert"
-},
 "2026-12-03-kaschemme-uptown-dj-lab": {
 "title": "UPTOWN DJ-LAB",
 "venue": "Kaschemme",
@@ -1924,6 +1895,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/pop-rock/plattentaufe-von-dave-from-hollywood-basel-7535004755610833229.html",
 "category": "Konzert"
 },
+"2026-12-19-candela-base-noche-colombiana-meets-my-space-basel": {
+"title": "NOCHE COLOMBIANA meets MY SPACE BASEL",
+"venue": "CANDELA BASEL",
+"date": "2026-12-19",
+"source": "crawler",
+"time": "23:00",
+"end": "04:00",
+"url": "https://eventfrog.ch/en/p/parties/latin-salsa-bachata/noche-colombiana-meets-my-space-basel-basel-7539044300425826049.html",
+"category": "Party"
+},
 "2026-12-19-club-cello-e-club-cello-x-wgs": {
 "title": "club cello x wgs",
 "venue": "Club Cello (ehem. Singer Klub)",
@@ -2393,6 +2374,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/singer-songwriter/rabea-runa-band-on-the-path-basel-7525657234837117554.html",
 "category": "Konzert"
 },
+"2026-12-27-cosmolux-bea-new-year-cosmolux-party": {
+"title": "New Year Cosmolux Party",
+"venue": "Cosmolux Beauty Salon",
+"date": "2026-12-27",
+"source": "crawler",
+"time": "17:00",
+"price": "ab CHF 10",
+"url": "https://eventfrog.ch/en/p/parties/new-year-s-eve-party/new-year-cosmolux-party-basel-7535707896639694190.html",
+"category": "Party"
+},
 "2026-12-27-theater-faut-kolsimcha-jubilaumskonzert-40-jahre-kols": {
 "title": "Kolsimcha - Jubiläumskonzert 40 Jahre Kolsimcha",
 "venue": "Theater Fauteuil - Tabourettli",
@@ -2788,6 +2779,15 @@
 "category": "Konzert / Klassik",
 "doors": "16:30"
 },
+"2027-01-04-sommercasino-schmuck-gestalten-mit-noah-giger": {
+"title": "Schmuck gestalten mit Noah Giger",
+"venue": "Sommercasino",
+"date": "2027-01-04",
+"source": "crawler",
+"time": "18:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-9/",
+"category": "Workshop"
+},
 "2027-01-05-sommercasino-bubble-buster-jam": {
 "title": "Bubble Buster Jam",
 "venue": "Sommercasino",
@@ -2945,6 +2945,15 @@
 "url": "https://eventfrog.ch/de/p/partys/house-techno/day-rave-delight-basel-7532103179019802838.html",
 "category": "Party"
 },
+"2027-01-09-vario-singer-songwriter-konzert-leben-krieg-fr": {
+"title": "Singer-Songwriter-Konzert: Leben, Krieg, Frieden",
+"venue": "vario",
+"date": "2027-01-09",
+"source": "crawler",
+"time": "19:00",
+"url": "https://eventfrog.ch/en/p/concerts/singer-songwriter/singer-songwriter-konzert-leben-krieg-frieden-basel-7538659128744356739.html",
+"category": "Konzert"
+},
 "2027-01-09-peterskirche-engadiner-kantorei-chorkonzert": {
 "title": "Engadiner Kantorei Chorkonzert",
 "venue": "Peterskirche",
@@ -3045,6 +3054,15 @@
 "url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/six-in-harmony-ein-bisschen-leichtsinn-basel-7475172306051928415.html",
 "category": "Konzert"
 },
+"2027-01-11-sommercasino-schmuck-gestalten-mit-noah-giger": {
+"title": "Schmuck gestalten mit Noah Giger",
+"venue": "Sommercasino",
+"date": "2027-01-11",
+"source": "crawler",
+"time": "18:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-5/",
+"category": "Workshop"
+},
 "2027-01-13-stadtcasino--maurice-steger-friends-amg-solistenabend": {
 "title": "Maurice Steger & Friends AMG Solistenabende",
 "venue": "Stadtcasino Basel",
@@ -3093,6 +3111,17 @@
 "url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/cantuccini-goettliche-zeiten-basel-7538898545706829666.html",
 "category": "Konzert"
 },
+"2027-01-15-bar-rouge-red-friday": {
+"title": "RED FRIDAY",
+"venue": "Bar Rouge",
+"date": "2027-01-15",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/charts-open-format/red-friday-basel-7538972498412458525.html",
+"category": "Party"
+},
 "2027-01-15-das-viertel-hits-the-one-and-only": {
 "title": "Hits - the ONE and Only",
 "venue": "Das Viertel",
@@ -3113,6 +3142,15 @@
 "end": "05:00",
 "url": "https://www.kaschemme.ch/programm/2027/1/15/gute-vorstze-schlechte-gewohnheiten",
 "category": "Anderes"
+},
+"2027-01-15-sommercasino-quarterdeck-wir-machen-weiter": {
+"title": "Quarterdeck – Wir machen weiter",
+"venue": "Sommercasino",
+"date": "2027-01-15",
+"source": "crawler",
+"time": "",
+"url": "https://sommercasino.ch/events/quarterdeck-wir-machen-weiter/",
+"category": "Konzert"
 },
 "2027-01-16-wonderland-v-shopping-rave-at-wonderland-vintage-x-gi": {
 "title": "Shopping Rave at Wonderland Vintage x Girlsevent.ch",
@@ -3257,6 +3295,15 @@
 "category": "Konzert",
 "doors": "18:30"
 },
+"2027-01-18-sommercasino-schmuck-gestalten-mit-noah-giger": {
+"title": "Schmuck gestalten mit Noah Giger",
+"venue": "Sommercasino",
+"date": "2027-01-18",
+"source": "crawler",
+"time": "18:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-10/",
+"category": "Workshop"
+},
 "2027-01-19-stadtcasino--trio-con-brio-copenhagen-kammermusik-bas": {
 "title": "Trio con Brio Copenhagen Kammermusik Basel",
 "venue": "Stadtcasino Basel",
@@ -3299,6 +3346,16 @@
 "category": "Konzert / Klassik",
 "doors": "18:30",
 "end": "21:30"
+},
+"2027-01-21-gare-du-nord-es-ist-nicht-leicht-es-ist-nicht-leicht-": {
+"title": "Es ist nicht leicht, es ist nicht leicht, es ist nicht leicht!: [in]operabilities",
+"venue": "Gare du Nord",
+"date": "2027-01-21",
+"source": "crawler",
+"time": "20:00",
+"style": "Musiktheater/Performance",
+"url": "https://www.garedunord.ch/de/programm/3265/es-ist-nicht-leicht",
+"category": "Bühne / Musiktheater"
 },
 "2027-01-22-musik-hug-ba-live-konzert-mit-marcella-carboni-jazz-a": {
 "title": "Live Konzert mit Marcella Carboni - Jazz auf der Harfe",
@@ -3405,6 +3462,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/babykonzerte-tanzende-toene-saison-2027-basel-7530366098643937835.html",
 "category": "Konzert"
 },
+"2027-01-23-sommercasino-cumbia-night": {
+"title": "Cumbia Night",
+"venue": "Sommercasino",
+"date": "2027-01-23",
+"source": "crawler",
+"time": "19:30",
+"doors": "19:30",
+"url": "https://sommercasino.ch/events/cumbia-night/",
+"category": "Konzert"
+},
 "2027-01-23-stadtcasino--stadtmusik-basel-galakonzert-2027": {
 "title": "Stadtmusik Basel Galakonzert 2027",
 "venue": "Stadtcasino Basel",
@@ -3422,6 +3489,16 @@
 "source": "crawler",
 "time": "21:00",
 "url": "https://eventfrog.ch/de/p/partys/disco/tanznacht40-atlantis-basel-7435246136997210702.html",
+"category": "Party"
+},
+"2027-01-23-bar-rouge-ecn-radio-presents-rnb-mixx-vs-tropicana": {
+"title": "ECN Radio presents RNB MIXX - vs Tropicana",
+"venue": "Bar Rouge",
+"date": "2027-01-23",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"url": "https://eventfrog.ch/de/p/partys/charts-open-format/ecn-radio-presents-rnb-mixx-vs-tropicana-basel-7538973604723048977.html",
 "category": "Party"
 },
 "2027-01-23-club-parterr-friends-of-trance-part-19": {
@@ -3485,6 +3562,15 @@
 "url": "https://eventfrog.ch/de/p/konzerte/world-ethno/entspannungskonzert-von-in-motion-basel-7516117076878093852.html",
 "category": "Konzert"
 },
+"2027-01-24-sommercasino-schmuck-gestalten-mit-noah-giger": {
+"title": "Schmuck gestalten mit Noah Giger",
+"venue": "Sommercasino",
+"date": "2027-01-24",
+"source": "crawler",
+"time": "18:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-11/",
+"category": "Workshop"
+},
 "2027-01-24-stadtcasino--basel-sinfonietta-ukraine-und-europa": {
 "title": "Basel Sinfonietta Ukraine und Europa",
 "venue": "Stadtcasino Basel",
@@ -3494,6 +3580,15 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/240127_sinfonietta/",
 "category": "Konzert / Klassik",
 "doors": "18:00"
+},
+"2027-01-25-sommercasino-schmuck-gestalten-mit-noah-giger": {
+"title": "Schmuck gestalten mit Noah Giger",
+"venue": "Sommercasino",
+"date": "2027-01-25",
+"source": "crawler",
+"time": "18:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-12/",
+"category": "Workshop"
 },
 "2027-01-25-stadtcasino--patent-ochsner-achtung-probe-die-neue-to": {
 "title": "Patent Ochsner Achtung: Probe! - Die neue Tour",
@@ -3574,6 +3669,16 @@
 "url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/klangfuechse-basel-7497579735200873965.html",
 "category": "Konzert"
 },
+"2027-01-29-sommercasino-panel-apero-clubnacht-bs-27": {
+"title": "Panel + Apéro | clubnacht BS 27",
+"venue": "Sommercasino",
+"date": "2027-01-29",
+"source": "crawler",
+"time": "18:30",
+"doors": "18:30",
+"url": "https://sommercasino.ch/events/panel-apero-clubnacht-bs-27/",
+"category": "Saal"
+},
 "2027-01-29-basel-walden-winterliche-piano-gala-in-basel-julia-ha": {
 "title": "Winterliche Piano Gala in Basel Julia Hamos, Klavier",
 "venue": "Basel, Waldenburgerstrasse 34",
@@ -3593,6 +3698,16 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/abbagold2027/",
 "category": "Konzert",
 "doors": "18:30"
+},
+"2027-01-29-bar-futura-futura-fusion-w-piotr-banas-5tet": {
+"title": "Futura Fusion w/ Piotr Banas 5tet",
+"venue": "Bar Futura",
+"date": "2027-01-29",
+"source": "crawler",
+"time": "20:00",
+"end": "02:00",
+"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/futura-fusion-w-piotr-banas-5tet-basel-7538996410030516335.html",
+"category": "Konzert"
 },
 "2027-01-29-bar-rouge-red-friday": {
 "title": "RED FRIDAY",
@@ -3614,6 +3729,15 @@
 "end": "04:00",
 "url": "https://www.kaschemme.ch/programm/2027/1/29/hey-hey-y2k-clubnacht-bs-kaschemme",
 "category": "Anderes"
+},
+"2027-01-29-sommercasino-plattenbau-clubnacht-bs-27": {
+"title": "Plattenbau | clubnacht BS 27",
+"venue": "Sommercasino",
+"date": "2027-01-29",
+"source": "crawler",
+"time": "22:00",
+"url": "https://sommercasino.ch/events/plattenbau-clubnacht-bs-27/",
+"category": "Party"
 },
 "2027-01-29-das-viertel-sicnov-clubnacht-bs": {
 "title": "SICΛNOVΛ – «clubnacht BS»",
@@ -3728,6 +3852,17 @@
 "url": "https://sommercasino.ch/events/cara-sonic-deaf-magpies/",
 "category": "Konzert"
 },
+"2027-01-30-voltahalle-bread-roses": {
+"title": "Bread & Roses",
+"venue": "Voltahalle",
+"date": "2027-01-30",
+"source": "crawler",
+"time": "20:00",
+"end": "21:00",
+"price": "ab CHF 10",
+"url": "https://eventfrog.ch/de/p/konzerte/chor/bread-roses-basel-7513893595826362837.html",
+"category": "Konzert"
+},
 "2027-01-30-atlantis-custard-pie": {
 "title": "Custard Pie",
 "venue": "Atlantis",
@@ -3823,6 +3958,17 @@
 "url": "https://eventfrog.ch/de/p/partys/70s/silver-groove-basel-7530968012343523398.html",
 "category": "Party"
 },
+"2027-01-31-voltahalle-bread-roses": {
+"title": "Bread & Roses",
+"venue": "Voltahalle",
+"date": "2027-01-31",
+"source": "crawler",
+"time": "18:30",
+"end": "19:30",
+"price": "ab CHF 10",
+"url": "https://eventfrog.ch/de/p/konzerte/chor/bread-roses-basel-7513897749286287427.html",
+"category": "Konzert"
+},
 "2027-01-31-stadtcasino--le-concert-olympique-mit-kit-armstrong-a": {
 "title": "Le Concert Olympique mit Kit Armstrong AMG Solistenabende",
 "venue": "Stadtcasino Basel",
@@ -3832,6 +3978,24 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/310127_kit_armstrong/",
 "category": "Konzert / Klassik",
 "doors": "18:30"
+},
+"2027-01-31-sommercasino-basements-basilisks": {
+"title": "Basements & Basilisks",
+"venue": "Sommercasino",
+"date": "2027-01-31",
+"source": "crawler",
+"time": "",
+"url": "https://sommercasino.ch/events/basement-basilisks/",
+"category": "Spiel&Spass"
+},
+"2027-02-01-sommercasino-schmuck-gestalten-mit-noah-giger": {
+"title": "Schmuck gestalten mit Noah Giger",
+"venue": "Sommercasino",
+"date": "2027-02-01",
+"source": "crawler",
+"time": "18:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-13/",
+"category": "Workshop"
 },
 "2027-02-01-stadtcasino--prof-dr-richard-david-precht-wie-ki-die-": {
 "title": "Prof. Dr. Richard David Precht Wie KI die Kultur abschafft",
@@ -3852,6 +4016,16 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/01022027_k128/",
 "category": "Konzert / Klassik",
 "doors": "18:30"
+},
+"2027-02-02-sommercasino-bubble-buster-jam": {
+"title": "Bubble Buster Jam",
+"venue": "Sommercasino",
+"date": "2027-02-02",
+"source": "crawler",
+"time": "19:00",
+"doors": "19:00",
+"url": "https://sommercasino.ch/events/bubble-buster-jam-9/",
+"category": "Jam Session"
 },
 "2027-02-02-stadtcasino--quatuor-modigliani-kammermusik-basel": {
 "title": "Quatuor Modigliani Kammermusik Basel",
@@ -3987,6 +4161,27 @@
 "url": "https://eventfrog.ch/de/p/partys/charts-open-format/above-the-city-basel-7536055719834949832.html",
 "category": "Party"
 },
+"2027-02-05-bar-rouge-jukebox-night-choose-your-song": {
+"title": "JUKEBOX NIGHT - Choose Your Song!",
+"venue": "Bar Rouge",
+"date": "2027-02-05",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/charts-open-format/jukebox-night-choose-your-song-basel-7538977770719713213.html",
+"category": "Party"
+},
+"2027-02-06-kitchen-ange-jazz-konzert-mit-saxophon-und-gitarre": {
+"title": "Jazz Konzert mit Saxophon und Gitarre",
+"venue": "Kitchen Angel",
+"date": "2027-02-06",
+"source": "crawler",
+"time": "18:00",
+"price": "ab CHF 30",
+"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/jazz-konzert-mit-saxophon-und-gitarre-basel-7536731158677068292.html",
+"category": "Konzert"
+},
 "2027-02-06-sommercasino-aeons-of-darkness-v": {
 "title": "Aeons of Darkness V",
 "venue": "Sommercasino",
@@ -4061,6 +4256,15 @@
 "url": "https://www.bassoverse.space/beats",
 "category": "Club / Midtempo"
 },
+"2027-02-07-sommercasino-kleidertausch": {
+"title": "Kleidertausch",
+"venue": "Sommercasino",
+"date": "2027-02-07",
+"source": "crawler",
+"time": "11:00",
+"url": "https://sommercasino.ch/events/kleidertausch-3/",
+"category": "Specials"
+},
 "2027-02-07-peterskirche-orgelmatinee-lichtwarts": {
 "title": "Orgelmatinée: \"Lichtwärts\"",
 "venue": "Peterskirche",
@@ -4091,6 +4295,15 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/07022027_patent_ochsner-copy/",
 "category": "Konzert",
 "doors": "19:00"
+},
+"2027-02-08-sommercasino-schmuck-gestalten-mit-noah-giger": {
+"title": "Schmuck gestalten mit Noah Giger",
+"venue": "Sommercasino",
+"date": "2027-02-08",
+"source": "crawler",
+"time": "18:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-14/",
+"category": "Workshop"
 },
 "2027-02-11-sommercasino-fragil": {
 "title": "Fragil",
@@ -4140,6 +4353,16 @@
 "source": "crawler",
 "time": "21:00",
 "url": "https://eventfrog.ch/de/p/partys/pop-rock/tanznacht40-basel-basel-7487889772066672705.html",
+"category": "Party"
+},
+"2027-02-13-sommercasino-night-circus": {
+"title": "Night Circus",
+"venue": "Sommercasino",
+"date": "2027-02-13",
+"source": "crawler",
+"time": "22:00",
+"doors": "22:00",
+"url": "https://sommercasino.ch/events/night-circus-2/",
 "category": "Party"
 },
 "2027-02-13-basso-select-maeksll-all-night-long": {
@@ -4204,6 +4427,16 @@
 "end": "23:00",
 "price": "ab CHF 25",
 "url": "https://eventfrog.ch/de/p/konzerte/folk/buradayz-ilkay-akkaya-azad-karahan-basel-7534377781884386008.html",
+"category": "Konzert"
+},
+"2027-02-20-sommercasino-robot-dog-funeral": {
+"title": "Robot Dog Funeral",
+"venue": "Sommercasino",
+"date": "2027-02-20",
+"source": "crawler",
+"time": "20:00",
+"doors": "20:00",
+"url": "https://sommercasino.ch/events/robot-dog-funeral/",
 "category": "Konzert"
 },
 "2027-02-20-parterre-one-schwarz-tanz": {
@@ -4287,6 +4520,17 @@
 "category": "Konzert / Klassik",
 "doors": "18:30",
 "end": "21:30"
+},
+"2027-02-25-markthalle-b-swissmarketplace-prasentiert-sulp-und-ve": {
+"title": "SwissMarketPlace präsentiert: SULP und Vent Negru",
+"venue": "Markthalle, Basel",
+"date": "2027-02-25",
+"source": "crawler",
+"time": "20:00",
+"end": "22:00",
+"price": "ab CHF 15",
+"url": "https://eventfrog.ch/de/p/konzerte/schlager-volksmusik/swissmarketplace-praesentiert-sulp-und-vent-negru-basel-7523684128291588667.html",
+"category": "Konzert"
 },
 "2027-02-27-sommercasino-metalcore-madness-vol-ii": {
 "title": "Metalcore Madness Vol. II",
@@ -4388,5 +4632,15 @@
 "style": "Midtempo, Deep House, Indie Dance, House",
 "url": "https://www.bassoverse.space/beats",
 "category": "Club / Midtempo"
+},
+"2027-03-07-stadtcasino--star-wars-live-in-concert": {
+"title": "Star Wars Live in Concert",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-07",
+"source": "crawler",
+"time": "18:00",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/070327_star_wars/",
+"category": "Konzert",
+"doors": "17:00"
 }
 }
