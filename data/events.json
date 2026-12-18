@@ -1,76 +1,4 @@
 {
-"2026-12-03-kaschemme-uptown-dj-lab": {
-"title": "UPTOWN DJ-LAB",
-"venue": "Kaschemme",
-"date": "2026-12-03",
-"source": "crawler",
-"time": "18:00",
-"end": "22:00",
-"price": "frei",
-"url": "https://www.kaschemme.ch/programm/2612/djlab03",
-"category": "Anderes"
-},
-"2026-12-03-stadtcasino--blind-symphony-ein-kammermusikerlebnis-i": {
-"title": "Blind Symphony Ein Kammermusikerlebnis in völliger Dunkelheit Bach, Pärt, Glass, Richter & Einaudi im Dunkeln",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-03",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/blind-symphony/",
-"category": "Konzert / Klassik",
-"doors": "18:30"
-},
-"2026-12-03-theater-faut-silvan-zingg-trio-gaste": {
-"title": "Silvan-Zingg-Trio & Gäste",
-"venue": "Theater Fauteuil - Kaisersaal",
-"date": "2026-12-03",
-"source": "crawler",
-"time": "19:30",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/silvan-zingg-trio-gaeste-basel-7487892469138372352.html",
-"category": "Konzert"
-},
-"2026-12-03-alice-club-kiss-night": {
-"title": "Kiss Night",
-"venue": "Alice Club",
-"date": "2026-12-03",
-"source": "crawler",
-"time": "20:00",
-"end": "02:00",
-"url": "https://eventfrog.ch/de/p/partys/disco/kiss-night-basel-7528184238622937150.html",
-"category": "Party"
-},
-"2026-12-03-bar-rouge-party-time-thursday": {
-"title": "Party Time - Thursday",
-"venue": "Bar Rouge",
-"date": "2026-12-03",
-"source": "crawler",
-"time": "22:00",
-"end": "02:00",
-"url": "https://eventfrog.ch/de/p/partys/disco/party-time-thursday-basel-7531039225669499393.html",
-"category": "Party"
-},
-"2026-12-03-das-viertel-studentenfutter-xxl": {
-"title": "Studentenfutter XXL",
-"venue": "Das Viertel",
-"date": "2026-12-03",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"price": "frei",
-"style": "Open Format / POP / Charts",
-"url": "https://www.dasviertel.ch/programmklub",
-"category": "Party / Open Format"
-},
-"2026-12-03-renee-ra-pius": {
-"title": "Ra Pius",
-"venue": "Renée",
-"date": "2026-12-03",
-"source": "crawler",
-"time": "23:00",
-"style": "Soul, Jazz, Beats",
-"url": "https://www.renee.ch",
-"category": "Konzert / Jazz"
-},
 "2026-12-04-barflirt-sin-single-party-alter-32-54": {
 "title": "SINGLE-PARTY Alter 32 – 54",
 "venue": "BarFlirt Single-Party",
@@ -1895,6 +1823,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/pop-rock/plattentaufe-von-dave-from-hollywood-basel-7535004755610833229.html",
 "category": "Konzert"
 },
+"2026-12-19-alice-club-alice-in-wonderland": {
+"title": "Alice in Wonderland",
+"venue": "Alice Club",
+"date": "2026-12-19",
+"source": "crawler",
+"time": "23:00",
+"end": "05:00",
+"url": "https://eventfrog.ch/de/p/partys/sonstige-partys/alice-in-wonderland-basel-7539383052402705756.html",
+"category": "Party"
+},
 "2026-12-19-candela-base-noche-colombiana-meets-my-space-basel": {
 "title": "NOCHE COLOMBIANA meets MY SPACE BASEL",
 "venue": "CANDELA BASEL",
@@ -2065,6 +2003,15 @@
 "time": "20:00",
 "url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/bases-willy-haroun-s-jazz-night-basel-7529523818886372142.html",
 "category": "Konzert"
+},
+"2026-12-21-renee-amoa-sandro": {
+"title": "Amoa & Sandro",
+"venue": "Renée",
+"date": "2026-12-21",
+"source": "crawler",
+"time": "20:30",
+"url": "https://www.renee.ch",
+"category": "Anderes"
 },
 "2026-12-22-scala-basel-ode-to-joy-26-great-live-music-great-hum": {
 "title": "Ode to Joy 26, Great Live Music & Great Humans",
@@ -2828,6 +2775,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/basler-madrigalisten-fireabend-3-winterzauber-basel-7476637766954056516.html",
 "category": "Konzert"
 },
+"2027-01-08-cozy-place-carols-a-solo-piano-concert-with-uriel-p": {
+"title": "Carols: A Solo Piano Concert with Uriel Pascucci",
+"venue": "Cozy Place",
+"date": "2027-01-08",
+"source": "crawler",
+"time": "19:00",
+"end": "21:00",
+"url": "https://eventfrog.ch/en/p/concerts/other-music-genres/carols-a-solo-piano-concert-with-uriel-pascucci-basel-7539425243955206712.html",
+"category": "Konzert"
+},
 "2027-01-08-stadtcasino--philharmonia-frankfurt-wolfgang-amadeus-": {
 "title": "Philharmonia Frankfurt Wolfgang Amadeus MOZART",
 "venue": "Stadtcasino Basel",
@@ -3082,6 +3039,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/cantuccini-goettliche-zeiten-basel-7538898484717450902.html",
 "category": "Konzert"
 },
+"2027-01-15-stadtcasino--grosse-musikalische-akademie-beethoven-v": {
+"title": "Grosse Musikalische Akademie Beethoven – Vision Neunte",
+"venue": "Stadtcasino Basel",
+"date": "2027-01-15",
+"source": "crawler",
+"time": "19:00",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/grosse-musikalische-akademie/",
+"category": "Konzert",
+"doors": "18:00"
+},
 "2027-01-15-barakuba-sing-mit-mir-entdecke-das-ultimative-mit": {
 "title": "SING MIT MIR! Entdecke das ultimative Mitsing-Erlebnis!",
 "venue": "Barakuba",
@@ -3183,6 +3150,16 @@
 "style": "Konzert",
 "url": "https://www.garedunord.ch/de/programm/3181/strata",
 "category": "Konzert / Neue Musik"
+},
+"2027-01-16-kulturraum-d-wend-duo-zwischen-sound-effekt-jazz-und-": {
+"title": "Wend Duo - Zwischen Sound-Effekt, Jazz und Pop",
+"venue": "Kulturraum Doble A",
+"date": "2027-01-16",
+"source": "crawler",
+"time": "19:30",
+"end": "21:00",
+"url": "https://eventfrog.ch/de/p/konzerte/electro/wend-duo-zwischen-sound-effekt-jazz-und-pop-basel-7539337581823004820.html",
+"category": "Konzert"
 },
 "2027-01-16-offene-kirch-u30-party-basel": {
 "title": "Ü30-Party Basel",
@@ -3347,6 +3324,17 @@
 "doors": "18:30",
 "end": "21:30"
 },
+"2027-01-21-atlantis-youngstage-the-basement": {
+"title": "YOUNGSTAGE: The Basement",
+"venue": "Atlantis",
+"date": "2027-01-21",
+"source": "crawler",
+"time": "20:00",
+"end": "22:30",
+"price": "ab CHF 10",
+"url": "https://eventfrog.ch/de/p/konzerte/indie-alternative/youngstage-the-basement-basel-7528399651600388279.html",
+"category": "Konzert"
+},
 "2027-01-21-gare-du-nord-es-ist-nicht-leicht-es-ist-nicht-leicht-": {
 "title": "Es ist nicht leicht, es ist nicht leicht, es ist nicht leicht!: [in]operabilities",
 "venue": "Gare du Nord",
@@ -3462,6 +3450,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/babykonzerte-tanzende-toene-saison-2027-basel-7530366098643937835.html",
 "category": "Konzert"
 },
+"2027-01-23-kulturraum-d-momo-sane-and-the-bugarabu-groove-afro-u": {
+"title": "Momo Sane and the Bugarabu Groove - Afro und World Music Fus",
+"venue": "Kulturraum Doble A",
+"date": "2027-01-23",
+"source": "crawler",
+"time": "19:30",
+"end": "21:00",
+"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/momo-sane-and-the-bugarabu-groove-afro-und-world-music-fus-basel-7539339228582303692.html",
+"category": "Konzert"
+},
 "2027-01-23-sommercasino-cumbia-night": {
 "title": "Cumbia Night",
 "venue": "Sommercasino",
@@ -3539,6 +3537,15 @@
 "source": "crawler",
 "time": "",
 "url": "https://sommercasino.ch/events/how-to-stage-2/",
+"category": "Workshop"
+},
+"2027-01-24-sommercasino-schmuck-gestalten-mit-noah-josh": {
+"title": "Schmuck gestalten mit Noah & Josh",
+"venue": "Sommercasino",
+"date": "2027-01-24",
+"source": "crawler",
+"time": "14:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-11/",
 "category": "Workshop"
 },
 "2027-01-24-khaus-set-on-osomo-horizontal-concert-liegekonzert-so": {
@@ -3832,6 +3839,16 @@
 "url": "https://eventfrog.ch/de/p/partys/disco/mamagehttanzen-basel-basel-7525662970690408820.html",
 "category": "Party"
 },
+"2027-01-30-kulturraum-d-munay-trio-chamber-folk-jazz": {
+"title": "Munay Trio - Chamber Folk Jazz",
+"venue": "Kulturraum Doble A",
+"date": "2027-01-30",
+"source": "crawler",
+"time": "19:30",
+"end": "21:00",
+"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/munay-trio-chamber-folk-jazz-basel-7539340793892334990.html",
+"category": "Konzert"
+},
 "2027-01-30-stadtcasino--mizmorim-festival-eine-blume-fur-tabea": {
 "title": "Mizmorim Festival Eine Blume für Tabea",
 "venue": "Stadtcasino Basel",
@@ -3927,6 +3944,16 @@
 "url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/babykonzerte-basel-basel-7511712081726425021.html",
 "category": "Konzert"
 },
+"2027-01-31-stadtcasino--dammerlicht-orchesterkonzert-mit-sarah-m": {
+"title": "Dämmerlicht Orchesterkonzert mit Sarah Maria Sun und Heinz Holliger",
+"venue": "Stadtcasino Basel",
+"date": "2027-01-31",
+"source": "crawler",
+"time": "11:00",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/dammerlicht/",
+"category": "Konzert / Klassik",
+"doors": "10:00"
+},
 "2027-01-31-geburtshaus--babykonzerte-basel-1500": {
 "title": "Babykonzerte Basel",
 "venue": "Geburtshaus Matthea",
@@ -3936,6 +3963,16 @@
 "end": "15:40",
 "price": "ab CHF 20",
 "url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/babykonzerte-basel-basel-7511712295782742618.html",
+"category": "Konzert"
+},
+"2027-01-31-kulturraum-d-matta-gonzalez-la-conversacion": {
+"title": "Matta & Gonzalez - La Conversacion",
+"venue": "Kulturraum Doble A",
+"date": "2027-01-31",
+"source": "crawler",
+"time": "17:00",
+"end": "18:30",
+"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/matta-gonzalez-la-conversacion-basel-7539342043455191891.html",
 "category": "Konzert"
 },
 "2027-01-31-theater-faut-mizmorim-kammermusik-festival-jewish-sal": {
@@ -4375,6 +4412,15 @@
 "url": "https://www.bassoverse.space/beats",
 "category": "Club / Hypnotic Techno"
 },
+"2027-02-15-sommercasino-schmuck-gestalten-mit-noah-josh": {
+"title": "Schmuck gestalten mit Noah & Josh",
+"venue": "Sommercasino",
+"date": "2027-02-15",
+"source": "crawler",
+"time": "18:00",
+"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-15/",
+"category": "Workshop"
+},
 "2027-02-18-valhalla-bas-kanine-a-night-in-texas": {
 "title": "Kanine & A Night in Texas",
 "venue": "Valhalla Basel",
@@ -4480,6 +4526,16 @@
 "category": "Konzert / Klassik",
 "doors": "18:30"
 },
+"2027-02-24-kulturkirche-chormusik-aus-estland": {
+"title": "Chormusik aus Estland",
+"venue": "Kulturkirche Paulus",
+"date": "2027-02-24",
+"source": "crawler",
+"time": "19:00",
+"end": "20:00",
+"url": "https://eventfrog.ch/de/p/konzerte/chor/chormusik-aus-estland-basel-7539396659177887341.html",
+"category": "Konzert"
+},
 "2027-02-24-stadtcasino--sinfonieorchester-basel-titan": {
 "title": "Sinfonieorchester Basel Titan",
 "venue": "Stadtcasino Basel",
@@ -4530,6 +4586,17 @@
 "end": "22:00",
 "price": "ab CHF 15",
 "url": "https://eventfrog.ch/de/p/konzerte/schlager-volksmusik/swissmarketplace-praesentiert-sulp-und-vent-negru-basel-7523684128291588667.html",
+"category": "Konzert"
+},
+"2027-02-26-atlantis-hornbox": {
+"title": "Hornbox",
+"venue": "Atlantis",
+"date": "2027-02-26",
+"source": "crawler",
+"time": "20:30",
+"end": "22:30",
+"price": "ab CHF 12.50",
+"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/hornbox-basel-7529566744257536765.html",
 "category": "Konzert"
 },
 "2027-02-27-sommercasino-metalcore-madness-vol-ii": {
@@ -4642,5 +4709,15 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/070327_star_wars/",
 "category": "Konzert",
 "doors": "17:00"
+},
+"2027-03-08-stadtcasino--kammerorchester-basel-der-clan": {
+"title": "Kammerorchester Basel Der Clan",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-08",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/080327_kob/",
+"category": "Konzert / Klassik",
+"doors": "18:30"
 }
 }
