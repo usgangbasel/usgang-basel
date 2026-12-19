@@ -1,194 +1,4 @@
 {
-"2026-12-04-barflirt-sin-single-party-alter-32-54": {
-"title": "SINGLE-PARTY Alter 32 – 54",
-"venue": "BarFlirt Single-Party",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "19:00",
-"end": "23:59",
-"url": "https://eventfrog.ch/de/p/dating/single-party/single-party-alter-32-54-basel-7523456876379427304.html",
-"category": "Party"
-},
-"2026-12-04-elys-boulder-friday-loft-konzert-mit-auslandler-im-el": {
-"title": "Friday Loft: Konzert mit AusLändler im ELYS Boulderloft",
-"venue": "ELYS Boulderloft",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "19:00",
-"end": "23:00",
-"url": "https://eventfrog.ch/de/p/konzerte/folk/friday-loft-konzert-mit-auslaendler-im-elys-boulderloft-basel-7523759011042207894.html",
-"category": "Konzert"
-},
-"2026-12-04-kaschemme-pubquiz-karaoke": {
-"title": "PUBQUIZ & KARAOKE",
-"venue": "Kaschemme",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "19:15",
-"end": "02:00",
-"price": "frei",
-"url": "https://www.kaschemme.ch/programm/2612/pubquizundkaraoke",
-"category": "Anderes"
-},
-"2026-12-04-sommercasino-berenice-ep-release-show": {
-"category": "Konzert / Folk-Pop",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "19:30",
-"title": "Berenice – EP Release Show",
-"url": "https://sommercasino.ch/events/berenice-ep-release-show/",
-"venue": "Sommercasino",
-"doors": "19:30"
-},
-"2026-12-04-theater-faut-silvan-zingg-trio-gaste": {
-"title": "Silvan-Zingg-Trio & Gäste",
-"venue": "Theater Fauteuil - Kaisersaal",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "19:30",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/silvan-zingg-trio-gaeste-basel-7487892469197092684.html",
-"category": "Konzert"
-},
-"2026-12-04-badhuesli-gm-jazzband-en-concert": {
-"title": "GM Jazzband en concert",
-"venue": "Badhuesli",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "20:00",
-"end": "23:00",
-"price": "ab CHF 5",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/gm-jazzband-en-concert-basel-7524792778968069711.html",
-"category": "Konzert"
-},
-"2026-12-04-corrientes-friday-hop": {
-"title": "Friday Hop",
-"venue": "Corrientes",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "20:30",
-"end": "00:30",
-"price": "ab CHF 10",
-"url": "https://eventfrog.ch/de/p/partys/swing/friday-hop-basel-7479632695758211508.html",
-"category": "Party"
-},
-"2026-12-04-atlantis-bas-sammelplatz-die-party-fur-retterinnen": {
-"title": "Sammelplatz - Die Party für RetterInnen",
-"venue": "Atlantis Basel",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "21:00",
-"end": "03:00",
-"price": "ab CHF 5",
-"url": "https://eventfrog.ch/de/p/partys/charts-open-format/sammelplatz-die-party-fuer-retterinnen-basel-7504519538089686053.html",
-"category": "Party"
-},
-"2026-12-04-kaserne-base-black-sea-dahu": {
-"category": "Konzert / Indie-Folk",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "21:00",
-"title": "Black Sea Dahu",
-"url": "https://kaserne-basel.ch/de/events/black-sea-dahu",
-"venue": "Kaserne Basel"
-},
-"2026-12-04-bar-rouge-jukebox": {
-"title": "JUKEBOX",
-"venue": "Bar Rouge",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"price": "ab CHF 0.05",
-"url": "https://eventfrog.ch/de/p/partys/charts-open-format/jukebox-basel-7521609333395696240.html",
-"category": "Party"
-},
-"2026-12-04-club-cello-e-music-paradise-italo-party": {
-"title": "MUSIC PARADISE ITALO PARTY",
-"venue": "Club Cello (ehem. Singer Klub)",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"url": "https://eventfrog.ch/de/p/partys/sonstige-partys/music-paradise-italo-party-basel-7533161411414897597.html",
-"category": "Party"
-},
-"2026-12-04-grenzwert-ray": {
-"title": "Ray",
-"venue": "Grenzwert",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "22:00",
-"style": "Rock’n’Roll, Soul",
-"url": "https://grenzwert.ch/programm/",
-"category": "Party / Rock’n’Roll"
-},
-"2026-12-04-kinker-kinker-groove-to-techno": {
-"title": "KINKER Groove to Techno",
-"venue": "Kinker",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "22:00",
-"url": "https://www.kinker.ch/events/7532496546392190621",
-"category": "Club / Techno"
-},
-"2026-12-04-parterre-one-pure-house-classics-1995-2010": {
-"title": "Pure House Classics 1995-2010",
-"venue": "Parterre One",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "22:00",
-"url": "https://eventfrog.ch/en/p/parties/house-techno/pure-house-classics-1995-2010-basel-7524139678460547184.html",
-"category": "Party"
-},
-"2026-12-04-saali-golden-samstag-05-dez-22h-hammburg-calling": {
-"title": "**Samstag 05_Dez_22h:__Hammburg Calling",
-"venue": "Sääli (Goldenes Fass)",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "22:00",
-"url": "https://www.goldenes-fass.ch/saali/",
-"category": "Anderes"
-},
-"2026-12-04-das-viertel-ciel-friends": {
-"title": "Ciel & Friends",
-"venue": "Das Viertel",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "23:00",
-"end": "06:00",
-"style": "House / Afrohouse / Melodic House",
-"url": "https://ticketing.dasviertel.ch/event/ciel-friends-jn05mk?fbclid=IwY2xjawU6xM5leHRuA2FlbQIxMABwZG9mAWJyaWQRMGthR1ZhSTJYaFhTTXN5dWxzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEeOOnhGe8TjrXIt9gog2lHZl8oXUIh3LqM-HYJuTnToAsWQ8ls5YhTqZvsqvw_aem_rzRDOGj-hp41T1AcqB0MrQ",
-"category": "Club / House"
-},
-"2026-12-04-nordstern-schrotthagen": {
-"title": "Schrotthagen",
-"venue": "Nordstern",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "23:00",
-"url": "https://tickets.nordstern.com/en/c/schrotthagen-2537",
-"category": "Club / Elektronisch"
-},
-"2026-12-04-renee-simon-sauerkraut": {
-"title": "Simon Sauerkraut",
-"venue": "Renée",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "23:00",
-"style": "Synth Galaxy Delight",
-"url": "https://www.renee.ch",
-"category": "Anderes"
-},
-"2026-12-04-basso-lovebirds-kaleiko-2-lucky-diorp": {
-"title": "Lovebirds: Kaleiko, 2 Lucky, Diorp",
-"venue": "Basso",
-"date": "2026-12-04",
-"source": "crawler",
-"time": "",
-"style": "House, Deep House, Disco",
-"url": "https://www.bassoverse.space/beats",
-"category": "Club / House"
-},
 "2026-12-05-basso-winter-daydance-series": {
 "category": "Club / Deep House",
 "date": "2026-12-05",
@@ -3507,7 +3317,8 @@
 "time": "22:00",
 "end": "05:00",
 "url": "https://eventfrog.ch/de/p/partys/trance-ambient/friends-of-trance-part-19-basel-7538642225644758905.html",
-"category": "Party"
+"category": "Party",
+"price": "ab CHF 20"
 },
 "2027-01-23-das-viertel-pazzoide-friends": {
 "title": "Pazzoide & Friends",
@@ -4495,6 +4306,17 @@
 "url": "https://eventfrog.ch/de/p/partys/gothic-wave/schwarz-tanz-basel-7538928430974271929.html",
 "category": "Party"
 },
+"2027-02-20-bar-rouge-bomba-reggaeton": {
+"title": "Bomba Reggaeton",
+"venue": "Bar Rouge",
+"date": "2027-02-20",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/bomba-reggaeton-basel-7539662813502931443.html",
+"category": "Party"
+},
 "2027-02-21-stadtcasino--kammerorchester-i-tempi-preistragerkonze": {
 "title": "Kammerorchester I TEMPI Preisträgerkonzert",
 "venue": "Stadtcasino Basel",
@@ -4609,6 +4431,27 @@
 "url": "https://sommercasino.ch/events/metalcore-madness-vol-ii/",
 "category": "Konzert"
 },
+"2027-02-27-valhalla-bas-kraanium-epicardiectomy-goreputation": {
+"title": "Kraanium & Epicardiectomy & Goreputation",
+"venue": "Valhalla Basel",
+"date": "2027-02-27",
+"source": "crawler",
+"time": "19:45",
+"end": "23:30",
+"price": "ab CHF 25",
+"url": "https://eventfrog.ch/de/p/konzerte/hard-rock-heavy-metal/kraanium-epicardiectomy-goreputation-basel-7527399355822670580.html",
+"category": "Konzert"
+},
+"2027-02-27-offene-kirch-u30-party-basel": {
+"title": "Ü30-Party Basel",
+"venue": "Offene Kirche Elisabethen",
+"date": "2027-02-27",
+"source": "crawler",
+"time": "20:00",
+"price": "ab CHF 25",
+"url": "https://eventfrog.ch/de/p/partys/disco/ue30-party-basel-basel-7500648872093437046.html",
+"category": "Party"
+},
 "2027-02-27-stadtcasino--till-reiners-das-ist-alles-teil-der-show": {
 "title": "Till Reiners Das ist alles Teil der Show",
 "venue": "Stadtcasino Basel",
@@ -4618,6 +4461,15 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/270227_till_reiners/",
 "category": "Konzert",
 "doors": "19:00"
+},
+"2027-02-27-atlantis-tanznacht40-atlantis": {
+"title": "Tanznacht40 - Atlantis",
+"venue": "Atlantis",
+"date": "2027-02-27",
+"source": "crawler",
+"time": "21:00",
+"url": "https://eventfrog.ch/de/p/partys/disco/tanznacht40-atlantis-basel-7435246137164983188.html",
+"category": "Party"
 },
 "2027-02-27-das-viertel-afrohaus-w-rosey-gold": {
 "title": "Afrohaus w/ Rosey Gold",
@@ -4719,5 +4571,15 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/080327_kob/",
 "category": "Konzert / Klassik",
 "doors": "18:30"
+},
+"2027-03-09-stadtcasino--the-best-of-ennio-morricone-in-concert": {
+"title": "The best of Ennio Morricone In concert",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-09",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/090327_enniomorricone/",
+"category": "Konzert",
+"doors": "19:00"
 }
 }
