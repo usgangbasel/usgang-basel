@@ -1,288 +1,4 @@
 {
-"2026-12-05-basso-winter-daydance-series": {
-"category": "Club / Deep House",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "16:00",
-"title": "Winter Daydance Series",
-"url": "https://www.bassoverse.space/programm/winter-daydance-05-12-2026",
-"venue": "Basso",
-"style": "Midtempo, Deep House, Indie Dance, House",
-"price": "Presale from CHF 12 / Door CHF 25"
-},
-"2026-12-05-bewegungplus-gospelkonzert-mit-bishop-freddy-washingt": {
-"title": "Gospelkonzert mit Bishop Freddy Washington",
-"venue": "BewegungPlus Basel",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "16:00",
-"end": "17:30",
-"url": "https://eventfrog.ch/de/p/konzerte/gospel/gospelkonzert-mit-bishop-freddy-washington-basel-7528105607913550316.html",
-"category": "Konzert"
-},
-"2026-12-05-kaserne-base-hip-hop-festival-basel-2026": {
-"category": "Festival / Hip-Hop",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "16:30",
-"title": "Hip Hop Festival Basel 2026",
-"url": "https://kaserne-basel.ch/de/events/hhfb26",
-"venue": "Kaserne Basel"
-},
-"2026-12-05-peterskirche-offenes-singen-im-advent": {
-"title": "Offenes Singen im Advent",
-"venue": "Peterskirche",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "17:00",
-"end": "18:00",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/offenes-singen-im-advent-basel-7530600839854979059.html",
-"category": "Konzert"
-},
-"2026-12-05-gare-du-nord-sombre-in-the-shadows-of-our-time-kaija-": {
-"title": "Sombre – In the Shadows of our Time: Kaija Saariaho, Jean-Baptiste Barrière, Cécile Marti & Asia Ahmetjanova",
-"venue": "Gare du Nord",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "19:00",
-"style": "Musiktheater/Performance",
-"url": "https://www.garedunord.ch/de/programm/3208/sombre-in-the-shadows-of-our-time",
-"category": "Bühne / Musiktheater"
-},
-"2026-12-05-martinskirch-abba-hits-by-mystery-ensemble": {
-"title": "ABBA Hits by Mystery Ensemble",
-"venue": "Martinskirchpl. 1",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "19:15",
-"end": "20:30",
-"price": "ab CHF 19",
-"url": "https://eventfrog.ch/en/p/concerts/other-music-genres/abba-hits-by-mystery-ensemble-basel-7519309452954060043.html",
-"category": "Konzert"
-},
-"2026-12-05-theater-faut-silvan-zingg-trio-gaste": {
-"title": "Silvan-Zingg-Trio & Gäste",
-"venue": "Theater Fauteuil - Kaisersaal",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "19:30",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/silvan-zingg-trio-gaeste-basel-7487892469255812966.html",
-"category": "Konzert"
-},
-"2026-12-05-kaschemme-am-tae-maroo-release-konzert": {
-"title": "AM TAE & MAROO // RELEASE KONZERT",
-"venue": "Kaschemme",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "19:45",
-"end": "22:45",
-"url": "https://www.kaschemme.ch/programm/2612/amtaemaroo",
-"category": "Anderes"
-},
-"2026-12-05-bambusnest-reggaeton-festival-winter-edition": {
-"title": "Reggaeton Festival - Winter Edition",
-"venue": "Bambusnest",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "20:00",
-"end": "05:00",
-"price": "ab CHF 15",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/reggaeton-festival-winter-edition-basel-7500096043612135461.html",
-"category": "Party"
-},
-"2026-12-05-bar-futura-sonar-at-bar-futura": {
-"title": "SONAR at Bar Futura",
-"venue": "Bar Futura",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "20:00",
-"end": "02:00",
-"url": "https://eventfrog.ch/de/p/partys/hip-hop-rap/sonar-at-bar-futura-basel-7528766153100935203.html",
-"category": "Party"
-},
-"2026-12-05-khaus-basel--ilayda-kaya-karwan-orkestar-debut-concer": {
-"title": "Ilayda Kaya & Kārwān Orkestar – Debut Concert",
-"venue": "kHaus Basel – Saal",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "20:00",
-"end": "21:30",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/ilayda-kaya-krwn-orkestar-debut-concert-basel-7518687835920072140.html",
-"category": "Konzert"
-},
-"2026-12-05-markthalle-salsa-in-the-city": {
-"title": "Salsa in the City",
-"venue": "Markthalle",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "20:00",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/salsa-in-the-city-basel-7516437563445393934.html",
-"category": "Party"
-},
-"2026-12-05-offene-kirch-u30-party-basel-charts-special": {
-"title": "Ü30-Party Basel (Charts Special)",
-"venue": "Offene Kirche Elisabethen",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "20:00",
-"price": "ab CHF 25",
-"url": "https://eventfrog.ch/de/p/partys/disco/ue30-party-basel-charts-special-basel-7419157502749637056.html",
-"category": "Party"
-},
-"2026-12-05-sommercasino-catalyst-support-corokia": {
-"category": "Konzert / Alternative Rock",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "20:00",
-"title": "Catalyst, Support: Corokia",
-"url": "https://sommercasino.ch/events/catalyst-support-corokia/",
-"venue": "Sommercasino"
-},
-"2026-12-05-theater-faut-the-sparklettes-helvetia-bockt": {
-"title": "The Sparklettes - Helvetia bockt",
-"venue": "Theater Fauteuil - Tabourettli",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "20:00",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/the-sparklettes-helvetia-bockt-basel-7469704913972419123.html",
-"category": "Konzert"
-},
-"2026-12-05-volkshaus-ba-les-touristes-tutto-bene": {
-"title": "LES TOURISTES  - TUTTO BENE",
-"venue": "Volkshaus Basel",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "20:00",
-"end": "23:00",
-"price": "ab CHF 30",
-"url": "https://eventfrog.ch/de/p/konzerte/pop-rock/les-touristes-tutto-bene-basel-7401193563151717027.html",
-"category": "Konzert"
-},
-"2026-12-05-atlantis-amy-winehouse-tribute-with-anissa-damali": {
-"title": "Amy Winehouse Tribute with Anissa Damali & Pats Big Band",
-"venue": "Atlantis",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "20:30",
-"end": "22:30",
-"price": "ab CHF 17.50",
-"url": "https://eventfrog.ch/de/p/konzerte/indie-alternative/amy-winehouse-tribute-with-anissa-damali-pats-big-band-basel-7483492241060712536.html",
-"category": "Konzert"
-},
-"2026-12-05-parterre-one-velvet-all-female-techno-night": {
-"title": "VELVET - All Female Techno Night",
-"venue": "Parterre One",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "21:00",
-"price": "ab CHF 15",
-"url": "https://eventfrog.ch/de/p/partys/electronic-edm/velvet-all-female-techno-night-basel-7517578478771815661.html",
-"category": "Party"
-},
-"2026-12-05-schall-und-r-noti-wumie-sorry-zame": {
-"title": "Noti Wümié “Sorry Zäme”",
-"venue": "Schall und Rauch",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "21:00",
-"end": "23:00",
-"price": "ab CHF 25",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/noti-wuemie-sorry-zaeme-basel-7510354593336828804.html",
-"category": "Konzert"
-},
-"2026-12-05-bar-rouge-best-of-2000s": {
-"title": "BEST OF 2000s",
-"venue": "Bar Rouge",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"price": "ab CHF 0.05",
-"url": "https://eventfrog.ch/de/p/partys/00s/best-of-2000s-basel-7486413583204514994.html",
-"category": "Party"
-},
-"2026-12-05-club-cello-e-dose-vol-01": {
-"title": "DOSE – VOL. 01",
-"venue": "Club Cello (ehem. Singer Klub)",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "22:00",
-"price": "ab CHF 10",
-"url": "https://eventfrog.ch/de/p/partys/disco/dose-vol-01-basel-7526693815861693897.html",
-"category": "Party"
-},
-"2026-12-05-grenzwert-los-vinyl-brotherzh": {
-"title": "Los Vinyl Brother’ZH",
-"venue": "Grenzwert",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "22:00",
-"style": "Hip Hop, Soul, Funk",
-"url": "https://grenzwert.ch/programm/",
-"category": "Party / Hip Hop"
-},
-"2026-12-05-kinker-kinker-x-d-r-t-basel": {
-"title": "KINKER x D.R.T.Basel",
-"venue": "Kinker",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "22:00",
-"url": "https://www.kinker.ch/events/7529644956232726892",
-"category": "Club / Techno"
-},
-"2026-12-05-ochsengasse--azulu-invites": {
-"title": "AZULU INVITES",
-"venue": "Ochsengasse 18",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "22:00",
-"end": "03:00",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/partys/cocktailparty/azulu-invites-basel-7532799799084486865.html",
-"category": "Party"
-},
-"2026-12-05-alice-basel-brasil-cultura-xxl-edition": {
-"title": "Brasil Cultura XXL Edition",
-"venue": "Alice Basel",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "23:00",
-"end": "06:00",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/brasil-cultura-xxl-edition-basel-7534182031607004690.html",
-"category": "Party"
-},
-"2026-12-05-das-viertel-boiling-trance-w-dj-guestlist": {
-"title": "BOILING TRANCE w/ DJ GUESTLIST",
-"venue": "Das Viertel",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "23:00",
-"end": "05:00",
-"style": "Bounce / Trance / Techno",
-"url": "https://ticketing.dasviertel.ch/event/boilingtrance-w-dj-guestlist-48d6jt",
-"category": "Club / Bounce"
-},
-"2026-12-05-renee-yuksel-ability": {
-"title": "Yüksel & Ability",
-"venue": "Renée",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "23:00",
-"style": "World Groove, World Funk",
-"url": "https://www.renee.ch",
-"category": "Party / World Groove"
-},
-"2026-12-05-basso-basso-daydance": {
-"title": "BASSO DAYDANCE",
-"venue": "Basso",
-"date": "2026-12-05",
-"source": "crawler",
-"time": "",
-"style": "Midtempo, Deep House, Indie Dance, House",
-"url": "https://www.bassoverse.space/beats",
-"category": "Club / Midtempo"
-},
 "2026-12-06-acqua-good-morning-club-last-dance-2026": {
 "title": "Good Morning Club - Last Dance 2026",
 "venue": "Acqua",
@@ -3033,6 +2749,16 @@
 "url": "https://ticketing.dasviertel.ch/event/30-30-xxl-hwdaaa",
 "category": "Club / House"
 },
+"2027-01-16-kaschemme-disco-2000-the-90s-2000s-party": {
+"title": "𝘋𝘐𝘚𝘊𝘖 2000 - 𝘛𝘏𝘌 90𝘴 & 2000𝘴 𝘗𝘈𝘙𝘛𝘠",
+"venue": "Kaschemme",
+"date": "2027-01-16",
+"source": "crawler",
+"time": "23:00",
+"end": "05:00",
+"url": "https://www.kaschemme.ch/programm/2027/1/16/-2000-90-amp-2000-",
+"category": "Anderes"
+},
 "2027-01-16-basso-subshift-silas-marc-fuhrmann-chandrani": {
 "title": "Subshift: Silas, Marc Fuhrmann, Chandrani",
 "venue": "Basso",
@@ -4482,6 +4208,39 @@
 "url": "https://ticketing.dasviertel.ch/event/afrohaus-w-rosey-gold-nkycjg",
 "category": "Club / Afrohouse"
 },
+"2027-02-28-geburtshaus--babykonzerte-basel": {
+"title": "Babykonzerte Basel",
+"venue": "Geburtshaus Matthea",
+"date": "2027-02-28",
+"source": "crawler",
+"time": "11:00",
+"end": "11:40",
+"price": "ab CHF 20",
+"url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/babykonzerte-basel-basel-7511712964648392004.html",
+"category": "Konzert"
+},
+"2027-02-28-geburtshaus--babykonzerte-basel-1500": {
+"title": "Babykonzerte Basel",
+"venue": "Geburtshaus Matthea",
+"date": "2027-02-28",
+"source": "crawler",
+"time": "15:00",
+"end": "15:40",
+"price": "ab CHF 20",
+"url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/babykonzerte-basel-basel-7511713308203848158.html",
+"category": "Konzert"
+},
+"2027-02-28-atlantis-silver-groove": {
+"title": "Silver Groove",
+"venue": "Atlantis",
+"date": "2027-02-28",
+"source": "crawler",
+"time": "17:00",
+"end": "22:00",
+"price": "ab CHF 6",
+"url": "https://eventfrog.ch/de/p/partys/80s/silver-groove-basel-7530971489668974377.html",
+"category": "Party"
+},
 "2027-02-28-stadtcasino--neues-orchester-basel-freiheit": {
 "title": "Neues Orchester Basel Freiheit",
 "venue": "Stadtcasino Basel",
@@ -4581,5 +4340,15 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/090327_enniomorricone/",
 "category": "Konzert",
 "doors": "19:00"
+},
+"2027-03-10-stadtcasino--sol-gabetta-bertrand-chamayou-benefizkon": {
+"title": "Sol Gabetta & Bertrand Chamayou Benefizkonzert zugunsten Stiftung für krebskranke Kinder, Regio Basiliensis",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-10",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/sol-gabetta-bertrand-chamayou/",
+"category": "Konzert",
+"doors": "18:30"
 }
 }
