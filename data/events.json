@@ -1,24 +1,4 @@
 {
-"2026-12-07-stadtcasino--helge-schneider-ellebogen-vom-tisch": {
-"title": "Helge Schneider Ellebogen vom Tisch",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-07",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/071226_helge_schneider/",
-"category": "Konzert",
-"doors": "18:30"
-},
-"2026-12-07-grenzwert-murder-monday": {
-"title": "Murder Monday",
-"venue": "Grenzwert",
-"date": "2026-12-07",
-"source": "crawler",
-"time": "20:00",
-"style": "Stand-up Comedy (English) · Eintritt frei",
-"url": "https://grenzwert.ch/programm/",
-"category": "Bühne / Stand-up Comedy (English) · Eintritt frei"
-},
 "2026-12-08-sommercasino-schmuck-gestalten-mit-noah-giger": {
 "title": "Schmuck gestalten mit Noah Giger",
 "venue": "Sommercasino",
@@ -1672,6 +1652,16 @@
 "url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/fiesta-latina-alice-club-basel-basel-7536929873358517814.html",
 "category": "Party"
 },
+"2026-12-26-candela-base-biggest-christmas-party-in-basel": {
+"title": "BIGGEST CHRISTMAS PARTY IN BASEL",
+"venue": "CANDELA BASEL",
+"date": "2026-12-26",
+"source": "crawler",
+"time": "23:00",
+"end": "04:00",
+"url": "https://eventfrog.ch/en/p/parties/disco/biggest-christmas-party-in-basel-basel-7536769467394596100.html",
+"category": "Party"
+},
 "2026-12-26-club-cello-e-gayties": {
 "title": "Gayties",
 "venue": "Club Cello (ehem. Singer Klub)",
@@ -1794,6 +1784,16 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/28122026_verdi_gala/",
 "category": "Konzert",
 "doors": "18:30"
+},
+"2026-12-28-grenzwert-murder-monday": {
+"title": "Murder Monday",
+"venue": "Grenzwert",
+"date": "2026-12-28",
+"source": "crawler",
+"time": "20:00",
+"style": "Stand-up Comedy (English) · Eintritt frei",
+"url": "https://grenzwert.ch/programm/",
+"category": "Bühne / Stand-up Comedy (English) · Eintritt frei"
 },
 "2026-12-28-theater-faut-kolsimcha-jubilaumskonzert-40-jahre-kols": {
 "title": "Kolsimcha - Jubiläumskonzert 40 Jahre Kolsimcha",
@@ -2494,6 +2494,15 @@
 "url": "https://eventfrog.ch/de/p/partys/disco/ue50-party-basel-basel-7447688980303201455.html",
 "category": "Party"
 },
+"2027-01-15-sommercasino-quarterdeck-wir-machen-weiter": {
+"title": "Quarterdeck – Wir machen weiter",
+"venue": "Sommercasino",
+"date": "2027-01-15",
+"source": "crawler",
+"time": "20:00",
+"url": "https://sommercasino.ch/events/quarterdeck-wir-machen-weiter/",
+"category": "Konzert"
+},
 "2027-01-15-theater-faut-cantuccini-gottliche-zeiten": {
 "title": "Cantuccini - Göttliche Zeiten",
 "venue": "Theater Fauteuil - Tabourettli",
@@ -2534,15 +2543,6 @@
 "end": "05:00",
 "url": "https://www.kaschemme.ch/programm/2027/1/15/gute-vorstze-schlechte-gewohnheiten",
 "category": "Anderes"
-},
-"2027-01-15-sommercasino-quarterdeck-wir-machen-weiter": {
-"title": "Quarterdeck – Wir machen weiter",
-"venue": "Sommercasino",
-"date": "2027-01-15",
-"source": "crawler",
-"time": "",
-"url": "https://sommercasino.ch/events/quarterdeck-wir-machen-weiter/",
-"category": "Konzert"
 },
 "2027-01-16-wonderland-v-shopping-rave-at-wonderland-vintage-x-gi": {
 "title": "Shopping Rave at Wonderland Vintage x Girlsevent.ch",
@@ -2914,6 +2914,17 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/23012027_stadtmusik/",
 "category": "Konzert",
 "doors": "18:30"
+},
+"2027-01-23-voltahalle-alem-dj-okan-musik-tanz-party": {
+"title": "ALEM – DJ Okan  Musik • Tanz • Party",
+"venue": "Voltahalle",
+"date": "2027-01-23",
+"source": "crawler",
+"time": "20:00",
+"end": "03:00",
+"price": "ab CHF 25",
+"url": "https://eventfrog.ch/de/p/partys/disco/alem-dj-okan-musik-tanz-party-basel-7540914552424154210.html",
+"category": "Party"
 },
 "2027-01-23-atlantis-tanznacht40-atlantis": {
 "title": "Tanznacht40 - Atlantis",
@@ -4160,6 +4171,15 @@
 "category": "Konzert",
 "doors": "18:30"
 },
+"2027-03-02-kaserne-base-performance-from-scratch": {
+"title": "Performance from Scratch",
+"venue": "Kaserne Basel",
+"date": "2027-03-02",
+"source": "crawler",
+"time": "19:00",
+"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/performance-from-scratch-basel-7532031043475393849.html",
+"category": "Konzert"
+},
 "2027-03-03-stadtcasino--adorno-quartett-kammermusik-um-halb-acht": {
 "title": "Adorno Quartett Kammermusik um halb acht",
 "venue": "Stadtcasino Basel",
@@ -4247,6 +4267,16 @@
 "source": "crawler",
 "time": "19:30",
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/sol-gabetta-bertrand-chamayou/",
+"category": "Konzert",
+"doors": "18:30"
+},
+"2027-03-12-stadtcasino--collegium-musicum-basel-ella-streicht-sa": {
+"title": "Collegium Musicum Basel Ella streicht Saiten",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-12",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/120327_cmb/",
 "category": "Konzert",
 "doors": "18:30"
 }
