@@ -1,64 +1,4 @@
 {
-"2026-12-08-sommercasino-schmuck-gestalten-mit-noah-giger": {
-"title": "Schmuck gestalten mit Noah Giger",
-"venue": "Sommercasino",
-"date": "2026-12-08",
-"source": "crawler",
-"time": "18:00",
-"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-7/",
-"category": "Workshop"
-},
-"2026-12-08-stadtcasino--la-cetra-barockorchester-vokalensemble-b": {
-"title": "La Cetra Barockorchester & Vokalensemble Basel AMG Symphonic Gems",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-08",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/08122026/",
-"category": "Konzert / Klassik",
-"doors": "18:30"
-},
-"2026-12-08-stadtcasino--magdalena-kozena-und-malcolm-martineau-k": {
-"title": "Magdalena Kožená und Malcolm Martineau Kammermusik Basel",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-08",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/081226_gfk/",
-"category": "Konzert / Klassik",
-"doors": "18:30"
-},
-"2026-12-08-stadtcasino--max-raabe-palast-orchester-2027-komm-mal": {
-"title": "Max Raabe & Palast Orchester 2027 Komm mal her",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-08",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/08122027_act_max_raabe/",
-"category": "Konzert / Klassik",
-"doors": "18:30"
-},
-"2026-12-08-gare-du-nord-venir-meno-music-for-monsters-sonic-boom": {
-"title": "Venir Meno / music for monsters  – Sonic Boom – Léo Collin",
-"venue": "Gare du Nord – Bahnhof für Neue Musik",
-"date": "2026-12-08",
-"source": "crawler",
-"time": "20:00",
-"end": "21:00",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/venir-meno-music-for-monsters-sonic-boom-leo-collin-basel-7520914607306718583.html",
-"category": "Konzert",
-"style": "Sonic Boom"
-},
-"2026-12-08-saali-golden-hula-club": {
-"title": "HULA CLUB",
-"venue": "Sääli (Goldenes Fass)",
-"date": "2026-12-08",
-"source": "crawler",
-"time": "20:00",
-"doors": "19:30",
-"url": "https://www.goldenes-fass.ch/saali/",
-"category": "Konzert"
-},
 "2026-12-09-sommercasino-imparfait-fr": {
 "title": "Imparfait (FR)",
 "venue": "Sommercasino",
@@ -1469,6 +1409,16 @@
 "url": "https://www.dasviertel.ch/programmklub",
 "category": "Club / Techno"
 },
+"2026-12-24-soho-basel-soho-x-mas-eve-ugly-sweater-edition": {
+"title": "Soho X-Mas Eve Ugly Sweater Edition",
+"venue": "soho basel",
+"date": "2026-12-24",
+"source": "crawler",
+"time": "20:00",
+"end": "04:00",
+"url": "https://eventfrog.ch/de/p/partys/charts-open-format/soho-x-mas-eve-ugly-sweater-edition-basel-7541218567850590712.html",
+"category": "Party"
+},
 "2026-12-24-alice-club-new-wave-alice-club-basel": {
 "title": "NEW WAVE @ ALICE CLUB BASEL",
 "venue": "Alice Club",
@@ -1499,6 +1449,16 @@
 "end": "18:00",
 "url": "https://eventfrog.ch/de/p/konzerte/kirchenmusik/feier-mit-licht-und-musik-basel-7536689248465903745.html",
 "category": "Konzert"
+},
+"2026-12-25-soho-basel-soho-classics": {
+"title": "Soho Classics",
+"venue": "soho basel",
+"date": "2026-12-25",
+"source": "crawler",
+"time": "20:00",
+"end": "04:00",
+"url": "https://eventfrog.ch/de/p/partys/hip-hop-rap/soho-classics-basel-7541219402751996305.html",
+"category": "Party"
 },
 "2026-12-25-bar-rouge-red-friday": {
 "title": "RED FRIDAY",
@@ -1590,6 +1550,16 @@
 "time": "20:00",
 "price": "ab CHF 25",
 "url": "https://eventfrog.ch/de/p/partys/disco/back-to-90s-party-oke-basel-basel-7492521284351301171.html",
+"category": "Party"
+},
+"2026-12-26-soho-basel-soho-santa-beats": {
+"title": "Soho Santa Beats",
+"venue": "soho basel",
+"date": "2026-12-26",
+"source": "crawler",
+"time": "20:00",
+"end": "04:00",
+"url": "https://eventfrog.ch/de/p/partys/disco/soho-santa-beats-basel-7541219705949788131.html",
 "category": "Party"
 },
 "2026-12-26-kaschemme-supersonic-post-xmas-edition": {
@@ -1875,6 +1845,16 @@
 "price": "ab CHF 24",
 "url": "https://eventfrog.ch/de/p/konzerte/pop-rock/royal-silvester-a-queen-tribute-basel-7494009952907847463.html",
 "category": "Konzert"
+},
+"2026-12-31-soho-basel-nye-the-great-gatsby-x-soho-2026": {
+"title": "NYE - The Great Gatsby x Soho 2026",
+"venue": "soho basel",
+"date": "2026-12-31",
+"source": "crawler",
+"time": "20:00",
+"end": "04:00",
+"url": "https://eventfrog.ch/de/p/partys/silvesterparty/nye-the-great-gatsby-x-soho-2026-basel-7541171901294458434.html",
+"category": "Party"
 },
 "2026-12-31-fiera-tanznacht40-basel": {
 "title": "Tanznacht40 - Basel",
@@ -2445,6 +2425,16 @@
 "url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-5/",
 "category": "Workshop"
 },
+"2027-01-12-saali-golden-hula-club": {
+"title": "HULA CLUB",
+"venue": "Sääli (Goldenes Fass)",
+"date": "2027-01-12",
+"source": "crawler",
+"time": "20:00",
+"doors": "19:30",
+"url": "https://www.goldenes-fass.ch/saali/",
+"category": "Konzert"
+},
 "2027-01-13-stadtcasino--maurice-steger-friends-amg-solistenabend": {
 "title": "Maurice Steger & Friends AMG Solistenabende",
 "venue": "Stadtcasino Basel",
@@ -2463,6 +2453,16 @@
 "time": "20:00",
 "url": "https://eventfrog.ch/de/p/konzerte/a-cappella-vocal/cantuccini-goettliche-zeiten-basel-7538898484717450902.html",
 "category": "Konzert"
+},
+"2027-01-14-basso-ping-pong-disco-sudhaus-rundlauf-sound-b": {
+"title": "Ping Pong Disco (Sudhaus): Rundlauf, Sound, Bar",
+"venue": "Basso",
+"date": "2027-01-14",
+"source": "crawler",
+"time": "",
+"style": "​",
+"url": "https://www.bassoverse.space/beats",
+"category": "Anderes"
 },
 "2027-01-15-stadtcasino--grosse-musikalische-akademie-beethoven-v": {
 "title": "Grosse Musikalische Akademie Beethoven – Vision Neunte",
@@ -2863,6 +2863,17 @@
 "url": "https://eventfrog.ch/de/p/partys/charts-open-format/red-friday-basel-7534614436377569440.html",
 "category": "Party"
 },
+"2027-01-22-club-cello-e-808-showdown": {
+"title": "808 SHOWDOWN",
+"venue": "Club Cello (ehem. Singer Klub)",
+"date": "2027-01-22",
+"source": "crawler",
+"time": "23:00",
+"end": "04:00",
+"price": "ab CHF 5",
+"url": "https://eventfrog.ch/de/p/partys/hip-hop-rap/808-showdown-basel-7540091410604635691.html",
+"category": "Party"
+},
 "2027-01-22-das-viertel-rhyborn-w-snoritz": {
 "title": "Rhyborn w/ Snoritz",
 "venue": "Das Viertel",
@@ -3214,6 +3225,16 @@
 "price": "ab CHF 25",
 "url": "https://eventfrog.ch/de/p/partys/house-techno/elysia-chlaer-friends-muenchenstein-7532094840634396268.html",
 "category": "Party"
+},
+"2027-01-29-basso-basso-invites-roman-blum-elsi-handsome-v": {
+"title": "Basso Invites: Roman Blum, Elsi Handsome, Vincent Klemens",
+"venue": "Basso",
+"date": "2027-01-29",
+"source": "crawler",
+"time": "",
+"style": "Disco, House, Tech House",
+"url": "https://www.bassoverse.space/beats",
+"category": "Club / Disco"
 },
 "2027-01-30-h95-raum-fur-klangfuchse": {
 "title": "Klangfüchse",
@@ -3655,6 +3676,16 @@
 "price": "ab CHF 0.05",
 "url": "https://eventfrog.ch/de/p/partys/charts-open-format/jukebox-night-choose-your-song-basel-7538977770719713213.html",
 "category": "Party"
+},
+"2027-02-05-basso-basso-live-dnb-edition-v0ll-haas-live-ul": {
+"title": "Basso Live (DnB Edition): v0ll & haas (live), Ulysses, DJ Sueshi, ppVoltron",
+"venue": "Basso",
+"date": "2027-02-05",
+"source": "crawler",
+"time": "",
+"style": "DnB, Live DnB",
+"url": "https://www.bassoverse.space/beats",
+"category": "Club / DnB"
 },
 "2027-02-06-kitchen-ange-jazz-konzert-mit-saxophon-und-gitarre": {
 "title": "Jazz Konzert mit Saxophon und Gitarre",
@@ -4279,5 +4310,15 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/120327_cmb/",
 "category": "Konzert",
 "doors": "18:30"
+},
+"2027-03-13-stadtcasino--kardes-turkuler-zum-gedenken-an-ahmet-ka": {
+"title": "Kardeş Türküler Zum Gedenken an Ahmet Kaya",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-13",
+"source": "crawler",
+"time": "20:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/13032027-kardes-turkuleri/",
+"category": "Konzert",
+"doors": "19:30"
 }
 }
