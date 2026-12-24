@@ -1,24 +1,4 @@
 {
-"2026-12-09-sommercasino-imparfait-fr": {
-"title": "Imparfait (FR)",
-"venue": "Sommercasino",
-"date": "2026-12-09",
-"source": "crawler",
-"time": "19:30",
-"doors": "19:30",
-"url": "https://sommercasino.ch/events/imparfait-fr/",
-"category": "Konzert"
-},
-"2026-12-09-stadtcasino--jenaer-philhamonie-kg-sinfoniekonzerte": {
-"title": "Jenaer Philhamonie KG-Sinfoniekonzerte",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-09",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/09122026_kg/",
-"category": "Konzert / Klassik",
-"doors": "18:30"
-},
 "2026-12-10-gare-du-nord-alltid-densamme-cristina-amaranta-konigi": {
 "title": "Alltid densamme – Cristina Amaranta, Königin von Schweden",
 "venue": "Gare du Nord – Bahnhof für Neue Musik",
@@ -1953,6 +1933,17 @@
 "url": "https://www.kinker.ch/events/7439467662588006712",
 "category": "Club / Techno"
 },
+"2026-12-31-r1-klybeck-silvesterparty-2026": {
+"title": "Silvesterparty 2026",
+"venue": "R1 Klybeck",
+"date": "2026-12-31",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 10",
+"url": "https://eventfrog.ch/de/p/partys/silvesterparty/silvesterparty-2026-basel-7541533664724662979.html",
+"category": "Party"
+},
 "2026-12-31-sudhaus-base-cabaret-bizarre-new-year-s-eve": {
 "title": "CABARET BIZARRE - NEW YEAR'S EVE",
 "venue": "Sudhaus Basel",
@@ -2099,6 +2090,15 @@
 "price": "frei",
 "style": "Techno / Acid",
 "url": "https://www.dasviertel.ch/programmklub",
+"category": "Club / Techno"
+},
+"2027-01-02-kinker-kinker-loves-techno": {
+"title": "KINKER LOVES TECHNO",
+"venue": "Kinker",
+"date": "2027-01-02",
+"source": "crawler",
+"time": "23:00",
+"url": "https://www.kinker.ch/events/7541222608571744003",
 "category": "Club / Techno"
 },
 "2027-01-03-peterskirche-orgelmatinee-vom-himmel-hoch": {
@@ -3401,6 +3401,17 @@
 "url": "https://eventfrog.ch/de/p/partys/sonstige-partys/brasil-do-candela-grupo-odara-basel-7538713930564131617.html",
 "category": "Party"
 },
+"2027-01-30-elysia-elysia-3-floors-samstag-30-januar": {
+"title": "Elysia 3 floors Samstag 30. Januar",
+"venue": "Elysia",
+"date": "2027-01-30",
+"source": "crawler",
+"time": "22:00",
+"end": "10:00",
+"price": "ab CHF 30",
+"url": "https://eventfrog.ch/de/p/partys/house-techno/elysia-3-floors-samstag-30-januar-muenchenstein-7541594261847829938.html",
+"category": "Party"
+},
 "2027-01-31-geburtshaus--babykonzerte-basel": {
 "title": "Babykonzerte Basel",
 "venue": "Geburtshaus Matthea",
@@ -4077,6 +4088,16 @@
 "url": "https://eventfrog.ch/de/p/konzerte/schlager-volksmusik/swissmarketplace-praesentiert-sulp-und-vent-negru-basel-7523684128291588667.html",
 "category": "Konzert"
 },
+"2027-02-25-stadtcasino--bill-laurance-michael-league-the-art-of-": {
+"title": "Bill Laurance & Michael League The Art of Duo",
+"venue": "Stadtcasino Basel",
+"date": "2027-02-25",
+"source": "crawler",
+"time": "20:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/25022027-offbeat-bill-laurance-michael-league/",
+"category": "Konzert",
+"doors": "19:30"
+},
 "2027-02-26-atlantis-hornbox": {
 "title": "Hornbox",
 "venue": "Atlantis",
@@ -4221,6 +4242,28 @@
 "category": "Konzert / Klassik",
 "doors": "18:30"
 },
+"2027-03-04-heiliggeistk-fruhlingskonzert-gymnasium-leonhard-2027": {
+"title": "Frühlingskonzert Gymnasium Leonhard 2027",
+"venue": "Heiliggeistkirche",
+"date": "2027-03-04",
+"source": "crawler",
+"time": "20:00",
+"end": "22:00",
+"price": "ab CHF 5",
+"url": "https://eventfrog.ch/de/p/konzerte/chor/fruehlingskonzert-gymnasium-leonhard-2027-basel-7539357357538605583.html",
+"category": "Konzert"
+},
+"2027-03-04-atlantis-songwriter-slam-26-27-5-akt": {
+"title": "SONGWRITER SLAM 26/27 (5. Akt)",
+"venue": "Atlantis",
+"date": "2027-03-04",
+"source": "crawler",
+"time": "20:30",
+"end": "22:30",
+"price": "ab CHF 8",
+"url": "https://eventfrog.ch/de/p/konzerte/singer-songwriter/songwriter-slam-26-27-5-akt-basel-7470106524385341478.html",
+"category": "Konzert"
+},
 "2027-03-05-stadtcasino--yulianna-avdeeva-amg-solistenabende": {
 "title": "Yulianna Avdeeva AMG Solistenabende",
 "venue": "Stadtcasino Basel",
@@ -4320,5 +4363,24 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/13032027-kardes-turkuleri/",
 "category": "Konzert",
 "doors": "19:30"
+},
+"2027-03-14-sommercasino-tichu-turnier": {
+"title": "Tichu Turnier",
+"venue": "Sommercasino",
+"date": "2027-03-14",
+"source": "crawler",
+"time": "12:00",
+"url": "https://sommercasino.ch/events/tichu-turnier-4/",
+"category": "Spiel & Spass"
+},
+"2027-03-14-stadtcasino--anastasia-voltchok-friends-sunday-concer": {
+"title": "Anastasia Voltchok & Friends SunDay Concerts",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-14",
+"source": "crawler",
+"time": "16:00",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/14032027_voltchock_friends/",
+"category": "Konzert",
+"doors": "17:00"
 }
 }
