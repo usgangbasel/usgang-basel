@@ -1,99 +1,4 @@
 {
-"2026-12-10-gare-du-nord-alltid-densamme-cristina-amaranta-konigi": {
-"title": "Alltid densamme – Cristina Amaranta, Königin von Schweden",
-"venue": "Gare du Nord – Bahnhof für Neue Musik",
-"date": "2026-12-10",
-"source": "crawler",
-"time": "12:15",
-"end": "13:30",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/alltid-densamme-cristina-amaranta-koenigin-von-schweden-basel-7520915458712694062.html",
-"category": "Konzert",
-"style": "Musiktheater/Performance"
-},
-"2026-12-10-kaschemme-uptown-dj-lab": {
-"title": "UPTOWN DJ-LAB",
-"venue": "Kaschemme",
-"date": "2026-12-10",
-"source": "crawler",
-"time": "18:00",
-"end": "22:00",
-"price": "frei",
-"url": "https://www.kaschemme.ch/programm/261210/djlab",
-"category": "Anderes"
-},
-"2026-12-10-gare-du-nord-alltid-densamme-cristina-amaranta-konigi-1900": {
-"title": "Alltid densamme – Cristina Amaranta, Königin von Schweden",
-"venue": "Gare du Nord – Bahnhof für Neue Musik",
-"date": "2026-12-10",
-"source": "crawler",
-"time": "19:00",
-"end": "20:15",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/alltid-densamme-cristina-amaranta-koenigin-von-schweden-basel-7520915566627947738.html",
-"category": "Konzert",
-"style": "Musiktheater/Performance"
-},
-"2026-12-10-kulturraum-d-de-piel-y-de-voz": {
-"title": "De piel y de voz",
-"venue": "Kulturraum Doble A",
-"date": "2026-12-10",
-"source": "crawler",
-"time": "19:30",
-"end": "21:00",
-"url": "https://eventfrog.ch/de/p/konzerte/world-ethno/de-piel-y-de-voz-basel-7522612328954642988.html",
-"category": "Konzert"
-},
-"2026-12-10-stadtcasino--jenaer-philhamonie-volkssinfoniekonzerte": {
-"title": "Jenaer Philhamonie Volkssinfoniekonzerte",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-10",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/10122026_vosiko/",
-"category": "Konzert / Klassik",
-"doors": "18:30"
-},
-"2026-12-10-renee-neal-sugarman-organ-combo": {
-"title": "Neal Sugarman Organ Combo",
-"venue": "Renée",
-"date": "2026-12-10",
-"source": "crawler",
-"time": "21:00",
-"style": "Ron Magril - Guitar",
-"url": "https://www.renee.ch",
-"category": "Anderes"
-},
-"2026-12-10-bar-rouge-party-time-thursday": {
-"title": "Party Time - Thursday",
-"venue": "Bar Rouge",
-"date": "2026-12-10",
-"source": "crawler",
-"time": "22:00",
-"end": "02:00",
-"url": "https://eventfrog.ch/de/p/partys/disco/party-time-thursday-basel-7531039694437539047.html",
-"category": "Party"
-},
-"2026-12-10-das-viertel-studentenfutter-xxl": {
-"title": "Studentenfutter XXL",
-"venue": "Das Viertel",
-"date": "2026-12-10",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"price": "frei",
-"style": "Open Format / POP / Charts",
-"url": "https://www.dasviertel.ch/programmklub",
-"category": "Party / Open Format"
-},
-"2026-12-10-renee-funky-corba": {
-"title": "Funky Čorba",
-"venue": "Renée",
-"date": "2026-12-10",
-"source": "crawler",
-"time": "23:00",
-"style": "Arabic, Afro, Ethiojazz, Funk",
-"url": "https://www.renee.ch",
-"category": "Konzert / Jazz"
-},
 "2026-12-11-freibad-ums-njip-x-mas-songs": {
 "title": "UMS'nJIP - X-mas Songs",
 "venue": "Freibad",
@@ -2027,6 +1932,16 @@
 "category": "Konzert / Klassik",
 "doors": "11:00"
 },
+"2027-01-01-kaschemme-good-noise-by-nica": {
+"title": "GOOD NOISE by NICA",
+"venue": "Kaschemme",
+"date": "2027-01-01",
+"source": "crawler",
+"time": "16:00",
+"end": "07:00",
+"url": "https://www.kaschemme.ch/programm/2701/goodnoise",
+"category": "Anderes"
+},
 "2027-01-01-stadtcasino--neues-orchester-basel-festliches-neujahr": {
 "title": "Neues Orchester Basel Festliches Neujahrskonzert",
 "venue": "Stadtcasino Basel",
@@ -2295,6 +2210,16 @@
 "time": "23:00",
 "end": "05:00",
 "url": "https://www.kaschemme.ch/programm/2027/1/8/astrocapricornus",
+"category": "Anderes"
+},
+"2027-01-08-basso-karaoke-disco-dj-karafun-feat-you": {
+"title": "Karaoke Disco: DJ KARAFUN, feat. YOU",
+"venue": "Basso",
+"date": "2027-01-08",
+"source": "crawler",
+"time": "",
+"style": "Sing Along",
+"url": "https://www.bassoverse.space/beats",
 "category": "Anderes"
 },
 "2027-01-09-parterre-one-day-rave-delight": {
@@ -2863,6 +2788,16 @@
 "url": "https://eventfrog.ch/de/p/partys/charts-open-format/red-friday-basel-7534614436377569440.html",
 "category": "Party"
 },
+"2027-01-22-kaschemme-faith-xpress-album-pre-listening-party": {
+"title": "FAITH XPRESS - ALBUM PRE-LISTENING PARTY",
+"venue": "Kaschemme",
+"date": "2027-01-22",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"url": "https://www.kaschemme.ch/programm/2701/faithxpress",
+"category": "Anderes"
+},
 "2027-01-22-club-cello-e-808-showdown": {
 "title": "808 SHOWDOWN",
 "venue": "Club Cello (ehem. Singer Klub)",
@@ -3411,6 +3346,16 @@
 "price": "ab CHF 30",
 "url": "https://eventfrog.ch/de/p/partys/house-techno/elysia-3-floors-samstag-30-januar-muenchenstein-7541594261847829938.html",
 "category": "Party"
+},
+"2027-01-30-kaschemme-club-edenlos": {
+"title": "CLUB EDENLOS",
+"venue": "Kaschemme",
+"date": "2027-01-30",
+"source": "crawler",
+"time": "23:00",
+"end": "05:00",
+"url": "https://www.kaschemme.ch/programm/2701/clubedenlos",
+"category": "Anderes"
 },
 "2027-01-31-geburtshaus--babykonzerte-basel": {
 "title": "Babykonzerte Basel",
@@ -4382,5 +4327,15 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/14032027_voltchock_friends/",
 "category": "Konzert",
 "doors": "17:00"
+},
+"2027-03-15-stadtcasino--orchestre-de-la-suisse-romande-mit-mao-f": {
+"title": "Orchestre de la Suisse Romande mit Mao Fujita AMG Symphonic Gems",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-15",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/150327_orchestre_romande/",
+"category": "Konzert / Klassik",
+"doors": "18:30"
 }
 }
