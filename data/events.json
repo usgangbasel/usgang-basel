@@ -1,273 +1,4 @@
 {
-"2026-12-12-theater-base-morning-concert-of-guitar-improvisation-": {
-"title": "Morning Concert of Guitar Improvisation — Serge Nabroskyn",
-"venue": "Theater Basel | Kleine Bühne",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "11:30",
-"end": "12:30",
-"url": "https://eventfrog.ch/en/p/concerts/world-ethno/morning-concert-of-guitar-improvisation-serge-nabroskyn-basel-7534254697382689092.html",
-"category": "Konzert"
-},
-"2026-12-12-sommercasino-sabine-rufener-und-das-huhn-grete": {
-"title": "Sabine Rufener und das Huhn Grete",
-"venue": "Sommercasino",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "14:00",
-"doors": "14:00",
-"url": "https://sommercasino.ch/events/lesung-basteln-sabine-rufener-und-das-huhn-grete/",
-"category": "Lesung & Basteln"
-},
-"2026-12-12-bar-rouge-rooftop-rave-basel-vol-2": {
-"title": "Rooftop Rave Basel Vol.2",
-"venue": "Bar Rouge",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "15:00",
-"price": "ab CHF 23",
-"url": "https://eventfrog.ch/de/p/partys/house-techno/rooftop-rave-basel-vol-2-basel-7522584726793662342.html",
-"category": "Party"
-},
-"2026-12-12-peterskirche-offenes-singen-im-advent": {
-"title": "Offenes Singen im Advent",
-"venue": "Peterskirche",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "17:00",
-"end": "18:00",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/offenes-singen-im-advent-basel-7530600839909505012.html",
-"category": "Konzert"
-},
-"2026-12-12-offene-kirch-my-house-is-your-house-pre-christmas-par": {
-"title": "MY HOUSE IS YOUR HOUSE - PRE CHRISTMAS PARTY",
-"venue": "Offene Kirche Elisabethen",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "18:00",
-"end": "04:00",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/partys/house-techno/my-house-is-your-house-pre-christmas-party-basel-7503076506362448866.html",
-"category": "Party"
-},
-"2026-12-12-khaus-a-swingin-christmas-concert": {
-"title": "A Swingin' Christmas Concert",
-"venue": "kHaus",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "19:00",
-"end": "20:00",
-"price": "ab CHF 9",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/a-swingin-christmas-concert-basel-7507777071004809616.html",
-"category": "Konzert"
-},
-"2026-12-12-verein-auffa-hellwolf-presents-wake-up-the-fags-und-t": {
-"title": "Hellwolf presents Wake Up!, The Fags und Tellrock",
-"venue": "Verein AufFall",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "19:30",
-"end": "02:00",
-"price": "ab CHF 15",
-"url": "https://eventfrog.ch/de/p/konzerte/hard-rock-heavy-metal/hellwolf-presents-wake-up-the-fags-und-tellrock-basel-7497729766356722098.html",
-"category": "Konzert"
-},
-"2026-12-12-gare-du-nord-nord-ensemble-phoenix-basel": {
-"title": "Nord! – Ensemble Phoenix Basel",
-"venue": "Gare du Nord – Bahnhof für Neue Musik",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "20:00",
-"end": "21:30",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/nord-ensemble-phoenix-basel-basel-7520916461461712001.html",
-"category": "Konzert",
-"style": "Konzert"
-},
-"2026-12-12-corrientes-workshop-son-cubano-20-45-dann-noche-cub": {
-"title": "Workshop Son Cubano (20.45), dann Noche Cubana (ab 21.30)",
-"venue": "Corrientes",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "20:45",
-"end": "02:30",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/workshop-son-cubano-20-45-dann-noche-cubana-ab-21-30-basel-7531759069138310737.html",
-"category": "Party"
-},
-"2026-12-12-fiera-tanznacht40-basel": {
-"title": "Tanznacht40 - Basel",
-"venue": "Fiera",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "21:00",
-"url": "https://eventfrog.ch/de/p/partys/pop-rock/tanznacht40-basel-basel-7487889771991175131.html",
-"category": "Party"
-},
-"2026-12-12-sommercasino-the-b-side-im-tramli": {
-"title": "The B-Side im Trämli",
-"venue": "Sommercasino",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "21:00",
-"doors": "21:00",
-"url": "https://sommercasino.ch/events/the-b-side-im-traemli/",
-"category": "Party"
-},
-"2026-12-12-sud-schlager-party-sud-basel": {
-"title": "Schlager-Party SUD-Basel",
-"venue": "Sud",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "21:00",
-"price": "ab CHF 18",
-"url": "https://eventfrog.ch/de/p/partys/schlager-volksmusik/schlager-party-sud-basel-basel-7489934135659629697.html",
-"category": "Party"
-},
-"2026-12-12-alice-club-isb-christmas-party-2026": {
-"title": "ISB Christmas Party 2026",
-"venue": "Alice Club",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "22:00",
-"price": "ab CHF 15",
-"url": "https://eventfrog.ch/en/p/parties/student-party/isb-christmas-party-2026-basel-7521314865752885774.html",
-"category": "Party"
-},
-"2026-12-12-bar-rouge-city-vibes-party-23-jahre-bar-rouge": {
-"title": "City Vibes Party – 23 Jahre Bar Rouge",
-"venue": "Bar Rouge",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"url": "https://eventfrog.ch/de/p/partys/charts-open-format/city-vibes-party-23-jahre-bar-rouge-basel-7529989442062311664.html",
-"category": "Party",
-"price": "ab CHF 0.05"
-},
-"2026-12-12-basso-lento-zhart-exe-arpagaus-flote": {
-"category": "Club / House",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "22:00",
-"title": "Lento: Zhart, Exe, Arpagaus & Flöte",
-"url": "https://www.bassoverse.space/programm/lento-12-12-2026",
-"venue": "Basso",
-"style": "Slow House, Dirty Bounce",
-"price": "Presale CHF 10"
-},
-"2026-12-12-candela-base-sanja-vucic": {
-"title": "Sanja Vucic",
-"venue": "Candela Basel",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "22:00",
-"end": "04:00",
-"price": "ab CHF 35",
-"url": "https://eventfrog.ch/de/p/konzerte/folk/sanja-vucic-basel-7535384855573463774.html",
-"category": "Konzert"
-},
-"2026-12-12-club-parterr-friends-of-trance-part-19": {
-"title": "Friends of Trance - Part 19",
-"venue": "Club Parterre One Music",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "22:00",
-"end": "05:00",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/partys/trance-ambient/friends-of-trance-part-19-basel-7523531280035636439.html",
-"category": "Party"
-},
-"2026-12-12-elysia-elysia-x-symbiotikka-samstag-12-dezember": {
-"title": "Elysia x Symbiotikka Samstag 12. Dezember",
-"venue": "Elysia",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "22:00",
-"url": "https://eventfrog.ch/de/p/partys/house-techno/elysia-x-symbiotikka-samstag-12-dezember-muenchenstein-7516075719715235769.html",
-"category": "Party",
-"end": "10:00",
-"price": "ab CHF 30"
-},
-"2026-12-12-grenzwert-zest": {
-"title": "Zest",
-"venue": "Grenzwert",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "22:00",
-"style": "Disco",
-"url": "https://grenzwert.ch/programm/",
-"category": "Party / Disco"
-},
-"2026-12-12-atlantis-xx01xx-party": {
-"title": "xX01Xx Party",
-"venue": "Atlantis",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "23:00",
-"end": "03:00",
-"price": "ab CHF 10",
-"url": "https://eventfrog.ch/de/p/partys/10s/xx01xx-party-basel-7528436282499796878.html",
-"category": "Party"
-},
-"2026-12-12-club-cello-e-afro-vs-dancehall": {
-"title": "AFRO vs DANCEHALL",
-"venue": "Club Cello (ehem. Singer Klub)",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"price": "ab CHF 5",
-"url": "https://eventfrog.ch/de/p/partys/dancehall/afro-vs-dancehall-basel-7526016667245136014.html",
-"category": "Party"
-},
-"2026-12-12-das-viertel-hits-the-one-and-only": {
-"title": "Hits - the ONE and Only",
-"venue": "Das Viertel",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "23:00",
-"end": "05:00",
-"style": "HITS / POP / 90s / 20s / 10s",
-"url": "https://ticketing.dasviertel.ch/event/hits-the-one-and-only-soo2qv",
-"category": "Party / HITS"
-},
-"2026-12-12-kaschemme-hits-n-shits-vorweihnachtsfeierei": {
-"title": "HITS N' SHITS - VORWEIHNACHTSFEIEREI",
-"venue": "Kaschemme",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"url": "https://www.kaschemme.ch/programm/2612/hitsnshits",
-"category": "Anderes"
-},
-"2026-12-12-kinker-rvnz-project-kinker-12-12-26-16": {
-"title": "RVNZ.project Kinker 12.12.26 16+",
-"venue": "Kinker",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "23:00",
-"url": "https://www.kinker.ch/events/7440495526624134502",
-"category": "Club / Techno"
-},
-"2026-12-12-renee-reggae-soul-allnighter-tikita-mr-love-ki": {
-"title": "Reggae & Soul Allnighter: Tikita & Mr. Love Kiss Blue",
-"venue": "Renée",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "23:00",
-"style": "Reggae, Soul, Cumbia",
-"url": "https://www.renee.ch",
-"category": "Party / Reggae"
-},
-"2026-12-12-stadtcasino--sing-mit-uns-firstclassics-orchestra-und": {
-"title": "Sing mit uns! Firstclassics Orchestra und Kinderchor unter der Leitung von Lorenz Indermühle",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-12",
-"source": "crawler",
-"time": "",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/sing_mit_uns/",
-"category": "Konzert / Klassik"
-},
 "2026-12-13-kaschemme-weil-sonntag-w-saraabb-live-beyond": {
 "title": "WEIL SONNTAG w/ SARAABB *live & BeYond",
 "venue": "Kaschemme",
@@ -1908,6 +1639,16 @@
 "category": "Konzert / Klassik",
 "doors": "16:30"
 },
+"2027-01-03-engelhof-offene-buhne": {
+"title": "Offene Bühne",
+"venue": "Engelhof",
+"date": "2027-01-03",
+"source": "crawler",
+"time": "20:00",
+"end": "22:00",
+"url": "https://eventfrog.ch/de/p/konzerte/offene-buehne/offene-buehne-basel-7542488137353669941.html",
+"category": "Konzert"
+},
 "2027-01-04-sommercasino-schmuck-gestalten-mit-noah-giger": {
 "title": "Schmuck gestalten mit Noah Giger",
 "venue": "Sommercasino",
@@ -2362,6 +2103,16 @@
 "style": "Konzert",
 "url": "https://www.garedunord.ch/de/programm/3181/strata",
 "category": "Konzert / Neue Musik"
+},
+"2027-01-16-kaschemme-der-indie-slot-w-the-connaissirs-the-mil": {
+"title": "DER INDIE SLOT w/ THE CONNAISSIRS & THE MILE HIGH CLUB",
+"venue": "Kaschemme",
+"date": "2027-01-16",
+"source": "crawler",
+"time": "19:30",
+"end": "23:00",
+"url": "https://www.kaschemme.ch/programm/2701/indieslot",
+"category": "Anderes"
 },
 "2027-01-16-kulturraum-d-wend-duo-zwischen-sound-effekt-jazz-und-": {
 "title": "Wend Duo - Zwischen Sound-Effekt, Jazz und Pop",
@@ -3981,6 +3732,17 @@
 "url": "https://eventfrog.ch/de/p/partys/charts-open-format/red-friday-basel-7542280369690656595.html",
 "category": "Party"
 },
+"2027-02-26-elysia-elysia-3-floors-freitag-26-februar": {
+"title": "Elysia 3 floors Freitag 26. Februar",
+"venue": "Elysia",
+"date": "2027-02-26",
+"source": "crawler",
+"time": "22:00",
+"end": "08:00",
+"price": "ab CHF 30",
+"url": "https://eventfrog.ch/de/p/partys/house-techno/elysia-3-floors-freitag-26-februar-muenchenstein-7542649538529466348.html",
+"category": "Party"
+},
 "2027-02-27-sommercasino-metalcore-madness-vol-ii": {
 "title": "Metalcore Madness Vol. II",
 "venue": "Sommercasino",
@@ -4337,6 +4099,16 @@
 "source": "crawler",
 "time": "19:30",
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/150327_orchestre_romande/",
+"category": "Konzert / Klassik",
+"doors": "18:30"
+},
+"2027-03-17-stadtcasino--sinfonieorchester-basel-kg-sinfoniekonze": {
+"title": "Sinfonieorchester Basel KG-Sinfoniekonzerte",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-17",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/17032027_kg/",
 "category": "Konzert / Klassik",
 "doors": "18:30"
 }
