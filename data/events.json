@@ -1,116 +1,4 @@
 {
-"2026-12-13-kaschemme-weil-sonntag-w-saraabb-live-beyond": {
-"title": "WEIL SONNTAG w/ SARAABB *live & BeYond",
-"venue": "Kaschemme",
-"date": "2026-12-13",
-"source": "crawler",
-"time": "11:00",
-"end": "22:00",
-"url": "https://www.kaschemme.ch/programm/2612/weilsonntag",
-"category": "Anderes"
-},
-"2026-12-13-sommercasino-tichu-turnier": {
-"title": "Tichu Turnier",
-"venue": "Sommercasino",
-"date": "2026-12-13",
-"source": "crawler",
-"time": "12:00",
-"url": "https://sommercasino.ch/events/tichu-turnier-3/",
-"category": "Spiel & Spass"
-},
-"2026-12-13-l-avventura-jardin-magique-daydance": {
-"title": "Jardin Magique  - DayDance",
-"venue": "L'avventura",
-"date": "2026-12-13",
-"source": "crawler",
-"time": "14:00",
-"end": "21:59",
-"price": "ab CHF 15",
-"url": "https://eventfrog.ch/de/p/partys/house-techno/jardin-magique-daydance-basel-7529489074454833685.html",
-"category": "Party"
-},
-"2026-12-13-sommercasino-schmuck-gestalten-mit-noah-giger": {
-"title": "Schmuck gestalten mit Noah Giger",
-"venue": "Sommercasino",
-"date": "2026-12-13",
-"source": "crawler",
-"time": "14:00",
-"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-6/",
-"category": "Workshop"
-},
-"2026-12-13-khaus-a-swingin-christmas-concert": {
-"title": "A Swingin' Christmas Concert",
-"venue": "kHaus",
-"date": "2026-12-13",
-"source": "crawler",
-"time": "17:00",
-"end": "19:00",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/a-swingin-christmas-concert-basel-7505001021174735231.html",
-"category": "Konzert",
-"price": "ab CHF 9"
-},
-"2026-12-13-parterre-one-fiesta-cubanakonzert-salsa-party": {
-"title": "Fiesta CubanaKonzert + Salsa Party",
-"venue": "Parterre One Basel",
-"date": "2026-12-13",
-"source": "crawler",
-"time": "17:00",
-"end": "23:00",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/fiesta-cubanakonzert-salsa-party-basel-7532082715945869881.html",
-"category": "Party"
-},
-"2026-12-13-stadtcasino--swiss-gospel-singers-mit-chris-de-burgh-": {
-"title": "Swiss Gospel Singers mit Chris de Burgh Weihnachtskonzertzauber",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-13",
-"source": "crawler",
-"time": "17:00",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/13122026-swiss-gospel-singers/",
-"category": "Konzert",
-"doors": "16:00"
-},
-"2026-12-13-basler-munst-weihnachtskonzert-in-dulci-jubilo-sterns": {
-"title": "Weihnachtskonzert In dulci jubilo - Sternstunde im Basler Mü",
-"venue": "Basler Münster",
-"date": "2026-12-13",
-"source": "crawler",
-"time": "18:00",
-"url": "https://eventfrog.ch/de/p/konzerte/kirchenmusik/weihnachtskonzert-in-dulci-jubilo-sternstunde-im-basler-mue-basel-7526610836976097756.html",
-"category": "Konzert"
-},
-"2026-12-13-adullam-kape-sternklar-a-cappella-vokalmusik": {
-"title": "sternklar - A Cappella Vokalmusik",
-"venue": "Adullam Kapelle",
-"date": "2026-12-13",
-"source": "crawler",
-"time": "18:30",
-"end": "20:00",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/sternklar-a-cappella-vokalmusik-basel-7521240847548941814.html",
-"category": "Konzert"
-},
-"2026-12-13-gare-du-nord-nord-ensemble-phoenix-basel": {
-"title": "Nord! – Ensemble Phoenix Basel",
-"venue": "Gare du Nord – Bahnhof für Neue Musik",
-"date": "2026-12-13",
-"source": "crawler",
-"time": "19:00",
-"end": "20:30",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/nord-ensemble-phoenix-basel-basel-7520916623919704827.html",
-"category": "Konzert",
-"style": "Konzert"
-},
-"2026-12-13-valhalla-bas-cenotaph-grotesque-ceremonium-lyssa": {
-"title": "Cenotaph · Grotesque Ceremonium · Lyssa",
-"venue": "Valhalla Basel",
-"date": "2026-12-13",
-"source": "crawler",
-"time": "19:30",
-"end": "23:00",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/de/p/konzerte/hard-rock-heavy-metal/cenotaph-grotesque-ceremonium-lyssa-basel-7526270822626931020.html",
-"category": "Konzert"
-},
 "2026-12-14-markthalle-jazz-for-peace": {
 "title": "Jazz for peace",
 "venue": "Markthalle",
@@ -4109,6 +3997,16 @@
 "source": "crawler",
 "time": "19:30",
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/17032027_kg/",
+"category": "Konzert / Klassik",
+"doors": "18:30"
+},
+"2027-03-18-stadtcasino--sinfonieorchester-basel-volkssinfoniekon": {
+"title": "Sinfonieorchester Basel Volkssinfoniekonzerte",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-18",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/18032027_vosiko/",
 "category": "Konzert / Klassik",
 "doors": "18:30"
 }
