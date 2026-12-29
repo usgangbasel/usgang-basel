@@ -1,33 +1,4 @@
 {
-"2026-12-14-markthalle-jazz-for-peace": {
-"title": "Jazz for peace",
-"venue": "Markthalle",
-"date": "2026-12-14",
-"source": "crawler",
-"time": "18:30",
-"url": "https://eventfrog.ch/de/p/konzerte/jazz-blues/jazz-for-peace-basel-7516067700898026847.html",
-"category": "Konzert"
-},
-"2026-12-14-stadtcasino--kammerorchester-basel-mit-isabelle-faust": {
-"title": "Kammerorchester Basel mit Isabelle Faust und Kristian Bezuidenhout Mozartkugeln",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-14",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/14122026_kob/",
-"category": "Konzert / Klassik",
-"doors": "18:30"
-},
-"2026-12-14-grenzwert-murder-monday": {
-"title": "Murder Monday",
-"venue": "Grenzwert",
-"date": "2026-12-14",
-"source": "crawler",
-"time": "20:00",
-"style": "Stand-up Comedy (English) · Eintritt frei",
-"url": "https://grenzwert.ch/programm/",
-"category": "Bühne / Stand-up Comedy (English) · Eintritt frei"
-},
 "2026-12-15-sommercasino-schmuck-gestalten-mit-noah-giger": {
 "title": "Schmuck gestalten mit Noah Giger",
 "venue": "Sommercasino",
@@ -1310,6 +1281,15 @@
 "url": "https://eventfrog.ch/de/p/partys/silvesterparty/epikur-silvesterparty-basel-7531293136699533484.html",
 "category": "Party"
 },
+"2026-12-31-jerry-s-bar-silvester-party-in-jerry-s-bar-mit-dj-se": {
+"title": "Silvester Party in Jerry's Bar – mit DJ Selecta Sca",
+"venue": "Jerry's Bar",
+"date": "2026-12-31",
+"source": "crawler",
+"time": "22:00",
+"url": "https://eventfrog.ch/de/p/partys/silvesterparty/silvester-party-in-jerry-s-bar-mit-dj-selecta-sca-basel-7543358723311290054.html",
+"category": "Party"
+},
 "2026-12-31-kinker-kinker-newyearseve": {
 "title": "KINKER NewYearsEve",
 "venue": "Kinker",
@@ -1960,6 +1940,16 @@
 "url": "https://www.kaschemme.ch/programm/2027/1/15/gute-vorstze-schlechte-gewohnheiten",
 "category": "Anderes"
 },
+"2027-01-15-basso-lento-pius-abschiedstanz-pius-lido-disco": {
+"title": "Lento: Pius' Abschiedstanz: Pius, Lido Disco Squad, Sahra Bass",
+"venue": "Basso",
+"date": "2027-01-15",
+"source": "crawler",
+"time": "",
+"style": "Dirty Bounce, House, Organic House",
+"url": "https://www.bassoverse.space/beats",
+"category": "Club / Dirty Bounce"
+},
 "2027-01-16-wonderland-v-shopping-rave-at-wonderland-vintage-x-gi": {
 "title": "Shopping Rave at Wonderland Vintage x Girlsevent.ch",
 "venue": "Wonderland Vintage",
@@ -2351,6 +2341,16 @@
 "doors": "19:30",
 "url": "https://sommercasino.ch/events/cumbia-night/",
 "category": "Konzert"
+},
+"2027-01-23-stadtcasino--gustav-holst-the-planets-eine-musikalisc": {
+"title": "Gustav Holst: The Planets Eine musikalische Reise durch unser Sonnensystem",
+"venue": "Stadtcasino Basel",
+"date": "2027-01-23",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/23012027_stadtmusik/",
+"category": "Konzert",
+"doors": "18:30"
 },
 "2027-01-23-stadtcasino--stadtmusik-basel-galakonzert-2027": {
 "title": "Stadtmusik Basel Galakonzert 2027",
@@ -4008,6 +4008,16 @@
 "time": "19:30",
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/18032027_vosiko/",
 "category": "Konzert / Klassik",
+"doors": "18:30"
+},
+"2027-03-19-stadtcasino--comedy-festival-schweiz-comedy-und-zaube": {
+"title": "Comedy Festival Schweiz COMEDY und ZAUBEREI der SPITZENKLASSE!",
+"venue": "Stadtcasino Basel",
+"date": "2027-03-19",
+"source": "crawler",
+"time": "19:30",
+"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/comedy-festival-schweiz/",
+"category": "Bühne",
 "doors": "18:30"
 }
 }
