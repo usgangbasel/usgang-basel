@@ -1,52 +1,4 @@
 {
-"2026-12-15-sommercasino-schmuck-gestalten-mit-noah-giger": {
-"title": "Schmuck gestalten mit Noah Giger",
-"venue": "Sommercasino",
-"date": "2026-12-15",
-"source": "crawler",
-"time": "18:00",
-"url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-8/",
-"category": "Workshop"
-},
-"2026-12-15-gare-du-nord-listening-session-dj-steinschlag": {
-"title": "Listening Session: DJ Steinschlag",
-"venue": "Gare du Nord",
-"date": "2026-12-15",
-"source": "crawler",
-"time": "20:00",
-"url": "https://www.garedunord.ch/de/programm/3268/listeningsession-djsteinschlag",
-"category": "Konzert / Neue Musik"
-},
-"2026-12-15-roots-academ-roots-space-to-grow": {
-"title": "ROOTS SPACE TO GROW",
-"venue": "Roots Academy",
-"date": "2026-12-15",
-"source": "crawler",
-"time": "20:00",
-"end": "23:00",
-"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/roots-space-to-grow-basel-7538359979197102060.html",
-"category": "Party"
-},
-"2026-12-15-saali-golden-hula-club": {
-"title": "HULA CLUB",
-"venue": "Sääli (Goldenes Fass)",
-"date": "2026-12-15",
-"source": "crawler",
-"time": "20:00",
-"doors": "19:30",
-"url": "https://www.goldenes-fass.ch/saali/",
-"category": "Konzert"
-},
-"2026-12-15-theater-faut-l-autre-piaf-chansonkonzert": {
-"title": "L'AUTRE PIAF - Chansonkonzert",
-"venue": "Theater Fauteuil - Tabourettli",
-"date": "2026-12-15",
-"source": "crawler",
-"time": "20:00",
-"end": "22:00",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/l-autre-piaf-chansonkonzert-basel-7529502968481076816.html",
-"category": "Konzert"
-},
 "2026-12-16-verein-kultu-white-raven-in-advent": {
 "title": "White Raven in Advent",
 "venue": "Verein Kulturkirche Paulus",
@@ -1373,6 +1325,15 @@
 "url": "https://tickets.nordstern.com/en/c/nye-2555",
 "category": "Club / Elektronisch"
 },
+"2026-12-31-grenzwert-04-01-2027": {
+"title": "#### 04.01.2027",
+"venue": "Grenzwert",
+"date": "2026-12-31",
+"source": "crawler",
+"time": "",
+"url": "https://grenzwert.ch/programm/",
+"category": "Anderes"
+},
 "2026-12-31-grenzwert-https-grenzwert-ch-wp-content-uploads-20": {
 "title": "[ ![](https://grenzwert.ch/wp-content/uploads/2025/09/Grenzwert_Logo_Schriftzug_weiss-1-3.png) ](https://grenzwert.ch/)",
 "venue": "Grenzwert",
@@ -1525,6 +1486,16 @@
 "time": "18:00",
 "url": "https://sommercasino.ch/events/schmuck-gestalten-mit-noah-giger-9/",
 "category": "Workshop"
+},
+"2027-01-04-grenzwert-murder-monday": {
+"title": "Murder Monday",
+"venue": "Grenzwert",
+"date": "2027-01-04",
+"source": "crawler",
+"time": "20:00",
+"style": "Stand-up Comedy (English) · Eintritt frei",
+"url": "https://grenzwert.ch/programm/",
+"category": "Bühne / Stand-up Comedy (English) · Eintritt frei"
 },
 "2027-01-05-sommercasino-bubble-buster-jam": {
 "title": "Bubble Buster Jam",
@@ -1774,6 +1745,15 @@
 "url": "https://ticketing.dasviertel.ch/event/v-mit-leblanc-5je5xf",
 "category": "Club / House"
 },
+"2027-01-09-kinker-outdoorbasel-club-festival-free-entry": {
+"title": "Outdoorbasel Club Festival FREE ENTRY",
+"venue": "Kinker",
+"date": "2027-01-09",
+"source": "crawler",
+"time": "23:00",
+"url": "https://www.kinker.ch/events/7542688140944777477",
+"category": "Club / Techno"
+},
 "2027-01-09-basso-basso-daydance": {
 "title": "BASSO DAYDANCE",
 "venue": "Basso",
@@ -1972,6 +1952,16 @@
 "url": "https://eventfrog.ch/de/p/partys/80s/rollschuh-disco-basel-7520753625922046943.html",
 "category": "Party"
 },
+"2027-01-16-milas-bistro-1-jahr-mila-s-bistro": {
+"title": "1 Jahr Mila's Bistro",
+"venue": "Mila’s Bistro",
+"date": "2027-01-16",
+"source": "crawler",
+"time": "18:00",
+"end": "23:00",
+"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/1-jahr-mila-s-bistro-basel-7543800294922024585.html",
+"category": "Konzert"
+},
 "2027-01-16-gare-du-nord-strata-stone-voice-resonance-the-stone-a": {
 "title": "«STRATA» – stone / voice / resonance: The Stone Alphabet & SoloVoices",
 "venue": "Gare du Nord",
@@ -2141,6 +2131,16 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/190127_gfk/",
 "category": "Konzert / Klassik",
 "doors": "18:30"
+},
+"2027-01-19-saali-golden-hula-club": {
+"title": "HULA CLUB",
+"venue": "Sääli (Goldenes Fass)",
+"date": "2027-01-19",
+"source": "crawler",
+"time": "20:00",
+"doors": "19:30",
+"url": "https://www.goldenes-fass.ch/saali/",
+"category": "Konzert"
 },
 "2027-01-20-stadtcasino--sinfonieorchester-basel-freiheit": {
 "title": "Sinfonieorchester Basel Freiheit",
