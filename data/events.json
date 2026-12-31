@@ -1,58 +1,4 @@
 {
-"2026-12-16-verein-kultu-white-raven-in-advent": {
-"title": "White Raven in Advent",
-"venue": "Verein Kulturkirche Paulus",
-"date": "2026-12-16",
-"source": "crawler",
-"time": "19:00",
-"end": "20:30",
-"price": "ab CHF 20",
-"url": "https://eventfrog.ch/en/p/concerts/a-cappella-vocal/white-raven-in-advent-basel-7520574509537067207.html",
-"category": "Konzert"
-},
-"2026-12-16-stadtcasino--david-khrikuli-amg-rising-stars": {
-"title": "David Khrikuli AMG Rising Stars",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-16",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/161226rs/",
-"category": "Konzert",
-"doors": "18:30"
-},
-"2026-12-16-stadtcasino--sinfonieorchester-basel-1001-nacht": {
-"title": "Sinfonieorchester Basel 1001 Nacht",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-16",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/161226_sob/",
-"category": "Konzert / Klassik",
-"doors": "18:30",
-"end": "21:30"
-},
-"2026-12-16-atlantis-unplugged-mit-matte57": {
-"title": "Unplugged mit Matte57",
-"venue": "Atlantis",
-"date": "2026-12-16",
-"source": "crawler",
-"time": "20:00",
-"end": "22:30",
-"price": "ab CHF 10",
-"url": "https://eventfrog.ch/de/p/konzerte/unplugged/unplugged-mit-matte57-basel-7520826447751076134.html",
-"category": "Konzert"
-},
-"2026-12-16-gare-du-nord-ausschweifen-ensemble-proton-bern": {
-"title": "Ausschweifen  – Ensemble Proton Bern",
-"venue": "Gare du Nord – Bahnhof für Neue Musik",
-"date": "2026-12-16",
-"source": "crawler",
-"time": "20:00",
-"end": "21:10",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/ausschweifen-ensemble-proton-bern-basel-7520917405847016069.html",
-"category": "Konzert",
-"style": "Konzert"
-},
 "2026-12-17-kaschemme-uptown-dj-lab": {
 "title": "UPTOWN DJ-LAB",
 "venue": "Kaschemme",
@@ -1178,6 +1124,17 @@
 "url": "https://eventfrog.ch/de/p/partys/silvesterparty/valhallas-new-year-party-basel-7528173951953940747.html",
 "category": "Party"
 },
+"2026-12-31-alice-club-silvesterparty-2027-alice-club-basel": {
+"title": "SILVESTERPARTY 2027 ALICE CLUB BASEL",
+"venue": "Alice Club",
+"date": "2026-12-31",
+"source": "crawler",
+"time": "22:00",
+"end": "06:00",
+"price": "ab CHF 15",
+"url": "https://eventfrog.ch/de/p/partys/latin-salsa-bachata/silvesterparty-2027-alice-club-basel-basel-7544170177501338230.html",
+"category": "Party"
+},
 "2026-12-31-bambusnest-new-year-s-eve-2026-bambusnest": {
 "title": "NEW YEAR'S EVE 2026 - BAMBUSNEST",
 "venue": "Bambusnest",
@@ -1404,6 +1361,17 @@
 "end": "04:00",
 "price": "ab CHF 0.05",
 "url": "https://eventfrog.ch/de/p/partys/00s/best-of-2000s-basel-7533911976231090748.html",
+"category": "Party"
+},
+"2027-01-02-alice-club-la-casa-loca-the-comeback-dj-veneno-dr-d": {
+"title": "LA CASA LOCA® – THE COMEBACK   DJ VENENO  DR DARJ",
+"venue": "Alice Club",
+"date": "2027-01-02",
+"source": "crawler",
+"time": "23:00",
+"end": "05:00",
+"price": "ab CHF 5",
+"url": "https://eventfrog.ch/de/p/partys/disco/la-casa-loca-the-comeback-dj-veneno-dr-darj-basel-7535369117856969814.html",
 "category": "Party"
 },
 "2027-01-02-club-cello-e-comportement-tropical-little-new-year": {
