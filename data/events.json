@@ -1,88 +1,4 @@
 {
-"2026-12-17-kaschemme-uptown-dj-lab": {
-"title": "UPTOWN DJ-LAB",
-"venue": "Kaschemme",
-"date": "2026-12-17",
-"source": "crawler",
-"time": "18:00",
-"end": "22:00",
-"price": "frei",
-"url": "https://www.kaschemme.ch/programm/261217/djlab",
-"category": "Anderes"
-},
-"2026-12-17-stadtcasino--sinfonieorchester-basel-1001-nacht": {
-"title": "Sinfonieorchester Basel 1001 Nacht",
-"venue": "Stadtcasino Basel",
-"date": "2026-12-17",
-"source": "crawler",
-"time": "19:30",
-"url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/171226_sob/",
-"category": "Konzert / Klassik",
-"doors": "18:30",
-"end": "21:30"
-},
-"2026-12-17-waisenhauski-es-ist-ein-ros-entsprungen": {
-"title": "Es ist ein Ros entsprungen",
-"venue": "Waisenhauskirche",
-"date": "2026-12-17",
-"source": "crawler",
-"time": "19:30",
-"url": "https://eventfrog.ch/de/p/konzerte/chor/es-ist-ein-ros-entsprungen-basel-7530545227108497754.html",
-"category": "Konzert"
-},
-"2026-12-17-theater-base-weihnachtssingen": {
-"title": "Weihnachtssingen",
-"venue": "Theater Basel - Grosse Bühne",
-"date": "2026-12-17",
-"source": "crawler",
-"time": "20:00",
-"end": "21:30",
-"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/weihnachtssingen-basel-7529098122007473902.html",
-"category": "Konzert"
-},
-"2026-12-17-atlantis-spirit-of-toto": {
-"title": "Spirit of Toto",
-"venue": "Atlantis",
-"date": "2026-12-17",
-"source": "crawler",
-"time": "20:30",
-"end": "22:30",
-"price": "ab CHF 12.50",
-"url": "https://eventfrog.ch/de/p/konzerte/indie-alternative/spirit-of-toto-basel-7521898071250231547.html",
-"category": "Konzert"
-},
-"2026-12-17-bar-rouge-party-time-thursday": {
-"title": "Party Time - Thursday",
-"venue": "Bar Rouge",
-"date": "2026-12-17",
-"source": "crawler",
-"time": "22:00",
-"end": "02:00",
-"url": "https://eventfrog.ch/de/p/partys/disco/party-time-thursday-basel-7531040035304382320.html",
-"category": "Party"
-},
-"2026-12-17-das-viertel-studentenfutter-xxl": {
-"title": "Studentenfutter XXL",
-"venue": "Das Viertel",
-"date": "2026-12-17",
-"source": "crawler",
-"time": "23:00",
-"end": "04:00",
-"price": "frei",
-"style": "Open Format / POP / Charts",
-"url": "https://www.dasviertel.ch/programmklub",
-"category": "Party / Open Format"
-},
-"2026-12-17-renee-francesco-panettone-pat": {
-"title": "Francesco Panettone & Pat",
-"venue": "Renée",
-"date": "2026-12-17",
-"source": "crawler",
-"time": "23:00",
-"style": "Disco, Afrofunk, Jazzy House",
-"url": "https://www.renee.ch",
-"category": "Konzert / Jazz"
-},
 "2026-12-18-elys-boulder-friday-loft-dave-from-hollywood-dwarf-ze": {
 "title": "Friday Loft: Dave From Hollywood (Dwarf Zebu & SJ Vaseline)",
 "venue": "ELYS Boulderloft",
@@ -3909,6 +3825,16 @@
 "category": "Konzert",
 "doors": "18:30"
 },
+"2027-03-12-h95-raum-fur-klangfuchse": {
+"title": "Klangfüchse",
+"venue": "H95 Raum für Kultur",
+"date": "2027-03-12",
+"source": "crawler",
+"time": "14:00",
+"end": "14:40",
+"url": "https://eventfrog.ch/de/p/kinderveranstaltungen/konzert/klangfuechse-basel-7497582606629733738.html",
+"category": "Konzert"
+},
 "2027-03-12-stadtcasino--collegium-musicum-basel-ella-streicht-sa": {
 "title": "Collegium Musicum Basel Ella streicht Saiten",
 "venue": "Stadtcasino Basel",
@@ -3918,6 +3844,26 @@
 "url": "https://www.stadtcasino-basel.ch/de/programm/veranstaltungen/120327_cmb/",
 "category": "Konzert",
 "doors": "18:30"
+},
+"2027-03-12-theater-faut-pelati-delicati-sugo-magico": {
+"title": "Pelati Delicati - Sugo Magico",
+"venue": "Theater Fauteuil - Tabourettli",
+"date": "2027-03-12",
+"source": "crawler",
+"time": "20:00",
+"url": "https://eventfrog.ch/de/p/konzerte/weitere-musikrichtungen/pelati-delicati-sugo-magico-basel-7511806430749443247.html",
+"category": "Konzert"
+},
+"2027-03-12-bar-rouge-red-friday": {
+"title": "RED FRIDAY",
+"venue": "Bar Rouge",
+"date": "2027-03-12",
+"source": "crawler",
+"time": "22:00",
+"end": "04:00",
+"price": "ab CHF 0.05",
+"url": "https://eventfrog.ch/de/p/partys/charts-open-format/red-friday-basel-7542335637505993398.html",
+"category": "Party"
 },
 "2027-03-13-stadtcasino--kardes-turkuler-zum-gedenken-an-ahmet-ka": {
 "title": "Kardeş Türküler Zum Gedenken an Ahmet Kaya",
